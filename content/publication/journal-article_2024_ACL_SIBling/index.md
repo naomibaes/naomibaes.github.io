@@ -31,6 +31,7 @@ tags:
 - Concept Creep
 
 featured: true
+featured_order: 1
 
 links:
 - name: Related resource

@@ -44,7 +44,7 @@ tags:
   - Human--LLM Evaluation
   - Benchmarking
 
-featured: true
+featured: false
 
 url_pdf: 'https://www.changeiskey.org/publication/2026-acl/2026.acl.pdf'
 url_code: ''

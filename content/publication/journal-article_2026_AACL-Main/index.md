@@ -40,6 +40,7 @@ tags:
   - Online Communication
 
 featured: true
+featured_order: 3
 
 url_pdf: https://aclanthology.org/2026.aacl-long.120.pdf
 url_code: 'https://github.com/jemimakang/mh_stigma'

@@ -40,6 +40,7 @@ tags:
 - LLM-Generated Synthetic Data
 
 featured: true
+featured_order: 2
 
 # links:
 # - name: ""

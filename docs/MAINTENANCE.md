@@ -93,3 +93,9 @@ Naomi supplied the current Scholar listing and publisher links. Include BRIGHTER
 The stigma benchmark is primarily Methods & Evaluation, with a related-work cross-reference under Cognition & Communication. The institutional-location and Academy-fellowship studies sit with the co-citation study in Science of Science. The clinical meta-analysis remains outside this selected thematic list, without implying it is not a contribution; link the full Scholar record. Public-facing articles remain under Media. Do not copy all Scholar records or citation metrics into the selected list automatically.
 
 Corpus descriptions name scientific article abstracts, news media, Google Books and general American English; COHA is historical American English and COCA is contemporary American English. Do not imply every paper uses every corpus. Do not retrofit these descriptions into abstracts or author-supplied study claims.
+
+## Homepage featured papers
+
+The homepage is curated rather than a newest-five feed. Exactly four papers are featured, in featured_order: SIBling, LSC-Eval, the mental health stigma benchmark and computational dehumanization. This draft selection foregrounds the signature framework, evaluation, benchmark contribution and substantive computational social science application. ADHD and SenseRel remain in the full Publications page; they are not removed from the portfolio. Keep count: 4 and sort_by: featured_order with ascending order. Propose changes to the selection for Naomi’s review rather than silently allowing a newer publication to replace a foundational one.
+
+The local article-grid view preserves complete scientific figures in the homepage papers block (contain/Fit); other grids retain upstream behavior. Compare this small upstream override when upgrading Hugo Blox.
