@@ -1,5 +1,6 @@
 ---
 research_stream: methods
+research_context: Result of my research internship with Change is Key! at the University of Gothenburg, Sweden.
 title: 'Sense Rel: A Sense-Level Benchmark for Denotational and Connotational Meaning Relations'
 
 authors:

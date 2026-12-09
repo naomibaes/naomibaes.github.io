@@ -46,6 +46,7 @@ summary: A shared task evaluating language models’ handling of everyday knowle
   across diverse languages and cultures.
 research_stream: methods
 collaborative: true
+show_collaborative_label: false
 contribution: Australian English Language Co-Lead, with Christine de Kock; co-author
   of the shared-task paper.
 featured: false
