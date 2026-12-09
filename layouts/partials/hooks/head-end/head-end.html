@@ -25,9 +25,16 @@
 </style>
 
 <style>
-.page-body:has(.media-list) { width: 100%; max-width: 780px; margin-inline: auto; padding: 1.5rem; box-sizing: border-box; }
+.page-body:has(.media-list) { width: 100%; max-width: 1040px; margin-inline: auto; padding: 1.5rem; box-sizing: border-box; }
+.page-body:has(.media-list) h2 { scroll-margin-top: 6rem; }
 .media-list { margin-block: 1.5rem 2.5rem; }
-.media-item { padding-block: 1.5rem; border-top: 1px solid currentColor; }
+.media-item { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; padding-block: 1.75rem; border-top: 1px solid currentColor; }
+.media-copy { min-width: 0; }
+.media-thumbnail { align-self: start; aspect-ratio: 1.52; background: #f5f7f8; padding: .6rem; border-radius: .6rem; overflow: hidden; }
+.media-thumbnail img { width: 100%; height: 100%; object-fit: contain; margin: 0; }
+.media-stories { padding-left: 1.2rem; }
+.media-stories li { margin-block: 1rem; }
+@media (min-width: 700px) { .media-item { grid-template-columns: 220px minmax(0, 1fr); gap: 1.75rem; } }
 .media-item h3 { margin: .4rem 0 .65rem; font-size: 1.25rem; line-height: 1.4; }
 .media-item p { margin: .6rem 0; }
 .media-item .media-meta, .media-item .media-byline { font-size: .9rem; }

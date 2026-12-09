@@ -14,3 +14,9 @@ Use paper to reference an existing canonical publication bundle; related-media r
 - Muck Rack is a discovery/profile link, not evidence that every listed item is independent press coverage. The 2026 identity/person-first-language article still needs its canonical article URL verified before adding it; it is not silently treated as a coverage item.
 
 Validation: build and run the standard website checks after changes; check both media-to-paper links and publication-to-media backlinks. Preview at mobile and desktop widths and in both themes.
+
+## Images and grouped coverage
+
+Existing publication figures are reused as thumbnails for the mental-distress and anxiety/depression articles through Hugo page resources, with no duplicate source assets. The common-good and science-of-science thumbnails are original, local SVG concept illustrations, not data visualizations or publisher artwork. Keep descriptive alternative text in data/media.yaml. Do not copy article photographs without verified reuse permission.
+
+Use feature_title on a lead coverage entry and display_with on companion entries to render one feature while retaining each article’s own title, URL, date and byline. Both Cosmos stories share the Science of science feature and publisher paper link. Images stack above the copy on mobile and sit beside it on desktop; figures use contain rather than cropping research content.
