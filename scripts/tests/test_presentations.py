@@ -31,6 +31,26 @@ class PresentationTests(unittest.TestCase):
         path.mkdir(parents=True)
         (path/'pending.yaml').write_text('[]', encoding='utf-8')
 
+    def test_publication_materials_do_not_infer_presenter_or_event_date(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self.pending(root)
+            path = root/'content/publication/aacl'
+            path.mkdir(parents=True)
+            data = b'%PDF-1.7\nfixture'
+            (path/'slides.pdf').write_bytes(data)
+            record = dict(title='Paper', date='2026-10-02', publication_short='AACL 2026',
+                          presentation_materials=dict(prepared_by=['Jemima Kang', 'Alsa Wu'],
+                          slides=dict(sha256=hashlib.sha256(data).hexdigest(), publication_approval='Explicit owner approval')))
+            (path/'index.md').write_text('---\n'+yaml.safe_dump(record)+'---\n', encoding='utf-8')
+            rendered, errors = validator.inventory(root)
+            self.assertFalse(errors)
+            row = list(csv.DictReader(io.StringIO(rendered)))[0]
+            self.assertEqual(row['presenters'], '')
+            self.assertEqual(row['date'], '')
+            self.assertIn('Jemima Kang', row['missing_information'])
+            self.assertEqual(row['website_page'], '/publication/aacl/')
+
     def test_inventory_order_is_identical_on_windows_and_linux(self):
         with tempfile.TemporaryDirectory() as temp:
             root = Path(temp)

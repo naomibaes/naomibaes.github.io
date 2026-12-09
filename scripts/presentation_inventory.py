@@ -74,6 +74,34 @@ def inventory(root):
             'Local PDF primary' if pdf.exists() else 'Awaiting export',
             ' | '.join(notes),
         ])))
+    # Coauthor-prepared materials can live on a paper page without a personal talk record.
+    for path in sorted((root / 'content/publication').glob('*/index.md'), key=lambda p: p.parent.name.casefold()):
+        d = read_record(path)
+        materials = d.get('presentation_materials') or {}
+        pdf = path.parent / 'slides.pdf'
+        if not materials or not pdf.exists():
+            continue
+        data = pdf.read_bytes()
+        digest = hashlib.sha256(data).hexdigest()
+        provenance = materials.get('slides') or {}
+        if not data.startswith(b'%PDF-') or digest != provenance.get('sha256'):
+            errors.append('Invalid publication slides or provenance: ' + path.parent.name)
+        if not provenance.get('publication_approval'):
+            errors.append('Publication slides approval missing: ' + path.parent.name)
+        if digest in hashes:
+            errors.append('Duplicate PDF: ' + str(pdf))
+        hashes[digest] = str(pdf.relative_to(root))
+        rows.append(dict(id=path.parent.name + '_materials', title=d['title'],
+                         event=d.get('publication_short', ''), date=materials.get('event_date', ''),
+                         type='Coauthored conference presentation materials',
+                         presenters='; '.join(materials.get('presenters') or []),
+                         website_page='/publication/' + path.parent.name.lower() + '/',
+                         metadata_status='Supplied PDF checked; event date/presenter not recorded',
+                         pdf_availability='Hosted on paper page', local_pdf=pdf.relative_to(root).as_posix(),
+                         poster_availability='Hosted (PNG)' if (path.parent / 'poster.png').exists() else '',
+                         size_mib=round(pdf.stat().st_size/1048576, 2), migration_status='Local PDF primary',
+                         missing_information='Preparation: ' + ', '.join(materials.get('prepared_by') or []) +
+                         '. Not attributed as a personal talk. Presentation date and presenter unverified.'))
     pending = root / 'docs/presentations/pending.yaml'
     for d in yaml.safe_load(pending.read_text(encoding='utf-8')) or []:
         rows.append(dict(id=d['id'], title=d['title'], event=d['event'], date=d['date'],

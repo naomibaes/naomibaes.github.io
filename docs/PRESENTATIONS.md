@@ -53,3 +53,5 @@ The psychology corpus is a related resource for papers and talks using SIBling a
 At Naomi's request, individual talk and related publication pages no longer render SlideShare links, including slide buttons for missing local exports. Original SlideShare URLs remain in metadata, the inventory and the source archive. Do not remove abstracts from source records to shorten the previews. The remaining export backlog is unchanged.
 
 Talk location labels include countries. Online/remote labels distinguish host location from physical attendance. The SASP venue is Peppers Noosa Resort & Villas, Noosa Heads, QLD, Australia, verified against the venue’s [official contact page](https://www.peppers.com.au/noosa/contact-us/). Naomi confirmed the Orygen Centre venue and online participation in LChange’26.
+
+Coauthor-prepared presentation resources may be stored on the canonical publication bundle when Naomi did not personally present. Record preparation credits separately, store slides.pdf once, and use publication presentation_materials metadata (with slide provenance/approval) so the inventory includes the resources without inventing a personal talk or presentation date.
