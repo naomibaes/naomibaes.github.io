@@ -13,7 +13,7 @@ highlight_name: true
 role: Postdoctoral Researcher | Computational Social Science & NLP
 
 organizations:
-  - name: University of TÃ¼bingen
+  - name: University of Tübingen
     url: https://uni-tuebingen.de/
 
 profiles:
@@ -68,7 +68,7 @@ education:
 
 <p>I study how language reflects changing understandings of socially important concepts, groups, and public issues. My work brings together <strong>natural language processing, computational social science, and social psychology</strong> to investigate changes in meaning, framing, and social evaluation.</p>
 
-<p>I am a postdoctoral researcher in <a href="https://www.frermann.de/">Prof. Lea Frermann's</a> Cognition and Communication Lab at the University of TÃ¼bingen, where I am developing research on how frames and social representations change over time â€” and what such shifts reveal about wider cultural and psychological change. I am also a co-investigator on <a href="https://mindshiftresearch.github.io/"><strong>MindShift</strong></a>, a project funded by Riksbankens Jubileumsfond (2027â€“2029) investigating how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance.</p>
+<p>I am a postdoctoral researcher in <a href="https://www.frermann.de/">Prof. Lea Frermann's</a> Cognition and Communication Lab at the University of Tübingen, where I am developing research on how frames and social representations change over time â€” and what such shifts reveal about wider cultural and psychological change. I am also a co-investigator on <a href="https://mindshiftresearch.github.io/"><strong>MindShift</strong></a>, a project funded by Riksbankens Jubileumsfond (2027â€“2029) investigating how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance.</p>
 
 
 <p>

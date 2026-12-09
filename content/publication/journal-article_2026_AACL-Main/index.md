@@ -42,7 +42,7 @@ featured: true
 url_pdf: 'https://arxiv.org/pdf/2610.02775'
 url_code: 'https://github.com/jemimakang/mh_stigma'
 url_dataset: 'https://huggingface.co/datasets/jemimakang/mh_stigma'
-url_poster: ''
+url_poster: poster.png
 url_project: ''
 url_slides: ''
 url_source: ''
@@ -55,4 +55,18 @@ image:
 
 projects: []
 slides: ""
+presentation_materials:
+  prepared_by:
+  - Jemima Kang
+  - Alsa Wu
+  poster:
+    source_filename: AACL2026(1).png
+    sha256: 602f258600aa979d2b4d280c6a2dc3c835baf1f04815405c893b518f78f17700
+    format: PNG
+    publication_approval: Naomi requested adding the supplied poster to the publication
+      page in this chat on 9 December 2026.
 ---
+
+## Conference materials
+
+Presentation materials prepared by Jemima Kang and Alsa Wu.

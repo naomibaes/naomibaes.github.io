@@ -33,13 +33,13 @@ featured: true
 
 links:
 - name: Related resource
-  url: 'https://x.com/naomi_baes/status/1822225205822996539'
+  url: https://x.com/naomi_baes/status/1822225205822996539
 url_pdf: https://aclanthology.org/2024.acl-long.76/
 url_code: 'https://github.com/naomibaes/lexical_semantic_change_framework'
 url_dataset: 'https://github.com/naomibaes/psychology_corpus'
 url_poster: 'https://x.com/naomi_baes/status/1822225205822996539/photo/1'
 url_project: ''
-url_slides: 'https://www.slideshare.net/slideshow/a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications/270910049'
+url_slides: ''
 url_source: ''
 url_video: 'https://underline.io/lecture/102655-a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications '
 
@@ -63,7 +63,15 @@ projects: []
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 slides: ""
+related_resources:
+- resources/psychology_corpus
+- resources/sibling
+slideshare_sources:
+- https://www.slideshare.net/slideshow/a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications/270910049
 ---
+This work outlines the core of my PhD thesis. See my ACL Main Conference presentation page: [A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications](/talks/2024_acl_sibling/).
 
-This work outlines the core of my PhD thesis. See slides from my ACL Main Conference presentation here: [A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications](https://www.slideshare.net/slideshow/a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications/270910049).
+{{< presentation-list >}}
 
+
+{{< related-resources >}}

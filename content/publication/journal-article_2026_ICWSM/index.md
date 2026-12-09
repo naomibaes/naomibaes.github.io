@@ -38,7 +38,8 @@ url_code: 'https://github.com/lraszewski/words-against-women'
 url_dataset: ''
 url_poster: 'https://bsky.app/profile/naomibaes.bsky.social/post/3mmshws6kk22d'
 url_project: 'https://ojs.aaai.org/index.php/ICWSM/article/view/42632'
-url_slides: ''
+url_slides: /talks/icwsm_2026/slides.pdf
+
 url_source: ''
 url_video: ''
 
@@ -50,5 +51,4 @@ image:
 projects: []
 slides: ""
 ---
-
-The previous slides host reports this resource as unavailable. Original address: `https://www.slideshare.net/slideshow/a-multidimensional-computational-analysis-of-dehumanization-in-incel-discourse-48b4/287807673`. The [published paper](https://ojs.aaai.org/index.php/ICWSM/article/view/42632) remains available.
+{{< presentation-list >}}

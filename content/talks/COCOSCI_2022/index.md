@@ -4,7 +4,7 @@ title: "The Semantic Inflation of 'Trauma' in Psychology"
 event: Computational Cognitive Sciences Laboratory, Complex Human Data Hub, University of Melbourne
 event_url: 
 
-location: Melbourne Connect
+location: Melbourne Connect, Australia
 address:
   street: 700 Swanston St, Carlton VIC  
   city: 'Melbourne'
@@ -14,19 +14,17 @@ address:
 
 summary: "30-minute presentation (with ~30 minute Q&A) on Honour's thesis findings at the Computational Cognitive Sciences Lab (VIC, Australia)"
 
-abstract: 'Trauma is an increasingly prominent concept in psychology and society at large. According to the theory of concept creep, it is one of several harm-related concepts that have undergone semantic inflation in recent decades, expanding to encompass new kinds of phenomena (horizontal expansion) and less severe phenomena (vertical expansion). Previous research has demonstrated that "trauma" has come to be used in a widening range of semantic contexts, implying horizontal expansion, but has not investigated vertical expansion. The present study developed a methodology for evaluating vertical expansion and implemented it using an English-language corpus of 825,628 scientific psychology article abstracts from 1970 to 2017. Findings indicate that "trauma" has come to be used in less severe contexts, and this trend may be linked to its rising frequency of use. These findings support the predictions of the concept creep theory and provide a new method for investigating the language dynamics of harm-related concepts. Link to slides: https://www.slideshare.net/slideshow/the-semantic-inflation-of-trauma-in-psychology-naomi-baes-ekaterina-vylomova-mike-j-zyphur-nick-haslam/254846644'
+abstract: Trauma is an increasingly prominent concept in psychology and society at large. According to the theory of concept creep, it is one of several harm-related concepts that have undergone semantic inflation in recent decades, expanding to encompass new kinds of phenomena (horizontal expansion) and less severe phenomena (vertical expansion). Previous research has demonstrated that "trauma" has come to be used in a widening range of semantic contexts, implying horizontal expansion, but has not investigated vertical expansion. The present study developed a methodology for evaluating vertical expansion and implemented it using an English-language corpus of 825,628 scientific psychology article abstracts from 1970 to 2017. Findings indicate that "trauma" has come to be used in less severe contexts, and this trend may be linked to its rising frequency of use. These findings support the predictions of the concept creep theory and provide a new method for investigating the language dynamics of harm-related concepts.
 
-# Talk start and end times.
-#   End time can optionally be hidden by prefixing the line with `#`.
-date:  '2022-04-01T12:00:00+08:00'
-date_end:  '2022-04-01T13:00:00+08:00'
-all_day: false
+date: '2022-04-01'
 
-# Schedule page publish date (NOT talk date).
-#publishDate: '2025-03-02T00:00:00Z'
+all_day: true
 
 authors:
-  - admin
+- admin
+- Ekaterina Vylomova
+- Michael J. Zyphur
+- Nick Haslam
 
 tags: []
 
@@ -59,7 +57,32 @@ slides: ""
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
-projects:
-  - example
----
+projects: []
 
+
+presentation_type: Lab seminar
+presenters:
+- Naomi Baes
+related_publications:
+- publication/journal-article_2023_PLC
+related_resources:
+- resources/semantic_severity
+presentation_source:
+  slideshare_url: https://www.slideshare.net/slideshow/the-semantic-inflation-of-trauma-in-psychology-naomi-baes-ekaterina-vylomova-mike-j-zyphur-nick-haslam/254846644
+  slideshare_id: '254846644'
+  retrieved: '2026-12-09'
+  upload_date: 2022-12-10 06:18:20 UTC
+  public_status: verified-public
+  original_website_record: true
+  notes:
+  - Event/date from existing website record; PDF title and public transcript match. Exact clock time not independently verified.
+  pdf:
+    source_filename: baesncocosilabpres010422-221210061820-a7858375.pdf
+    sha256: 863e4b9d9823bbfe1259021773c7cad039d230844de7c760fa9c5d781b0f4d37
+    bytes: 3256303
+    pages: 32
+    public_match: All page counts and title slides match; full-page text compared to public transcripts
+url_slides: slides.pdf
+event_short: Computational Cognitive Sciences Lab Seminar
+---
+{{< presentation-details >}}

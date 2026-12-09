@@ -2,9 +2,9 @@
 title: "A Multidimensional Computational Analysis of Dehumanization in Incel Discourse"
 
 event: "Twentieth International AAAI Conference on Web and Social Media (ICWSM 2026)"
-event_url: "https://ojs.aaai.org/index.php/ICWSM/article/view/42632"
+event_url: https://www.icwsm.org/2026/program.html
 
-location: "Los Angeles, California"
+location: Los Angeles, California, United States
 address:
   street: ''
   city: 'Los Angeles'
@@ -50,7 +50,8 @@ image:
 
 url_pdf: 'https://ojs.aaai.org/index.php/ICWSM/article/view/42632/50192'
 url_code: 'https://github.com/lraszewski/words-against-women'
-url_slides: ''
+url_slides: slides.pdf
+
 url_video: ''
 url_project: 'https://ojs.aaai.org/index.php/ICWSM/article/view/42632'
 url_poster: 'https://bsky.app/profile/naomibaes.bsky.social/post/3mmshws6kk22d'
@@ -69,5 +70,30 @@ slides: ""
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
 projects: []
+
+presentation_type: Conference presentation
+presenters:
+- Jemima Kang
+related_publications:
+- publication/journal-article_2026_ICWSM
+related_resources: []
+session: 'Session 5: Toxic Counterpublics'
+presentation_duration: 7 minutes; session 17:00–18:00 PDT
+presentation_source:
+  slideshare_url: https://www.slideshare.net/slideshow/a-multidimensional-computational-analysis-of-dehumanization-in-incel-discourse/288450198
+  slideshare_id: '288450198'
+  retrieved: '2026-12-09'
+  upload_date: 2026-07-08 03:30:27 UTC
+  public_status: verified-public
+  original_website_record: true
+  notes:
+  - Replaces unavailable SlideShare 287807673 with public re-upload 288450198. Jemima Kang presented on behalf of the author team; she is not added as a paper co-author.
+  pdf:
+    source_filename: jan26full1367icwsm-260708033028-c8e65654.pdf
+    sha256: de5b5200f10e3f6f8d02e45979628293d1bdb3652e0f77312f73f7b4a8b05b61
+    bytes: 1663538
+    pages: 20
+    public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: ICWSM 2026
 ---
-The previous slides host reports this resource as unavailable. Original address: `https://www.slideshare.net/slideshow/a-multidimensional-computational-analysis-of-dehumanization-in-incel-discourse-48b4/287807673`. The [published paper](https://ojs.aaai.org/index.php/ICWSM/article/view/42632) remains available.
+{{< presentation-details >}}

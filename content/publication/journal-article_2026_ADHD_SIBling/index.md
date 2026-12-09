@@ -47,4 +47,11 @@ image:
 
 projects: []
 slides: ""
+related_resources:
+- resources/psychology_corpus
+- resources/sibling
 ---
+{{< presentation-list >}}
+
+
+{{< related-resources >}}

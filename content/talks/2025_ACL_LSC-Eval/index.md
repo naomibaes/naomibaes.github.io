@@ -4,7 +4,7 @@ title: 'LSC-Eval: A General Framework to Evaluate Methods for Assessing Dimensio
 event: "The 63rd Annual Meeting of the Association for Computational Linguistics"
 event_url: "https://2025.aclweb.org/"
 
-location: "The Austria Center Vienna"
+location: The Austria Center Vienna
 address:
   street: ''
   city: 'Vienna'
@@ -49,8 +49,10 @@ image:
   focal_point: 'Smart'
 
 url_pdf: 'https://aclanthology.org/2025.findings-acl.570/'
-url_code: ''
-url_slides: ''
+url_code: https://github.com/naomibaes/LSCD_method_evaluation
+
+url_slides: slides.pdf
+
 url_video: ''
 url_project: ''
 url_poster: 'https://bsky.app/profile/naomibaes.bsky.social/post/3luy2bzqd2s2u'
@@ -68,5 +70,34 @@ slides: ""
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
-projects: []
+projects:
+- synthetic-LSC_pipeline
+
+
+presentation_type: Conference poster and presentation slides
+presenters:
+- Naomi Baes
+related_publications:
+- publication/journal-article_2025_ACL-Findings
+related_resources:
+- project/synthetic-LSC_pipeline
+- resources/LSC-Eval
+- resources/synthetic_SIB
+url_dataset: https://github.com/naomibaes/Synthetic-LSC_pipeline
+presentation_source:
+  slideshare_url: https://www.slideshare.net/slideshow/lsc-eval-a-general-framework-to-evaluate-methods-for-assessing-dimensions-of-lexical-semantic-change-using-llm-generated-synthetic-data/282770740
+  slideshare_id: '282770740'
+  retrieved: '2026-12-09'
+  upload_date: 2025-08-29 05:45:39 UTC
+  public_status: verified-public
+  original_website_record: true
+  notes: []
+  pdf:
+    source_filename: acl2025find-2227-final-250829054539-35dfea6e.pdf
+    sha256: aa054f29345cc49f411f1140b4f207aeb89129c40f565e9207c12709231ee3c6
+    bytes: 3063491
+    pages: 31
+    public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: ACL 2025
 ---
+{{< presentation-details >}}

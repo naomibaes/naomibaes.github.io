@@ -34,7 +34,7 @@ featured: false
 
 links:
 - name: Related resource
-  url: 'https://x.com/naomi_baes/status/1815365355164066069'
+  url: https://x.com/naomi_baes/status/1815365355164066069
 url_pdf: https://aclanthology.org/2023.lchange-1.13.pdf
 url_code: 'https://osf.io/hbzmc/'
 url_dataset: ''
@@ -64,6 +64,9 @@ projects: []
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 slides: ""
+slideshare_sources:
+- https://www.slideshare.net/slideshow/semantic-shifts-in-mental-healthrelated-concepts/264396458
 ---
+Link to slides that accompanied my 20-minute Presentation on this paper that was accepted to a workshop - "4th International Workshop on Computational Approaches to Historical Language Change 2023 (LChange â€™23)" - on December 6 2023 at Resorts World Convention Centre, Singapore, affiliated with Empirical Methods for Natural Language Processing (EMNLP) 2023 Conference: /talks/emnlp_2023/
 
-Link to slides that accompanied my 20-minute Presentation on this paper that was accepted to a workshop - "4th International Workshop on Computational Approaches to Historical Language Change 2023 (LChange â€™23)" - on December 6 2023 at Resorts World Convention Centre, Singapore, affiliated with Empirical Methods for Natural Language Processing (EMNLP) 2023 Conference: https://www.slideshare.net/slideshow/semantic-shifts-in-mental-healthrelated-concepts/264396458
+{{< presentation-list >}}

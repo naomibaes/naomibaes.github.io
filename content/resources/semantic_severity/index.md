@@ -6,7 +6,8 @@ external_link: https://github.com/naomibaes/SemanticSeverity
 tags:
   - script
 ---
-
 Evaluate concept semantic severity (weighted average linking affective ratings to target collocates).
 
 <!--more-->
+
+{{< presentation-list >}}
