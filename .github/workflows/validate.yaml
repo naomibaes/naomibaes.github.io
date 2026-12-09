@@ -1,6 +1,8 @@
 name: Validate website
 
 on:
+  schedule:
+    - cron: '17 7 1 * *'
   pull_request:
   push:
     branches: ['codex/**']
@@ -55,8 +57,11 @@ jobs:
       - name: Check publication metadata, duplicates and internal links
         run: python scripts/validate_site.py
       - name: External link audit (manual opt-in)
-        if: github.event_name == 'workflow_dispatch' && inputs.external
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.external)
         run: python scripts/validate_site.py --external --report .maintenance-reports/external.json
+      - name: Write actionable health summary
+        if: always()
+        run: python scripts/health_summary.py
       - name: Upload audit reports
         if: always()
         uses: actions/upload-artifact@v4

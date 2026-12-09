@@ -52,11 +52,11 @@ Copy a structurally valid adjacent bundle for the content type, remove all templ
 
 Curated publication bundles are the display source for now. publications.bib and individual cite.bib files need a separate reconciliation before they can become a reliable single source. The existing importer opens a PR when publications.bib changes on main; inspect every generated path and metadata diff before any merge. This change makes importer PRs draft. Never import directly into main or allow generated slugs to duplicate existing bundles. A future safe importer should match DOI first, normalized title second, and preserve the original bundle path and manually curated links.
 
-## Recurring audit mechanism (recommended, not activated)
+## Monthly health audits (configured; active after merge)
 
-After this PR is approved, run a monthly GitHub Actions schedule using the validation workflow's build and --external check, upload the JSON report and notify on failures. Run a quarterly AI-assisted review against that report: recheck affiliation/CV, publication status, stale event language, metadata, canonical links, mobile/keyboard/search, accessibility, and evidence for featured contributions. Prepare one scoped draft improvement PR at a time; no automatic academic rewrites, merges, or deployments.
+The validation workflow runs at 07:17 UTC on the first day of each month, after this PR reaches the default branch. Each scheduled run builds Hugo, generates search, validates metadata/internal links and performs external checks. The job summary lists exact findings, source pages and next actions; the website-validation artifact retains JSON and Markdown reports for 30 days. A failed build also produces an actionable summary.
 
-The workflow currently supports manual dispatch with an external-link option and PR/maintenance-branch checks. No new recurring schedule or chat automation is enabled by this PR. Scheduled GitHub workflows run from the default branch only, so they cannot operate before approval/merge. Later choose a notification channel and cadence with Naomi. Avoid silently creating GitHub issues or posting messages as part of audits.
+No issues, comments, email integrations or chat automations are created. One workflow and its concurrency group avoid parallel report runs for the same ref; external URL checks are deduplicated by the validator. GitHub's normal Actions notification preferences control failure notifications. Existing baseline debt is displayed, never hidden. Quarterly academic/design review remains a recommendation requiring a separate request. No merges or deployments occur in the audit.
 
 ## Repository map
 
