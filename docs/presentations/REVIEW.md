@@ -24,7 +24,7 @@ The supplied internal seminars and completion seminar are already publicly viewa
 - Site validator: zero duplicate publication groups, zero new issues. Two existing DOI-verification baseline entries remain unchanged.
 - Audited 21 baseline/profile presentation/poster links: 20 return HTTP 200; obsolete ICWSM upload returns 410 and has been replaced with a verified public re-upload. Full-site external checks: no HTTP 404/410; 12 blocked/uncertain publisher, institutional and profile links remain for manual review (the initial pass had eight; four University of Melbourne endpoints returned 403 on the final pass).
 - Visual review in the local browser at normal desktop width and 390 × 844: ICWSM, completion seminar and publication cross-links render without horizontal overflow (375px content viewport at 390px window width). Jemima’s role and completion supervisors were verified in rendered content. Light/dark appearance and keyboard traversal were checked, and local search returned 71 SIBling results including presentation pages. The in-app browser did not apply zoom shortcuts, so actual 200% browser zoom remains unverified. No full accessibility audit is claimed.
-- Local preview: http://127.0.0.1:18766/talks/ (loopback only). Restart with `python -m http.server 18766 --bind 127.0.0.1 --directory .maintenance-build` in this worktree if needed. Other chats’ preview processes were left alone.
+- A loopback-only local preview is running; its machine-specific address is supplied privately in chat. Serve `.maintenance-build` locally to restart it. Other chats’ preview processes were left alone.
 
 ## Sources and remaining limitations
 

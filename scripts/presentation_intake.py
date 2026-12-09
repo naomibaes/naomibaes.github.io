@@ -9,15 +9,22 @@ import argparse
 import hashlib
 import json
 import os
+import subprocess
 from pathlib import Path
 from presentation_inventory import ROOT, read_record
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--folder', type=Path, default=Path(os.environ.get(
-        'PRESENTATION_INTAKE', str(Path.home() / 'Desktop/website/presentations_pdf'))))
+    configured = os.environ.get('PRESENTATION_INTAKE')
+    if not configured:
+        result = subprocess.run(['git', 'config', '--local', '--get', 'presentations.intake'],
+                                cwd=ROOT, capture_output=True, text=True)
+        configured = result.stdout.strip() if result.returncode == 0 else None
+    parser.add_argument('--folder', type=Path, default=Path(configured) if configured else None)
     args = parser.parse_args()
+    if args.folder is None:
+        raise SystemExit('Set PRESENTATION_INTAKE, local Git presentations.intake, or --folder.')
     if not args.folder.is_dir():
         raise SystemExit('Intake folder not found: ' + str(args.folder))
     known = {}
