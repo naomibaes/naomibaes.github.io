@@ -63,7 +63,17 @@
 @media (min-width: 640px) { .talk-entry { grid-template-columns: 150px minmax(0, 1fr); gap: 1.5rem; } .talk-entry:not(:has(.talk-entry-image)) { grid-template-columns: minmax(0, 1fr); } }
 </style>
 
-<style>.publication-stream h2 {scroll-margin-top:6rem;} .publication-stream li {margin-block:1.5rem;} .publication-stream .hb-attachment-link {margin-right:.5rem;}</style>
+<style>
+.publication-stream h2 { scroll-margin-top: 6rem; }
+.publication-stream li { margin-block: 1.5rem; }
+.publication-stream .publication-entry { margin-block: 1.75rem; }
+.publication-entry > p { margin-block: .35rem; }
+.publication-entry > p:first-child { margin-block-start: 0; margin-block-end: .5rem; }
+.publication-entry > details { margin-block: .35rem; }
+.publication-entry > details p { margin-block: .5rem; }
+.publication-entry-links { display: flex; flex-wrap: wrap; gap: .3rem .6rem; margin-top: .6rem; }
+.publication-entry-links .hb-attachment-link { margin: 0; }
+</style>
 
 <style>
 .research-stream-illustrated .prose { display: flow-root; }
@@ -72,5 +82,37 @@
 .research-stream-figure figcaption { margin-top: .5rem; font-size: .8rem; line-height: 1.5; }
 @media (max-width: 699px) {
   .research-stream-figure { float: none; width: min(100%, 360px); margin: 0 auto 1.5rem; }
+}
+</style>
+
+<style>
+/* Shared stream accents: body copy and publication links keep the site palette. */
+[data-research-stream="methods"] { --stream-accent: #315c91; --stream-tint: #f0f5fc; }
+[data-research-stream="language-culture"] { --stream-accent: #76538e; --stream-tint: #f6f1f8; }
+[data-research-stream="cognition-communication"] { --stream-accent: #95523d; --stream-tint: #fbf2ee; }
+[data-research-stream="science-of-science"] { --stream-accent: #7b601f; --stream-tint: #f8f5eb; }
+.dark [data-research-stream="methods"] { --stream-accent: #9bbcf0; --stream-tint: #1d2b40; }
+.dark [data-research-stream="language-culture"] { --stream-accent: #d0b1e3; --stream-tint: #34243e; }
+.dark [data-research-stream="cognition-communication"] { --stream-accent: #e8ac92; --stream-tint: #3c2923; }
+.dark [data-research-stream="science-of-science"] { --stream-accent: #dec481; --stream-tint: #352e1b; }
+.research-stream-heading[data-research-stream],
+.publication-stream[data-research-stream] > h2 {
+  color: var(--stream-accent);
+  border-inline-start: .2rem solid var(--stream-accent);
+  padding-inline-start: .75rem;
+}
+.research-stream-nav a[data-research-stream] {
+  color: var(--stream-accent);
+  background-color: var(--stream-tint);
+  border-color: var(--stream-accent);
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: normal;
+  overflow-wrap: normal;
+}
+.research-stream-nav a[data-research-stream]:hover,
+.research-stream-nav a[data-research-stream]:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: .2em;
 }
 </style>
