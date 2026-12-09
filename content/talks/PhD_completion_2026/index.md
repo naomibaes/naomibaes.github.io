@@ -50,5 +50,10 @@ presentation_source:
     pages: 45
     public_match: All page counts and title slides match; full-page text compared to public transcripts
 url_slides: slides.pdf
+image:
+  caption: Naomi Baes presenting her PhD completion seminar, 13 May 2026.
+  alt_text: Naomi Baes speaking beside a screen showing the thesis contributions at her PhD completion seminar.
+  focal_point: Left
+  preview_only: false
 ---
 {{< presentation-details >}}

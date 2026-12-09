@@ -41,5 +41,9 @@ presentation_source:
     pages: 16
     public_match: All page counts and title slides match; full-page text compared to public transcripts
 url_slides: slides.pdf
+image:
+  alt_text: "Title slide for Schizophrenia in U.S. news media: Concept creep and shifting label norms, Orygen Seminar Series, 10 July 2026."
+  focal_point: Center
+  preview_only: false
 ---
 {{< presentation-details >}}
