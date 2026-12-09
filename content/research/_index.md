@@ -64,7 +64,7 @@ sections:
 
         My collaborative work examines dehumanization in online communities, mental health stigma, identity-first and person-first language, and lay understandings of the common good. These studies connect natural language processing with specific psychological questions about social evaluation, identity and shared meaning.
 
-        This work also informs evaluation: for example, the stigma benchmark tests whether language models capture forms of stigma that conventional sentiment and toxicity measures may miss.
+        This work also informs evaluation: for example, the stigma benchmark tests whether language models capture forms of stigma that conventional sentiment and toxicity classifiers miss.
 
         [Cognition and communication in detail](/research/social-meaning/) · [Papers in this stream](/publication/#cognition-communication)
     design:
@@ -93,7 +93,7 @@ sections:
 
         {{< research-figure id="mindshift" >}}
 
-        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I am also contributing to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance—and what impact this ultimately has on human–AI interaction.
+        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I am also contributing to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance - and what impact this ultimately has on human-AI interaction.
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
