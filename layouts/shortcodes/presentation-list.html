@@ -19,8 +19,8 @@
   <ul>
   {{ range sort . "Date" "desc" }}
     <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ .Date.Format "2 January 2006" }}, {{ .Params.event }}
-      {{ with .Resources.GetMatch "slides.pdf" }} · <a href="{{ .RelPermalink }}">Slides (PDF)</a>{{ end }}
-      {{ with .Resources.GetMatch "poster.pdf" }} · <a href="{{ .RelPermalink }}">Poster (PDF)</a>{{ end }}
+      {{ with .Resources.GetMatch "slides.pdf" }} · <a href="{{ .RelPermalink }}">Slides</a>{{ end }}
+      {{ with .Resources.GetMatch "poster.pdf" }} · <a href="{{ .RelPermalink }}">Poster</a>{{ end }}
     </li>
   {{ end }}
   </ul>

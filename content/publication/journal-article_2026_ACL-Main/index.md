@@ -1,4 +1,6 @@
 ---
+research_stream: methods
+research_context: Result of my research internship with Change is Key! at the University of Gothenburg, Sweden.
 title: 'Sense Rel: A Sense-Level Benchmark for Denotational and Connotational Meaning Relations'
 
 authors:
@@ -42,7 +44,7 @@ tags:
   - Human--LLM Evaluation
   - Benchmarking
 
-featured: true
+featured: false
 
 url_pdf: 'https://www.changeiskey.org/publication/2026-acl/2026.acl.pdf'
 url_code: ''

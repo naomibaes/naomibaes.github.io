@@ -1,4 +1,5 @@
 ---
+research_stream: language-culture
 title: 'Shifting focus: Changing representations of ADHD in US news media'
 
 authors:
@@ -29,7 +30,7 @@ tags:
   - NLP
   - SIBling
 
-featured: true
+featured: false
 
 url_pdf: 'https://www.sciencedirect.com/science/article/pii/S2666560326001258'
 url_code: 'https://github.com/naomibaes/ADHD_SIBling'

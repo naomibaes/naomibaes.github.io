@@ -1,4 +1,5 @@
 ---
+talk_group: invited
 title: "The Semantic Inflation of 'Trauma' in Psychology"
 
 event: Computational Cognitive Sciences Laboratory, Complex Human Data Hub, University of Melbourne

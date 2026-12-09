@@ -1,4 +1,6 @@
 ---
+talk_group: invited
+industry_relevant: true
 title: 'Schizophrenia in U.S. news media: Concept creep and shifting label norms'
 authors:
 - admin

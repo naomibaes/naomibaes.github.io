@@ -1,4 +1,5 @@
 ---
+talk_group: conference
 title: "Threshold-Calibrated Word Sense Disambiguation: Semantic Broadening Without Sense Redistribution in Schizophrenia"
 
 event: "The 6th International Workshop on Computational Approaches to Language Change (LChange’26), co-located with EACL 2026"
@@ -48,7 +49,7 @@ projects:
 - sense_prevalence
 
 
-presentation_type: Workshop poster pitch
+presentation_type: Workshop presentation
 presenters:
 - Naomi Baes
 related_publications:
@@ -64,7 +65,8 @@ presentation_source:
   public_status: verified-public
   original_website_record: true
   notes:
-  - Official programme labels slides/7.pdf as poster, but its SHA-256 exactly matches the supplied 13-slide deck. A separate poster PDF is still needed. Exact pitch time not verified.
+  - Official programme labels slides/7.pdf as poster, but its SHA-256 exactly matches the supplied 13-slide deck.
+  - Naomi confirmed on 9 December 2026 that this event belongs under Conference presentations. Exact presentation time unverified.
   pdf:
     source_filename: 7-260313005111-2101154f.pdf
     sha256: 31b81f21d7a39377b9f81a858d3819fd30b0e26e50cf47b221f6349e8ef280a4

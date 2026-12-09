@@ -1,4 +1,5 @@
 ---
+talk_group: conference
 title: "The concept creep of mental illness"
 
 event: The Society for Australasian Social Psychologists (SASP) and the Australasian Congress on Personality and Individual Differences (ACPID) 2023 Conference

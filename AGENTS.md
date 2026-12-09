@@ -4,7 +4,7 @@
 - Maintain Naomi Baes's academic website at https://naomibaes.github.io/ using the existing Hugo Blox infrastructure. Read docs/MAINTENANCE.md and docs/AUDIT.md before substantial work.
 - Present both methodological contributions to NLP and substantive contributions to computational social science and psychology. Do not inflate impact, authorship, awards, funding, acceptance status, or findings. Use supplied evidence or authoritative publisher/institutional sources; record sources in the PR.
 - Existing biography is in content/authors/admin/index.md. Verify time-sensitive affiliation and career claims rather than copying older branches. The streamline-homepage branch is preserved historical work, not the current factual source.
-- Provisional streams are Computational Methods & Evaluation; Language & Cultural Change; Language & Cognition. These require Naomi's approval before replacing existing categories, navigation, or academic framing.
+- Naomi requested streams Computational Methods & Evaluation and Language Change & Cultural Change, with Cognition & Communication recommended in the draft over her alternative Social Cognition & Representations. Keep diachronic framing identified as a developing direction. Science of Science is an additional publication group, not a fourth headline stream. Changes remain subject to her PR review.
 - Technical maintenance may proceed on a branch; substantive positioning, selection of featured work, and changes to research claims require review and explicit approval.
 
 ## Preserve work and compatibility
@@ -36,6 +36,13 @@
 - Use related_publications/related_resources and the presentation shortcodes for cross-links. Regenerate docs/presentations/inventory.csv using scripts/presentation_inventory.py and run --check before committing. scripts/presentation_intake.py scans intake without modifying it. Record source URLs, dates, public availability/approval, hashes and unresolved facts. Do not copy private notes or download tokens into the metadata archive.
 
 - Talk previews show event/location/date rather than research abstracts. Keep full abstracts on detail pages. Do not render SlideShare links on talk or related publication detail pages; preserve them only in provenance/inventory.
-- Publications using SIBling/LSC-Eval link the psychology corpus as a related resource; LSC-Eval also links resources/LSC-Eval (LSCD_method_evaluation) alongside the synthetic-LSC pipeline. Talks inherit shared resources from related publications via functions/presentation_resources.html.
+- Link the psychology corpus only where relevant; the diachronic WSD paper does not use it. Publications using SIBling/LSC-Eval link the corpus where appropriate; LSC-Eval also links resources/LSC-Eval (LSCD_method_evaluation) alongside the synthetic-LSC pipeline. Talks inherit shared resources from related publications via functions/presentation_resources.html.
 
 - Talk location labels include countries. Online/remote talks identify the host country separately and do not imply physical attendance.
+
+- Public attachment labels are Paper, Slides and Poster, without file-format suffixes. Do not render Cite buttons.
+
+- Media entries follow docs/MEDIA.md and data/media.yaml. Distinguish co-authored articles, independent research coverage and syndication; verify bylines and link canonical related papers.
+
+
+- Research-figure captions describe the content and link its source study; avoid unverified claims of conceptual ownership or personal contribution disclaimers.

@@ -1,4 +1,5 @@
 ---
+talk_group: posters
 title: 'LSC-Eval: A General Framework to Evaluate Methods for Assessing Dimensions of Lexical Semantic Change Using LLM-Generated Synthetic Data'
 
 event: "The 63rd Annual Meeting of the Association for Computational Linguistics"

@@ -1,4 +1,7 @@
 ---
+research_stream: methods
+related_streams:
+- cognition-communication
 title: 'Automatic Evaluation of Mental Health Stigma in Online Communication'
 
 authors:
@@ -37,6 +40,7 @@ tags:
   - Online Communication
 
 featured: true
+featured_order: 3
 
 url_pdf: https://aclanthology.org/2026.aacl-long.120.pdf
 url_code: 'https://github.com/jemimakang/mh_stigma'
@@ -55,6 +59,9 @@ image:
 projects: []
 slides: ""
 presentation_materials:
+  presenters:
+  - Jemima Kang
+  - Alsa Wu
   prepared_by:
   - Jemima Kang
   - Alsa Wu
@@ -76,9 +83,9 @@ publication_notes: Published proceedings metadata verified from ACL Anthology. E
 links:
 - name: Published paper
   url: https://aclanthology.org/2026.aacl-long.120/
-- name: Preprint
-  url: https://arxiv.org/abs/2610.02775
 ---
-## Conference materials
+Presentation materials prepared and presented by Jemima Kang and Alsa Wu.
 
-Presentation materials prepared by Jemima Kang and Alsa Wu.
+## Funding
+
+This research was funded through seed grant **026796** from the University of Melbourne's [Hallmark Research Initiative on Fighting Harmful Online Communication](https://research.unimelb.edu.au/strengths/initiatives/interdisciplinary/hallmark/fighting-harmful-online-communication).

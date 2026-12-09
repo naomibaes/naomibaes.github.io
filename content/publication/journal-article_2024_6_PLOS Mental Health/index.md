@@ -1,4 +1,5 @@
 ---
+research_stream: language-culture
 title: "What should we call mental ill health? Historical shifts in the popularity of generic terms"
 authors:
 - Nick Haslam
@@ -63,4 +64,6 @@ projects: []
 slides: ""
 ---
 
-We wrote a piece on our study in THE CONVERSATION: https://theconversation.com/mental-illness-psychiatric-disorder-or-psychological-problem-what-should-we-call-mental-distress-226748?utm_medium=Social&utm_source=Twitter#Echobox=1717543647-1
+
+
+{{< related-media >}}

@@ -1,0 +1,10 @@
+{{ $page := .Page }}
+{{ $items := slice }}
+{{ range site.Data.media }}{{ $item := . }}{{ with .paper }}{{ with site.GetPage . }}{{ if eq .RelPermalink $page.RelPermalink }}{{ $items = $items | append $item }}{{ end }}{{ end }}{{ end }}{{ end }}
+{{ with $items }}
+<section aria-label="Related media">
+<h2>Related media</h2>
+<ul>{{ range . }}<li><a href="{{ .url }}">{{ .title }}</a> &middot; {{ .outlet }}</li>{{ end }}</ul>
+<p><a href="{{ "media/" | relURL }}">Browse all media</a></p>
+</section>
+{{ end }}

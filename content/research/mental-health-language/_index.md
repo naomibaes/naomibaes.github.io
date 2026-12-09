@@ -1,8 +1,14 @@
 ---
-title: Mental health and conceptual change
+title: Language Change & Cultural Change
 summary: Historical and computational studies of changing psychological and mental health concepts.
 ---
-I study how psychological and mental health concepts change in meaning, salience, severity, and use across scientific writing, news media, books, and general language.
+I study how language change relates to cultural change: how the meanings, connotations and representations of socially important concepts shift across historical texts.
+
+My established work focuses on conceptual and semantic change in mental health language. I am developing a broader focus on **diachronic framing**: how ways of representing groups and public issues change over time, and what these shifts reveal about cultural and psychological change.
+
+## Conceptual change in mental health
+
+I study how psychological and mental health concepts change in meaning, salience, severity, and use across scientific article abstracts, news media, Google Books, and general American English.
 
 This work asks whether terms such as *trauma*, *mental illness*, and *schizophrenia* become broader, more emotionally intense, more evaluatively charged, or more culturally salient over time. These questions connect computational semantic change research with psychological theory, concept creep, stigma, and public understandings of distress.
 
@@ -12,7 +18,7 @@ This work asks whether terms such as *trauma*, *mental illness*, and *schizophre
 - Do psychological terms become more or less severe over time?
 - Do diagnostic labels and person labels change in different ways?
 - Can computational methods distinguish frequency change from meaning change?
-- How do scientific, media, and general language corpora differ in the changes they show?
+- How do scientific article abstracts, news media, Google Books and general American English corpora differ in the changes they show?
 
 ## Relevant work
 

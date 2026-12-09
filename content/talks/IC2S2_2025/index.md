@@ -1,4 +1,5 @@
 ---
+talk_group: posters
 title: "SIBling: A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications"
 
 event: "11th International Conference on Computational Social Science"

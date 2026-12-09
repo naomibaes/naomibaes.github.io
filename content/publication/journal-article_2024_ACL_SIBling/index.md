@@ -1,4 +1,5 @@
 ---
+research_stream: methods
 title: "A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications"
 authors:
 - admin
@@ -30,6 +31,7 @@ tags:
 - Concept Creep
 
 featured: true
+featured_order: 1
 
 links:
 - name: Related resource

@@ -1,55 +1,117 @@
 ---
 title: Research
 type: landing
-
 design:
-  spacing: "3rem"
-
+  spacing: "2rem"
 sections:
   - block: markdown
     content:
       title: ""
       text: |
         <h1>Research</h1>
-        I study how word meanings change over time, especially when socially important concepts move across scientific writing, news media, and general language. My work combines natural language processing, social psychology, computational social science, and corpus linguistics to examine how concepts become broader, more emotionally intense, more evaluatively charged, or more culturally salient.
 
-        My research sits between basic science and substantive application: I develop or extend computational methods for measuring semantic change, then apply them to language about mental health, harm, identity, stigma, and social evaluation.
+        My research brings together **psychology, linguistics and natural language processing** to investigate meaning, social representations and cultural change.
 
+        I draw on psychological and linguistic theory to develop and evaluate computational methods, and use these methods to address questions across psychology and other social sciences at scale.
+    design:
+      columns: 1
+      css_class: research-overview-wide
   - block: markdown
     content:
       title: ""
       text: |
-        <h2>Research streams</h2>
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin-top: 1.2rem; max-width: 980px; margin-left: auto; margin-right: auto;">
+        <h2>Computational Methods &amp; Evaluation</h2>
 
-          <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
-            <h3 style="margin-top: 0;">Methods & tools for semantic change</h3>
-            <p>I develop frameworks, benchmarks, and pipelines for making lexical semantic change more interpretable and evaluable.</p>
-            <p><a href="/research/methods-tools/">Read more</a></p>
-          </div>
+        {{< research-figure id="methods" >}}
 
-          <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
-            <h3 style="margin-top: 0;">Conceptual change in the mental health domain</h3>
-            <p>I study how psychological and mental health concepts change in meaning, salience, severity, and use across historical corpora.</p>
-            <p><a href="/research/mental-health-language/">Read more</a></p>
-          </div>
+        **How can we test whether computational measures and models capture the phenomena they are intended to represent?**
 
-          <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
-            <h3 style="margin-top: 0;">Social meaning in contested language</h3>
-            <p>I use NLP and computational social science methods to study dehumanization, stigma, identity language, and other socially contested forms of discourse.</p>
-            <p><a href="/research/social-meaning/">Read more</a></p>
-          </div>
+        I led the development of **SIBling**, which separates semantic change into Sentiment, Intensity and Breadth, and **LSC-Eval**, which uses controlled synthetic data to test methods’ sensitivity to different kinds of change. I also co-developed **SenseRel**, a benchmark of relations between word senses, and a theory-grounded benchmark for evaluating mental health stigma in online communication.
 
-        </div>
+        Psychological theory and human judgments inform how I design and evaluate computational measures. For example, SIBling combines distributional semantics with human valence and arousal ratings to distinguish affective dimensions of change. It also uses contextualized embeddings to measure semantic breadth, linking linguistic accounts of generalization and specialization with psychological research on concept creep. This connects linguistic theories of meaning with construct validity: checking whether measures capture the phenomena they are intended to represent.
 
-        <div style="text-align: center; margin-top: 1.4rem;">
-          <a href="/resources/" style="display: inline-block; padding: 0.5rem 0.9rem; border: 1px solid #d1d5db; border-radius: 0.45rem; text-decoration: none; font-size: 0.95rem;">
-            View code, data, and benchmarks
-          </a>
-        </div>
+        [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
+    design:
+      columns: 1
+      css_class: research-overview-wide research-stream-illustrated
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h2>Language Change &amp; Cultural Change</h2>
+
+        {{< research-figure id="language" >}}
+
+        **What do changing word meanings and representations reveal about cultural and psychological change?**
+
+        My established work draws on **historical semantics and psychological research on concept creep** to examine changes in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, and links their semantic shifts to cultural shifts (e.g., stigmatization, normalization, pathologization, concept creep).
+
+        Across these studies, I use a wide range of text corpora including **scientific article abstracts, news media, Google Books and general American English**.
+
+        [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
+    design:
+      columns: 1
+      css_class: research-overview-wide research-stream-illustrated
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h2>Cognition &amp; Communication</h2>
+
+        {{< research-figure id="cognition" >}}
+
+        **How are people and groups described and evaluated, and what shared understandings appear in language?**
+
+        My collaborative work examines dehumanization in online communities, mental health stigma, identity-first and person-first language, and lay understandings of the common good. These studies connect natural language processing with specific psychological questions about social evaluation, identity and shared meaning.
+
+        This work also informs evaluation: for example, the stigma benchmark tests whether language models capture forms of stigma that conventional sentiment and toxicity classifiers miss.
+
+        [Cognition and communication in detail](/research/social-meaning/) · [Papers in this stream](/publication/#cognition-communication)
+    design:
+      columns: 1
+      css_class: research-overview-wide research-stream-illustrated
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h2>Developing directions</h2>
+
+        <h3>Diachronic framing</h3>
+
+        {{< research-figure id="framing" >}}
+
+        My developing focus is **diachronic framing**: how ways of representing social groups and public issues change over time, and what those changes reveal about cultural and psychological processes. This extends my work on word meanings towards changing frames and social representations.
+
+    design:
+      columns: 1
+      css_class: research-overview-wide research-stream-illustrated
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h3>MindShift</h3>
+
+        {{< research-figure id="mindshift" >}}
+
+        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I am also contributing to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance - and what impact this ultimately has on human-AI interaction.
+    design:
+      columns: 1
+      css_class: research-overview-wide research-stream-illustrated
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h2>Resources and research community</h2>
+
+        [Projects and pipelines](/project/) · [Code, data and benchmarks](/resources/) · [Talks and presentations](/talks/)
+
+        I have also enjoyed contributing to **[science-of-science research](/publication/#science-of-science)** on predictors of scientific recognition, disciplinary organisation within institutions and the structure of psychology as a scientific discipline. My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
+
+        <details>
+        <summary>About the text sources</summary>
+        <p>Sources vary by study. General American English corpora include the Corpus of Historical American English (COHA) and the Corpus of Contemporary American English (COCA). Other studies analyse scientific article abstracts, news media, Google Books or text from online communities. Each paper describes its own data and scope.</p>
+        </details>
     design:
       columns: 1
       css_class: research-overview-wide
-      spacing:
-        padding: ["2rem", "0", "2rem", "0"]
 ---

@@ -1,4 +1,5 @@
 ---
+research_stream: cognition-communication
 title: 'A Multidimensional Computational Analysis of Dehumanization in Incel Discourse'
 
 authors:
@@ -32,6 +33,7 @@ tags:
   - NLP
 
 featured: true
+featured_order: 4
 
 url_pdf: 'https://ojs.aaai.org/index.php/ICWSM/article/view/42632'
 url_code: 'https://github.com/lraszewski/words-against-women'

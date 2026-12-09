@@ -1,0 +1,128 @@
+[
+  {
+    "url": "https://aclanthology.org/2026.semeval-1.455/",
+    "bibtex": "@inproceedings{ousidhoum-etal-2026-semeval,\n    title = \"{S}em{E}val-2026 Task 7: Everyday Knowledge Across Diverse Languages and Cultures\",\n    author = \"Ousidhoum, Nedjma  and\n      Myung, Junho  and\n      Perez-Almendros, Carla  and\n      Jin, Jiho  and\n      Keleg, Amr  and\n      Beloucif, Meriem  and\n      Zhou, Yi  and\n      Agerri, Rodrigo  and\n      Araujo, Vladimir  and\n      Baes, Naomi  and\n      Barry, James  and\n      Boisson, Joanne  and\n      Chen, Nancy F.  and\n      de Kock, Christine  and\n      Edwards, Aleksandra  and\n      Fernandez de Landa, Joseba  and\n      Fazli Imam, Mohamed  and\n      Hakami, Huda  and\n      Hsieh, Shu-Kai  and\n      Imperial, Joseph Marvin  and\n      Lee, Roy Ka-Wei  and\n      Liu, Zhengyuan  and\n      Lyu, Chenyang  and\n      Samih, Younes  and\n      Sjons, Johan  and\n      Tan, Bryan  and\n      Ushio, Asahi  and\n      Zheng, Weihua  and\n      Oh, Alice  and\n      Camacho-Collados, Jose\",\n    editor = \"Kochmar, Ekaterina  and\n      Ghosh, Debanjan  and\n      North, Kai  and\n      Komachi, Mamoru  and\n      Zampieri, Marcos\",\n    booktitle = \"Proceedings of the 20th {I}nternational {W}orkshop on {S}emantic {E}valuation (2026)\",\n    month = jul,\n    year = \"2026\",\n    address = \"San Diego, California, USA\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.semeval-1.455/\",\n    doi = \"10.18653/v1/2026.semeval-1.455\",\n    pages = \"3823--3837\",\n    ISBN = \"979-8-89176-414-9\"\n}\n\n"
+  },
+  {
+    "url": "https://aclanthology.org/2025.acl-long.436/",
+    "bibtex": "@inproceedings{muhammad-etal-2025-brighter,\n    title = \"{BRIGHTER}: {BRI}dging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages\",\n    author = \"Muhammad, Shamsuddeen Hassan  and\n      Ousidhoum, Nedjma  and\n      Abdulmumin, Idris  and\n      Wahle, Jan Philip  and\n      Ruas, Terry  and\n      Beloucif, Meriem  and\n      de Kock, Christine  and\n      Surange, Nirmal  and\n      Teodorescu, Daniela  and\n      Ahmad, Ibrahim Said  and\n      Adelani, David Ifeoluwa  and\n      Aji, Alham Fikri  and\n      Ali, Felermino D. M. A.  and\n      Alimova, Ilseyar  and\n      Araujo, Vladimir  and\n      Babakov, Nikolay  and\n      Baes, Naomi  and\n      Bucur, Ana-Maria  and\n      Bukula, Andiswa  and\n      Cao, Guanqun  and\n      Tufi{\\~n}o, Rodrigo  and\n      Chevi, Rendi  and\n      Chukwuneke, Chiamaka Ijeoma  and\n      Ciobotaru, Alexandra  and\n      Dementieva, Daryna  and\n      Gadanya, Murja Sani  and\n      Geislinger, Robert  and\n      Gipp, Bela  and\n      Hourrane, Oumaima  and\n      Ignat, Oana  and\n      Lawan, Falalu Ibrahim  and\n      Mabuya, Rooweither  and\n      Mahendra, Rahmad  and\n      Marivate, Vukosi  and\n      Panchenko, Alexander  and\n      Piper, Andrew  and\n      Ferreira, Charles Henrique Porto  and\n      Protasov, Vitaly  and\n      Rutunda, Samuel  and\n      Shrivastava, Manish  and\n      Udrea, Aura Cristina  and\n      Wanzare, Lilian Diana Awuor  and\n      Wu, Sophie  and\n      Wunderlich, Florian Valentin  and\n      Zhafran, Hanif Muhammad  and\n      Zhang, Tianhui  and\n      Zhou, Yi  and\n      Mohammad, Saif M.\",\n    editor = \"Che, Wanxiang  and\n      Nabende, Joyce  and\n      Shutova, Ekaterina  and\n      Pilehvar, Mohammad Taher\",\n    booktitle = \"Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)\",\n    month = jul,\n    year = \"2025\",\n    address = \"Vienna, Austria\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2025.acl-long.436/\",\n    doi = \"10.18653/v1/2025.acl-long.436\",\n    pages = \"8895--8916\",\n    ISBN = \"979-8-89176-251-0\"\n}\n\n"
+  },
+  {
+    "url": "https://aclanthology.org/2026.lchange-1.0/",
+    "bibtex": "@proceedings{lchange-2026-1,\n    title = \"The Proceedings for the 6th International Workshop on Computational Approaches to Language Change ({LC}hange{'}26)\",\n    editor = \"Tahmasebi, Nina  and\n      Cassotti, Pierluigi  and\n      Montariol, Syrielle  and\n      Kutuzov, Andrey  and\n      Huebscher, Netta  and\n      Spaziani, Elena  and\n      Baes, Naomi\",\n    month = mar,\n    year = \"2026\",\n    address = \"Rabat, Morocco\",\n    publisher = \"Association for Computational Linguistics\",\n    url = \"https://aclanthology.org/2026.lchange-1.0/\",\n    doi = \"10.18653/v1/2026.lchange-1.0\",\n    ISBN = \"979-8-89176-362-3\"\n}\n\n"
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1080/00049530.2023.2182140",
+    "metadata": {
+      "title": [
+        "Science of mind and behaviour or allied health profession? Changes in the organisational location of psychology in Australian universities"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-1913-2340",
+          "authenticated-orcid": false,
+          "given": "Nick",
+          "family": "Haslam",
+          "sequence": "first",
+          "affiliation": [
+            {
+              "name": "School of Psychological Sciences, University of Melbourne, Parkville, Australia"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        },
+        {
+          "ORCID": "https://orcid.org/0000-0003-3873-5021",
+          "authenticated-orcid": false,
+          "given": "Naomi",
+          "family": "Baes",
+          "sequence": "additional",
+          "affiliation": [
+            {
+              "name": "School of Psychological Sciences, University of Melbourne, Parkville, Australia"
+            }
+          ],
+          "role": [
+            {
+              "role": "author",
+              "vocabulary": "crossref"
+            }
+          ]
+        }
+      ],
+      "DOI": "10.1080/00049530.2023.2182140",
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            2,
+            23
+          ]
+        ]
+      },
+      "container-title": [
+        "Australian Journal of Psychology"
+      ],
+      "volume": "75",
+      "issue": "1",
+      "article-number": "2182140"
+    }
+  },
+  {
+    "url": "https://api.crossref.org/works/10.1007/s11192-023-04870-8",
+    "metadata": {
+      "title": [
+        "Scientific eminence and scientific hierarchy: bibliometric prediction of fellowship in the Australian Academy of Science"
+      ],
+      "author": [
+        {
+          "ORCID": "https://orcid.org/0000-0002-1913-2340",
+          "authenticated-orcid": false,
+          "given": "Nick",
+          "family": "Haslam",
+          "sequence": "first",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        },
+        {
+          "given": "Naomi",
+          "family": "Baes",
+          "sequence": "additional",
+          "affiliation": [],
+          "role": [
+            {
+              "vocabulary": "crossref",
+              "role": "author"
+            }
+          ]
+        }
+      ],
+      "DOI": "10.1007/s11192-023-04870-8",
+      "published-online": {
+        "date-parts": [
+          [
+            2023,
+            11,
+            4
+          ]
+        ]
+      },
+      "container-title": [
+        "Scientometrics"
+      ],
+      "volume": "128",
+      "issue": "12",
+      "page": "6659-6674"
+    }
+  }
+]

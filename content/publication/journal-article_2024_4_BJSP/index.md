@@ -1,4 +1,5 @@
 ---
+research_stream: cognition-communication
 title: "A search for commonalities in defining the common good: Using folk theories to unlock shared conceptions"
 authors:
 - Melissa A Wheeler
@@ -64,4 +65,6 @@ projects: []
 slides: ""
 ---
 
-We wrote a piece on the study in THE CONVERSATION: https://theconversation.com/what-does-the-common-good-actually-mean-our-research-found-common-ground-across-the-political-divide-220843
+
+
+{{< related-media >}}

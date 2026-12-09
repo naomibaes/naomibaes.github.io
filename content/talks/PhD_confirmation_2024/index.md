@@ -1,4 +1,5 @@
 ---
+talk_group: milestones
 title: A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications
 event: PhD Confirmation Presentation, Melbourne School of Psychological Sciences, University of Melbourne
 date: '2024-02-25'

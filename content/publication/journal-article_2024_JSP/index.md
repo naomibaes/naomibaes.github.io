@@ -1,4 +1,5 @@
 ---
+research_stream: science-of-science
 title: "The structure and evolution of social psychology: a co-citation network analysis"
 authors:
 - Nick Haslam

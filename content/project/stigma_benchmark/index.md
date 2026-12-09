@@ -16,6 +16,6 @@ The dataset covers six mental health conditions and includes a fine-grained taxo
 
 The benchmark includes adjudicated annotations, annotation guidelines, and evaluation resources. Some Reddit text is available to approved researchers upon request.
 
-**Paper:** [Automatic Evaluation of Mental Health Stigma in Online Communication (Baes et al., 2026)](https://arxiv.org/abs/2610.02775)
+**Paper:** [Automatic Evaluation of Mental Health Stigma in Online Communication (Baes et al., 2026)](/publication/journal-article_2026_aacl-main/)
 
 **Dataset:** [GitHub](https://github.com/jemimakang/mh_stigma) | [Hugging Face](https://huggingface.co/datasets/jemimakang/mh_stigma)

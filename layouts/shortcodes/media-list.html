@@ -1,0 +1,25 @@
+<div class="media-list">
+{{ range where site.Data.media "group" (.Get "group") }}{{ if not .display_with }}
+<article class="media-item">
+  {{ partial "media-image.html" . }}
+  <div class="media-copy">
+  {{ if .feature_title }}
+    <p class="media-meta">Research coverage</p>
+    <h3>{{ .feature_title }}</h3>
+    {{ with .summary }}<p>{{ . }}</p>{{ end }}
+    {{ $stories := slice . }}
+    {{ range where site.Data.media "display_with" .id }}{{ $stories = $stories | append . }}{{ end }}
+    <ul class="media-stories">{{ range $stories }}
+      <li><a href="{{ .url }}">{{ .title }}</a><p class="media-byline">{{ .outlet }}{{ with .date_label }} &middot; {{ . }}{{ end }}{{ with .authors }} &middot; {{ . }}{{ end }}</p></li>
+    {{ end }}</ul>
+  {{ else }}
+    <p class="media-meta">{{ .outlet }}{{ with .date_label }} &middot; {{ . }}{{ end }}</p>
+    <h3><a href="{{ .url }}">{{ .title }}</a></h3>
+    {{ with .authors }}<p class="media-byline">{{ . }}</p>{{ end }}
+    {{ with .summary }}<p>{{ . }}</p>{{ end }}
+  {{ end }}
+  <p class="media-paper">{{ with .paper }}{{ with site.GetPage . }}<a href="{{ .RelPermalink }}">Related paper: {{ .Title }}</a>{{ end }}{{ else }}<a href="{{ .paper_url }}">Related paper: {{ .paper_title }}</a>{{ end }}</p>
+  </div>
+</article>
+{{ end }}{{ end }}
+</div>

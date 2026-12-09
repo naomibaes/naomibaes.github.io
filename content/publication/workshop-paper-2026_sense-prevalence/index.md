@@ -1,4 +1,5 @@
 ---
+research_stream: methods
 title: 'Threshold-Calibrated Word Sense Disambiguation: Semantic Broadening Without Sense Redistribution in Schizophrenia'
 
 # Authors
@@ -70,7 +71,6 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 related_resources:
-- resources/psychology_corpus
 - resources/sibling
 ---
 {{< presentation-list >}}

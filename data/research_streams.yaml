@@ -1,0 +1,14 @@
+- id: methods
+  title: Computational Methods & Evaluation
+  summary: Methods and benchmarks for studying language, testing models and addressing social scientific questions.
+- id: language-culture
+  title: Language Change & Cultural Change
+  summary: Historical changes in concepts, labels and representations across scientific
+    article abstracts, news media, Google Books and general American English.
+- id: cognition-communication
+  title: Cognition & Communication
+  summary: Meaning, social evaluation and shared understandings expressed through
+    language.
+- id: science-of-science
+  title: Science of Science
+  summary: Research on the structure and development of scientific disciplines.

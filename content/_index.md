@@ -28,34 +28,16 @@ sections:
 
   - block: markdown
     content:
-      title: Research
+      title: ""
       text: |
-        What can changes in language tell us about how societies understand socially important concepts, groups, and public issues? I draw on social psychology and linguistics alongside computational methods to investigate conceptual change and its relationship to broader social and cultural processes.
+        <h2>Recent highlights</h2>
 
-        My research has three interconnected strands:
+        - **2026** — Co-investigator on [MindShift](/awards/#competitive-grants--team-funding), a project awarded **SEK 5.73 million** by Riksbankens Jubileumsfond for 2027–2029.
+        - **November 2026** — [Automatic Evaluation of Mental Health Stigma in Online Communication](/publication/journal-article_2026_aacl-main/) published at AACL 2026. Research funded by the University of Melbourne's [Hallmark Research Initiative](/awards/#competitive-grants--team-funding).
+        - **October 2026** — Joined the University of Tübingen as a postdoctoral researcher in Computational Social Science & NLP.
+        - **September 2026** — PhD conferred by the University of Melbourne. [Thesis record](https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd).
 
-        - **Language and cultural change.** I investigate how the meanings of socially important concepts change over time, including concept creep (the semantic expansion of harm-related concepts), and am extending this interest to how social groups and public issues are represented and framed over time.
-        - **Computational methods and evaluation.** I develop and evaluate interpretable methods and benchmarks for measuring distinct dimensions of lexical semantic change, with particular attention to construct validity.
-        - **Social and psychological applications.** I study mental health concepts, stigma, identity-related language, and dehumanization in historical texts and online discourse.
-
-        [Explore research areas](/research/)
-    design:
-      columns: 1
-      css_class: research-overview-wide
-      spacing:
-        padding: ["1.5rem", "0", "1rem", "0"]
-
-
-  - block: markdown
-    content:
-      title: Selected contributions
-      text: |
-        - **Computational frameworks.** I led the development of [SIBling](https://aclanthology.org/2024.acl-long.76/) (ACL 2024), a general framework for measuring semantic change across Sentiment, Intensity, and Breadth, and [LSC-Eval](https://aclanthology.org/2025.findings-acl.570/) (Findings of ACL 2025), a framework for evaluating semantic change methods using LLM-generated data. I also co-developed the sense relations benchmark [SenseRel](https://www.changeiskey.org/publication/2026-acl/2026.acl.pdf) (ACL 2026).
-        - **Conceptual change in mental health.** SIBling has been applied in multiple studies of semantic shifts in mental health concepts, including [ADHD](https://doi.org/10.1016/j.ssmmh.2026.100710) and [schizophrenia](https://aclanthology.org/2026.lchange-1.5/), to investigate changes in semantic breadth, sentiment and intensity, which are relevant to testing concept creep theory. My earlier research also examined the [semantic inflation of trauma](https://doi.org/10.58734/plc-2023-0002).
-        - **Social and psychological research.** My work also examines [dehumanization](https://ojs.aaai.org/index.php/ICWSM/article/view/42632), [identity-related language](https://doi.org/10.1371/journal.pmen.0000684), and [mental health stigma](https://arxiv.org/abs/2610.02775) in public discourse.
-        - **Research community.** I have served as Program Chair of [LChange'26](https://www.changeiskey.org/event/2026-eacl-lchange/) and Australian English co-lead for [SemEval 2026 Task 7](https://aclanthology.org/2026.semeval-1.455/), alongside reviewing and programme committee service (NLP, Computational Social Science, Psychology).
-
-        [Recent updates](/updates/)
+        [All updates](/updates/) · [Awards, funding & academic service](/awards/)
     design:
       columns: 1
       css_class: research-overview-wide
@@ -66,6 +48,9 @@ sections:
     id: papers
     content:
       title: Featured publications
+      count: 4
+      sort_by: featured_order
+      sort_ascending: true
       filters:
         folders:
           - publication

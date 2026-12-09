@@ -1,12 +1,18 @@
 ---
-title: Invited Talks, Presentations, and Posters
+title: Talks & presentations
 cms_exclude: true
+type: landing
+sections:
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h1>Talks & presentations</h1>
 
-view: card
+        Invited talks, conference presentations, posters and PhD milestones.
 
-image:
-  caption: ''
-  filename: ''
+        {{< talk-groups >}}
+    design:
+      columns: 1
+      css_class: grouped-talks
 ---
-
-Selected talks and presentations, including (i) invited presentations at NLP and semantic change research groups, (ii) conference presentations at ACL, LChange workshops, ICWSM, SASP-ACPID, the Mental Health PhD Program conference, and (iii) program talks showcasing my computational framework for tracing historical lexical semantic change in mental health concepts.
