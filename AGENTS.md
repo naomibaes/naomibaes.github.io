@@ -43,3 +43,6 @@
 - Public attachment labels are Paper, Slides and Poster, without file-format suffixes. Do not render Cite buttons.
 
 - Media entries follow docs/MEDIA.md and data/media.yaml. Distinguish co-authored articles, independent research coverage and syndication; verify bylines and link canonical related papers.
+
+
+- Research-figure captions describe the content and link its source study; avoid unverified claims of conceptual ownership or personal contribution disclaimers.

@@ -1,0 +1,45 @@
+methods:
+  alt: SIBling diagram with axes for Sentiment, Intensity and Breadth.
+  caption: 'SIBling: measuring change in Sentiment, Intensity and Breadth.'
+  source_page: publication/journal-article_2024_ACL_SIBling
+  source_label: SIBling paper
+  asset: media/research-sibling.png
+  source_filename: codex-clipboard-5676ea14-4ae4-4d5c-b8ca-7560492ed377.png
+  sha256: 2caca34b1b8081b382284a8ea4041a643255fa923e1dc5ddafa3cd0808c751c8
+language:
+  alt: Three time-series compare valence, arousal and breadth for schizophrenia and
+    schizophrenic in U.S. news from 1985 to 2025, with shaded uncertainty bands.
+  caption: Schizophrenia and schizophrenic in U.S. news, 1985–2025.
+  source_page: talks/IC2S2_2026
+  source_label: Study presentation
+  asset: media/research-schizophrenia.png
+  source_filename: codex-clipboard-a749ac07-d07e-427e-a706-574958db40d1.png
+  sha256: 2efff071d71dc1e4a86904f26c8b536bb5eace3b4ed160c99a4bfdef6497b78f
+cognition:
+  alt: Dehumanization framework with negative evaluation, moral disgust, animal likeness,
+    mind denial and agency denial.
+  caption: A multidimensional framework for studying dehumanization in language.
+  source_page: publication/journal-article_2026_ICWSM
+  source_label: Study
+  asset: media/research-dehumanization.png
+  source_filename: Dehumanization Framework Infographic.png
+  sha256: 0a1e5048330210f57c9154f16c631725bdc86d99801db26f869211febd0194dd
+framing:
+  alt: 'Duck–rabbit illusion: the same drawing can be interpreted as either a duck
+    or a rabbit.'
+  caption: The duck–rabbit illusion illustrates how the same image can support different
+    interpretations.
+  width: 366
+  height: 321
+  asset: media/research-framing.svg
+  source_filename: framing.svg
+  sha256: c5c819fc83391507fee198ad6e8e46c00e6962e690a27796d6b81c2351ca1afe
+mindshift:
+  alt: 'MindShift: Meaning Change in Mental Health Terminology and Its Impact on Human–AI
+    Interaction.'
+  caption: MindShift, 2027–2029.
+  source_url: https://mindshiftresearch.github.io/
+  source_label: Project website
+  asset: media/research-mindshift.jpeg
+  source_filename: MindShift.jpeg
+  sha256: 1bb2757ec02db7f785153017ac7396bfd192bf0982b203a9db42c433cc3d6ec9

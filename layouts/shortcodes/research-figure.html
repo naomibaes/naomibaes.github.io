@@ -1,0 +1,11 @@
+{{ $figure := index site.Data.research_figures (.Get "id") }}
+{{ $resource := false }}
+{{ with $figure.asset }}{{ $resource = resources.Get . }}{{ else }}{{ with site.GetPage $figure.image_page }}{{ $resource = .Resources.GetMatch $figure.image_filename }}{{ end }}{{ end }}
+{{ if not $resource }}{{ errorf "Missing research figure: %s" (.Get "id") }}{{ end }}
+{{ $isSVG := strings.HasSuffix (lower $resource.Name) ".svg" }}
+{{ $thumb := $resource }}{{ $width := $figure.width }}{{ $height := $figure.height }}
+{{ if not $isSVG }}{{ $thumb = $resource.Process "webp" }}{{ if gt $resource.Width 800 }}{{ $thumb = $resource.Resize "800x webp" }}{{ end }}{{ $width = $thumb.Width }}{{ $height = $thumb.Height }}{{ end }}
+<figure class="research-stream-figure">
+<a href="{{ $resource.RelPermalink }}" target="_blank" rel="noopener" aria-label="Enlarge: {{ $figure.alt }}"><img src="{{ $thumb.RelPermalink }}" width="{{ $width }}" height="{{ $height }}" alt="{{ $figure.alt }}" loading="lazy" decoding="async"></a>
+<figcaption>{{ $figure.caption }} {{ with $figure.source_page }}{{ with site.GetPage . }}<a href="{{ .RelPermalink }}">{{ $figure.source_label }}</a>.{{ end }}{{ else }}{{ with $figure.source_url }}<a href="{{ . }}">{{ $figure.source_label }}</a>.{{ end }}{{ end }}{{ with $figure.creator_name }}<span class="research-figure-credit">Flowchart by <a href="{{ $figure.creator_url }}" target="_blank" rel="noopener">{{ . }}</a>.</span>{{ end }}</figcaption>
+</figure>

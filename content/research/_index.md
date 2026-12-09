@@ -22,7 +22,9 @@ sections:
       text: |
         <h2>Computational Methods &amp; Evaluation</h2>
 
-        **How can we test whether computational measures and models capture the concepts they are intended to represent?**
+        {{< research-figure id="methods" >}}
+
+        **How can we test whether computational measures and models capture the phenomena they are intended to represent?**
 
         I led the development of **SIBling**, which separates semantic change into Sentiment, Intensity and Breadth, and **LSC-Eval**, which uses controlled synthetic data to test methods’ sensitivity to different kinds of change. I also co-developed **SenseRel**, a benchmark of relations between word senses, and a theory-grounded benchmark for evaluating mental health stigma in online communication.
 
@@ -31,51 +33,70 @@ sections:
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
     design:
       columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide research-stream-illustrated
   - block: markdown
     content:
       title: ""
       text: |
         <h2>Language Change &amp; Cultural Change</h2>
 
+        {{< research-figure id="language" >}}
+
         **What do changing word meanings and representations reveal about cultural and psychological change?**
 
-        My established work examines concept creep and semantic change in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, rather than assuming that a concept changes in a single way.
+        My established work examines concept creep and semantic change in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, and links their semantic shifts to cultural shifts (e.g., stigmatization, normalization, pathologization, concept creep).
 
-        Across these studies, I analyse **scientific article abstracts, news media, Google Books and general American English**. Comparing these sources helps distinguish changes in scientific language from changes in wider usage.
+        Across these studies, I use a wide range of text corpora including **scientific article abstracts, news media, Google Books and general American English**.
 
         [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
     design:
       columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide research-stream-illustrated
   - block: markdown
     content:
       title: ""
       text: |
         <h2>Cognition &amp; Communication</h2>
 
+        {{< research-figure id="cognition" >}}
+
         **How are people and groups described and evaluated, and what shared understandings appear in language?**
 
-        My collaborative work examines dehumanization in online communities, mental health stigma, identity-first and person-first language, and lay understandings of the common good. These studies connect language analysis with specific psychological questions about social evaluation, identity and shared meaning.
+        My collaborative work examines dehumanization in online communities, mental health stigma, identity-first and person-first language, and lay understandings of the common good. These studies connect natural language processing with specific psychological questions about social evaluation, identity and shared meaning.
 
         This work also informs evaluation: for example, the stigma benchmark tests whether language models capture forms of stigma that conventional sentiment and toxicity measures may miss.
 
         [Cognition and communication in detail](/research/social-meaning/) · [Papers in this stream](/publication/#cognition-communication)
     design:
       columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide research-stream-illustrated
   - block: markdown
     content:
       title: ""
       text: |
         <h2>Developing directions</h2>
 
+        <h3>Diachronic framing</h3>
+
+        {{< research-figure id="framing" >}}
+
         My developing focus is **diachronic framing**: how ways of representing social groups and public issues change over time, and what those changes reveal about cultural and psychological processes. This extends my work on word meanings towards changing frames and social representations.
 
-        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I am also contributing to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance.
     design:
       columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide research-stream-illustrated
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h3>MindShift</h3>
+
+        {{< research-figure id="mindshift" >}}
+
+        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I am also contributing to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance—and what impact this ultimately has on human–AI interaction.
+    design:
+      columns: 1
+      css_class: research-overview-wide research-stream-illustrated
   - block: markdown
     content:
       title: ""
@@ -84,7 +105,7 @@ sections:
 
         [Projects and pipelines](/project/) · [Code, data and benchmarks](/resources/) · [Talks and presentations](/talks/)
 
-        I also contribute to **[science-of-science research](/publication/#science-of-science)** on scientific recognition, disciplinary organisation and the structure of psychology. My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
+        I have also enjoyed contributing to **[science-of-science research](/publication/#science-of-science)** on predictors of scientific recognition, disciplinary organisation within institutions and the structure of psychology as a scientific discipline. My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
 
         <details>
         <summary>About the text sources</summary>
