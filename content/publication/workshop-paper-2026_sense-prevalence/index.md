@@ -70,7 +70,6 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 related_resources:
-- resources/psychology_corpus
 - resources/sibling
 ---
 {{< presentation-list >}}

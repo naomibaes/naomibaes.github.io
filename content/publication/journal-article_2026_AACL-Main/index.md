@@ -55,6 +55,9 @@ image:
 projects: []
 slides: ""
 presentation_materials:
+  presenters:
+  - Jemima Kang
+  - Alsa Wu
   prepared_by:
   - Jemima Kang
   - Alsa Wu
@@ -76,9 +79,5 @@ publication_notes: Published proceedings metadata verified from ACL Anthology. E
 links:
 - name: Published paper
   url: https://aclanthology.org/2026.aacl-long.120/
-- name: Preprint
-  url: https://arxiv.org/abs/2610.02775
 ---
-## Conference materials
-
-Presentation materials prepared by Jemima Kang and Alsa Wu.
+Presentation materials prepared and presented by Jemima Kang and Alsa Wu.
