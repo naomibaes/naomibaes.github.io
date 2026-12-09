@@ -48,3 +48,5 @@ image:
 projects: []
 slides: ""
 ---
+
+{{< presentation-list >}}

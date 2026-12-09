@@ -33,3 +33,7 @@ See `inventory.csv`, `link-audit.csv`, source metadata in each talk and `slidesh
 Clock times not independently established are recorded as date-only rather than reusing incorrect offsets. NRC’s description title differs from its deck title; the deck title is retained. The official LChange “poster” URL is the same 13-slide deck, so it is hosted once as slides. The original source descriptions and remaining missing facts are preserved rather than filled in speculatively.
 
 No merges, deployment workflows or public preview hosting were invoked. This draft is for Naomi’s review.
+
+## SfS addition
+
+Naomi approved public release of the complete 21-slide SfS flash talk and supplied title image in this chat on 9 December 2026. Added the 30 November 2026 workshop record with separate presenter attribution and related publications/resources; under-review work remains described as under review. Current inventory: 17 event records and 12 distinct hosted slide decks. No SlideShare upload or public workshop programme was found; dates/title/host come from the supplied title slide.

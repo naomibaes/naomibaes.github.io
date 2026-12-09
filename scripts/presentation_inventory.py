@@ -66,7 +66,7 @@ def inventory(root):
             slug, d['title'], d.get('event', ''), str(d.get('date', ''))[:10],
             d.get('presentation_type', ''), '; '.join(d.get('presenters') or []),
             '/talks/' + slug.lower() + '/', source.get('slideshare_url', ''),
-            'Individual SlideShare page retrieved; title/transcript checked' if source.get('slideshare_url') else 'Website record; no matching SlideShare upload',
+            source.get('metadata_status') or ('Individual SlideShare page retrieved; title/transcript checked' if source.get('slideshare_url') else 'Website record; no matching SlideShare upload'),
             'Hosted' if pdf.exists() else ('Not applicable: poster record' if not source.get('slideshare_url') else 'Export needed'),
             pdf.relative_to(root).as_posix() if pdf.exists() else '',
             'Hosted' if poster.exists() else ('Export needed; external evidence retained' if has_poster_record else ''),
