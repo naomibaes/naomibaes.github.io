@@ -11,7 +11,7 @@ sections:
       title: ""
       text: |
         <h1>Research</h1>
-        I study how word meanings change over time, especially when socially important concepts move across scientific writing, news media, and general language. My work combines natural language processing, social psychology, computational social science, and corpus linguistics to examine how concepts become broader, more emotionally intense, more evaluatively charged, or more culturally salient.
+        I study how word meanings change over time, especially when socially important concepts move across scientific article abstracts, news media, Google Books, and general American English. My work combines natural language processing, social psychology, computational social science, and corpus linguistics to examine how concepts become broader, more emotionally intense, more evaluatively charged, or more culturally salient.
 
         My research sits between basic science and substantive application: I develop or extend computational methods for measuring semantic change, then apply them to language about mental health, harm, identity, stigma, and social evaluation.
 

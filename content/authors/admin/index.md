@@ -93,4 +93,6 @@ education:
 
 
 
+<p>Across this work, I analyse scientific article abstracts, news media, Google Books and corpora of general American English, including the Corpus of Historical American English (COHA) and the Corpus of Contemporary American English (COCA).</p>
+
 <p><a href="/awards/">Awards, funding &amp; academic service</a></p>

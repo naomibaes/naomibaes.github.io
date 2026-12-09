@@ -92,6 +92,7 @@
   image_alt: The domed Australian Academy of Science building beneath a blue sky.
   image_style: photo
   image_credit: Robert Bell
+  paper: publication/scientific-eminence-2023
 - id: diverse-research
   group: coverage
   title: Policy advice benefits from diverse research
@@ -100,3 +101,4 @@
   paper_url: https://doi.org/10.1007/s11192-023-04870-8
   paper_title: Scientific eminence and scientific hierarchy
   display_with: science-hierarchy
+  paper: publication/scientific-eminence-2023

@@ -4,7 +4,18 @@
 <section class="publication-stream" aria-labelledby="{{ .id }}">
 <h2 id="{{ .id }}">{{ .title }}</h2><p>{{ .summary }}</p>
 <ol>{{ range (where $papers "Params.research_stream" .id).ByDate.Reverse }}
-<li><p><a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a><br>{{ $names := slice }}{{ range .Params.authors }}{{ $name := . }}{{ if eq . "admin" }}{{ $name = "Naomi Baes" }}{{ end }}{{ $names = $names | append $name }}{{ end }}{{ delimit $names ", " }}<br>{{ .Params.publication_short | default .Params.publication | markdownify }} &middot; {{ .Date | time.Format "2006" }}</p>
+<li>
+<p><a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a></p>
+{{ $names := slice }}{{ range .Params.authors }}{{ $name := . }}{{ if eq . "admin" }}{{ $name = "Naomi Baes" }}{{ end }}{{ $names = $names | append $name }}{{ end }}
+{{ if .Params.collaborative }}
+<p><strong>Collaborative paper</strong>{{ with .Params.contribution }}<br>{{ . }}{{ end }}</p>
+<details><summary>Full author list</summary><p>{{ delimit $names ", " }}</p></details>
+{{ else }}<p>{{ delimit $names ", " }}</p>{{ end }}
+<p>{{ .Params.publication_short | default .Params.publication | markdownify }} &middot; {{ .Date | time.Format "2006" }}</p>
 {{ partial "page_links.html" (dict "page" . "is_list" true) }}
 </li>{{ end }}</ol>
+{{ $related := where $papers "Params.related_streams" "intersect" (slice .id) }}
+{{ with $related }}<p><strong>Related work in other streams</strong></p><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
 </section>{{ end }}
+<section class="publication-stream"><h2>Edited proceedings</h2><p>Editorial and research-community contributions, listed separately from authored research papers.</p><ul>{{ range where site.RegularPages "Section" "editorial" }}<li><p><a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ .Params.contribution }}</p><p>Editors: {{ delimit .Params.editors ", " }}</p><a href="{{ .Params.publication_source }}">Proceedings</a></li>{{ end }}</ul></section>
+<p><a href="https://scholar.google.com/citations?user=AtBlGyEAAAAJ&amp;sortby=pubdate">Full publication record on Google Scholar</a></p>

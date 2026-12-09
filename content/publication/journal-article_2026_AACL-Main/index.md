@@ -1,5 +1,7 @@
 ---
-research_stream: cognition-communication
+research_stream: methods
+related_streams:
+- cognition-communication
 title: 'Automatic Evaluation of Mental Health Stigma in Online Communication'
 
 authors:
