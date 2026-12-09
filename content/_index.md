@@ -6,20 +6,36 @@ type: landing
 
 design:
   # Default section spacing
-  spacing: "3rem"
+  spacing: "2rem"
 
 sections:
   - block: resume-biography-3
     content:
       # Choose a user profile to display (a folder name within content/authors/)
       username: admin
-      text: ""
+      text: |
+        I am a PhD researcher at the University of Melbourne, working at the intersection of social psychology, natural language processing, and computational social science.
+
+        I build tools to measure how word meanings change and apply them to mental health and socially contested language. My research traces how concepts such as *trauma* and *schizophrenia* shift across scientific writing, news media, and general language.
+
+        <details>
+        <summary>Read my full biography</summary>
+
+        <p>Words like <em>trauma</em>, <em>mental illness</em>, and <em>schizophrenia</em> do not stay still. Their meanings shift as concepts move across scientific writing, news media, and general language. These shifts matter because the meanings attached to socially important terms shape how distress, disorder, harm, identity, and social categories are understood, labeled, and responded to.</p>
+
+        <p>I build computational tools to measure this kind of change systematically — and to study semantic change more broadly. My frameworks, <strong>SIBling</strong> and <strong>LSC-Eval</strong>, are designed to detect and evaluate specific kinds of semantic change across domains: whether a word is broadening in scope, gaining emotional intensity, or shifting in evaluative tone. My PhD applies these tools to mental health terms, tracing how words like <em>schizophrenia</em> have changed in use, context, and association over decades of historical text — and what those shifts reveal about how psychological categories are represented and debated in culture. The methods are computational, but the questions are substantive.</p>
+
+        <p>Most recently, I collaborated with Change is Key! (Riksbankens Jubileumsfond) to develop <strong>SenseRel</strong>, a benchmark for evaluating how well language models capture meaning relations at the sense level. I am a PhD researcher at the University of Melbourne working at the intersection of social psychology, natural language processing, and computational social science, supported by the Australian Government Research Training Program Scholarship and ARC-funded Concept Creep research funding.</p>
+
+        </details>
       # Show a call-to-action button under your biography? (optional)
       button:
         text: CV
         url: /resume.pdf
     design:
-      css_class: dark
+      css_class: dark homepage-bio
+      spacing:
+        padding: ["2rem", "0", "2rem", "0"]
       background:
         color: black
         image:
@@ -32,47 +48,46 @@ sections:
           parallax: false
 
   - block: markdown
+    id: research
     content:
-      title: "Methods, tools, and applications"
+      title: Research
       text: |
-        I develop computational tools for measuring how word meanings change over time. My work sits between basic science and application: I build methods for studying semantic change, then apply them to culturally important language about mental health, harm, identity, and social evaluation.
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; margin-top: 1.4rem;">
-
-          <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: #fff;">
-            <h3 style="margin-top: 0;">SIBling</h3>
-            <p>A multidimensional framework for measuring semantic change across <strong>Sentiment</strong>, <strong>Intensity</strong>, and <strong>Breadth</strong>.</p>
-            <p style="font-size: 0.95rem;">Useful for studying broadening, emotional intensification, evaluative shift, concept creep, and changing mental health language.</p>
-            <p><a href="/publication/journal-article_2024_acl_sibling/">Paper</a> · <a href="https://github.com/naomibaes/lexical_semantic_change_framework">Code</a></p>
+        <div class="homepage-research-grid">
+          <div class="homepage-research-card">
+            <h3>Methods &amp; tools</h3>
+            <p>Frameworks and benchmarks for interpretable semantic change: <strong>SIBling</strong>, <strong>LSC-Eval</strong>, and <strong>SenseRel</strong>.</p>
+            <p><a href="/research/methods-tools/">Explore methods &amp; tools</a></p>
           </div>
-
-          <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: #fff;">
-            <h3 style="margin-top: 0;">LSC-Eval</h3>
-            <p>An evaluation framework for testing whether semantic change methods detect specific kinds of change under controlled conditions.</p>
-            <p style="font-size: 0.95rem;">Useful for method evaluation, synthetic diachronic corpora, benchmarking, and interpretable NLP.</p>
-            <p><a href="/publication/journal-article_2025_acl-findings/">Paper</a> · <a href="https://github.com/naomibaes/LSCD_method_evaluation">Code</a></p>
+          <div class="homepage-research-card">
+            <h3>Mental health</h3>
+            <p>How psychological concepts change in meaning, severity, and use across scientific writing, news media, and general language.</p>
+            <p><a href="/research/mental-health-language/">Explore mental health research</a></p>
           </div>
-
-          <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: #fff;">
-            <h3 style="margin-top: 0;">Applications</h3>
-            <p>I apply these methods to socially and psychologically important terms, using changes in word meaning as evidence relevant to broader conceptual change.</p>
-            <p style="font-size: 0.95rem;">My main focus has been on the mental health domain, including <em>mental health</em>, <em>mental illness</em>, <em>schizophrenia</em>, and <em>schizophrenic</em>.</p>
-            <p><a href="/research/mental-health-language/">Mental health</a> · <a href="/research/social-meaning/">Social meaning</a></p>
+          <div class="homepage-research-card">
+            <h3>Social meaning</h3>
+            <p>Computational studies of dehumanization, stigma, identity language, and social evaluation in contested discourse.</p>
+            <p><a href="/research/social-meaning/">Explore social meaning</a></p>
           </div>
-
         </div>
+
+        <div class="homepage-section-link"><a href="/research/">Explore all research</a> · <a href="/resources/">Code, data, and benchmarks</a></div>
     design:
       columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide homepage-compact
       spacing:
-        padding: ["2rem", "0", "2rem", "0"]
+        padding: ["2rem", "0", "1rem", "0"]
 
   - block: markdown
     content:
       title: Highlights
       text: |
 
-        Selected work showing methodological contribution, uptake, and recognition.
+        - **Research uptake:** SIBling has been applied and extended to track semantic change in Japanese economic news and mental health concepts.
+        - **Community leadership:** Program Chair for [LChange’26](https://www.changeiskey.org/event/2026-eacl-lchange/) and Australian English co-lead for SemEval 2026 Task 7.
+        - **Research support:** Australian Government Research Training Program Scholarship, Change is Key! internship, and ARC Concept Creep funding.
+
+        <details class="homepage-highlights-details">
+        <summary>More on contributions, uptake, and recognition</summary>
 
         - **SIBling — reusable framework for measuring semantic change:** Lead author, [**ACL 2024 Main**](https://naomibaes.github.io/publication/journal-article_2024_acl_sibling/). Introduced a multidimensional framework and toolkit for measuring semantic change across **Sentiment, Intensity, and Breadth**. **Impact:** provides a way to distinguish broadening, emotional intensification, and evaluative shift rather than collapsing them into a single change score. **Uptake:** applied and extended in [computational linguistics](https://www.changeiskey.org/event/2026-eacl-lchange/slides/18.pdf) to track semantic change in Japanese economic news, and in social psychology to study concept creep in mental health concepts. [[paper](https://aclanthology.org/2024.acl-long.76/) · [code](https://github.com/naomibaes/lexical_semantic_change_framework)]
 
@@ -88,6 +103,8 @@ sections:
 
         - **Awards and research support:** Australian Government Research Training Program Scholarship; Change is Key! international research internship; ARC Concept Creep dissemination funding; University of Melbourne Hallmark Research Initiative support for Fighting Harmful Online Communication.
 
+        </details>
+
         <div style="text-align: center; margin-top: 1.2rem;">
           <a href="/updates/" style="display: inline-block; padding: 0.45rem 0.85rem; border: 1px solid #d1d5db; border-radius: 0.45rem; text-decoration: none; font-size: 0.9rem; font-weight: 400;">
             See all updates
@@ -96,28 +113,7 @@ sections:
 
     design:
       columns: 1
-      css_class: research-overview-wide
-      spacing:
-        padding: ["2rem", "0", "2rem", "0"]
-
-  - block: markdown
-    content:
-      title: Research
-      text: |
-        My work clusters around three overlapping streams:
-
-        - **Methods & tools for semantic change:** frameworks, benchmarks, and pipelines for measuring different kinds of meaning change.
-        - **Mental health and conceptual change:** studies of how psychological and mental health concepts change across scientific, media, and general language.
-        - **Social meaning in contested language:** computational social science projects on dehumanization, stigma, identity language, and social evaluation.
-
-        <div style="text-align: center; margin-top: 1.2rem;">
-          <a href="/research/" style="display: inline-block; padding: 0.45rem 0.85rem; border: 1px solid #d1d5db; border-radius: 0.45rem; text-decoration: none; font-size: 0.9rem; font-weight: 400;">
-            Explore research streams
-          </a>
-        </div>
-    design:
-      columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide homepage-compact
       spacing:
         padding: ["2rem", "0", "2rem", "0"]
 
@@ -132,12 +128,13 @@ sections:
     design:
       view: article-grid
       columns: 2
+      css_class: homepage-collection
 
   - block: markdown
     content:
       title: ''
       text: |
-        <div style="text-align: center; margin-top: -3.5rem; margin-bottom: -1rem;">
+        <div style="text-align: center; margin-top: 0; margin-bottom: 0;">
           <a href="/publication/" style="display: inline-block; padding: 0.45rem 0.85rem; border: 1px solid #d1d5db; border-radius: 0.45rem; text-decoration: none; font-size: 0.9rem; font-weight: 400;">
             See all papers
           </a>
@@ -158,10 +155,12 @@ sections:
     design:
       view: article-grid
       columns: 2
+      css_class: homepage-collection
       spacing:
         padding: ["2rem", "0", "0", "0"]
 
   - block: markdown
+    id: invited-talks
     content:
       title: ""
       subtitle: ""
@@ -172,11 +171,12 @@ sections:
           <div style="font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1.5px; color: #777; font-weight: 600; margin-bottom: 0.8rem;">
             Invited Talks
           </div>
-          <div style="display: flex; justify-content: center; align-items: center; gap: 1.4rem; flex-wrap: nowrap; width: 100%; max-width: 620px; margin: 0 auto;">
+          <div style="display: flex; justify-content: center; align-items: center; gap: 1.4rem; flex-wrap: wrap; width: 100%; max-width: 620px; margin: 0 auto;">
             <img src="/media/logos/utrecht-university.svg" alt="Utrecht University" style="max-height: 32px; max-width: 135px; object-fit: contain; opacity: 0.82;">
             <img src="/media/logos/university-of-gothenburg.svg" alt="University of Gothenburg" style="max-height: 46px; max-width: 95px; object-fit: contain; border-radius: 4px; opacity: 0.85;">
             <img src="/media/logos/nrc-canada.jpg" alt="National Research Council Canada" style="max-height: 26px; max-width: 165px; object-fit: contain; opacity: 0.82;">
           </div>
+        </div>
     design:
       columns: '1'
       spacing:
@@ -203,7 +203,7 @@ sections:
         Much of my work begins with a measurement problem: existing methods for detecting semantic change often conflate distinct kinds of shift — broadening is not the same as softening or acquiring negative associations, yet most approaches treat these as one phenomenon. I believe getting measurement to approximate the construct as closely as possible is not a technical detail but a substantive one; imprecise tools produce imprecise claims about how language and culture change. SIBling, LSC-Eval, and SenseRel all emerged from this concern — frameworks designed to make semantic change research more interpretable, more evaluable, and more honest about what is and isn't being measured.
     design:
       columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide homepage-compact
       spacing: 
         padding: ["2rem", "0", "2rem", "0"]
 

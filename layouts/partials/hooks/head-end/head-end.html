@@ -14,3 +14,37 @@
   }
 }
 </style>
+{{ if .IsHome }}
+<style>
+/* Homepage only: retain the theme's colours, type, and portrait styling. */
+.homepage-bio .resume-biography { gap: 2rem; }
+.homepage-bio .resume-biography > div { margin-top: 0; }
+.homepage-compact > .flex { max-width: 900px; width: 100%; }
+.homepage-compact .prose { max-width: 820px; width: 100%; }
+.homepage-compact .mb-6 { margin-bottom: 1rem; }
+.homepage-compact li { margin-bottom: 0.5rem; }
+.homepage-research-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr));
+  gap: 1rem;
+}
+.homepage-research-card {
+  border: 1px solid #e5e7eb;
+  border-radius: 0.8rem;
+  padding: 1rem;
+}
+.homepage-research-card h3 { margin: 0 0 0.75rem; font-size: 1.25rem; }
+.homepage-research-card p { font-size: 1.03rem; line-height: 1.6; margin: 0.75rem 0; }
+.homepage-research-card p:last-child { margin-bottom: 0; }
+.homepage-section-link { text-align: center; margin-top: 1.2rem; }
+.homepage-highlights-details { margin-top: 1rem; }
+.homepage-highlights-details summary { cursor: pointer; font-weight: 600; }
+.homepage-highlights-details summary:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+.homepage-collection .mb-6 { margin-bottom: 1rem; }
+#invited-talks .prose { width: 100%; }
+#invited-talks img { margin: 0; }
+</style>
+{{ end }}
