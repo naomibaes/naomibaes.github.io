@@ -1,0 +1,24 @@
+{{ $talks := (site.GetPage "talks").RegularPages }}
+{{ $groups := slice (dict "id" "invited" "label" "Invited talks & seminars") (dict "id" "conference" "label" "Conference presentations") (dict "id" "posters" "label" "Posters") (dict "id" "milestones" "label" "PhD milestones") }}
+<nav class="talk-group-nav" aria-label="Presentation formats">
+{{ range $groups }}<a href="#{{ .id }}">{{ .label }}</a>{{ end }}
+</nav>
+{{ range $groups }}
+<section class="talk-group" aria-labelledby="{{ .id }}">
+<h2 id="{{ .id }}">{{ .label }}</h2>
+{{ range (where $talks "Params.talk_group" .id).ByDate.Reverse }}
+<article class="talk-entry">
+{{ $event := . }}
+{{ $image := partial "functions/get_featured_image.html" . }}
+{{ with $image }}{{ $thumb := .Resize "480x webp" }}<a class="talk-entry-image" href="{{ $event.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" alt=""></a>{{ end }}
+<div class="talk-entry-copy">
+<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+<p>{{ .Params.event_short | default .Params.event }}</p>
+<p class="talk-entry-meta">{{ .Date | time.Format "2 January 2006" }}{{ with .Params.location }} &middot; {{ . }}{{ end }}</p>
+{{ if .Params.industry_relevant }}<p><span class="talk-badge">Industry-relevant</span></p>{{ end }}
+{{ if not (in .Params.presenters "Naomi Baes") }}<p class="talk-entry-presenter">Presented by {{ delimit .Params.presenters ", " }}</p>{{ end }}
+</div>
+</article>
+{{ end }}
+</section>
+{{ end }}

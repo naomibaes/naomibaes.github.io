@@ -1,4 +1,5 @@
 ---
+talk_group: conference
 title: "A Multidimensional Computational Analysis of Dehumanization in Incel Discourse"
 
 event: "Twentieth International AAAI Conference on Web and Social Media (ICWSM 2026)"

@@ -66,6 +66,7 @@ sections:
       title: ""
       text: |
         <h2>Recent highlights</h2>
+
         - **November 2026** — [Automatic Evaluation of Mental Health Stigma in Online Communication](/publication/journal-article_2026_aacl-main/) published at AACL 2026.
         - **October 2026** — Joined the University of Tübingen as a postdoctoral researcher in Computational Social Science & NLP.
         - **September 2026** — PhD conferred by the University of Melbourne.

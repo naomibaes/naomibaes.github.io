@@ -1,4 +1,5 @@
 ---
+talk_group: conference
 title: "A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications"
 
 event: "The 62nd Annual Meeting of the Association for Computational Linguistics (ACL 2024)"

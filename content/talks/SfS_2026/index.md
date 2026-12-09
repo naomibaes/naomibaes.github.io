@@ -1,4 +1,5 @@
 ---
+talk_group: conference
 title: A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications
 event: SfS Workshop, Seminar für Sprachwissenschaft
 date: '2026-11-30'

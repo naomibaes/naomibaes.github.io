@@ -47,3 +47,18 @@
 .media-item .media-paper { font-size: .95rem; margin-top: 1rem; }
 .media-item a { overflow-wrap: anywhere; }
 </style>
+
+<style>
+.talk-group-nav { display: flex; flex-wrap: wrap; gap: .6rem; margin-block: 1.5rem 2rem; }
+.talk-group-nav a { padding: .5rem .75rem; border: 1px solid currentColor; border-radius: .4rem; font-size: .9rem; text-decoration: none; }
+.talk-group h2 { scroll-margin-top: 6rem; margin-top: 2.5rem; }
+.talk-entry { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-block: 1.5rem; border-top: 1px solid currentColor; }
+.talk-entry-image { display: block; max-width: 240px; align-self: start; }
+.talk-entry-image img { width: 100%; height: auto; margin: 0; border-radius: .3rem; }
+.talk-entry h3 { margin: 0 0 .6rem; font-size: 1.1rem; line-height: 1.4; }
+.talk-entry p { margin: .4rem 0; }
+.talk-entry-copy { min-width: 0; }
+.talk-entry-meta, .talk-entry-presenter { font-size: .9rem; }
+.talk-badge { display: inline-block; font-size: .8rem; border: 1px solid currentColor; border-radius: 1rem; padding: .15rem .6rem; }
+@media (min-width: 640px) { .talk-entry { grid-template-columns: 150px minmax(0, 1fr); gap: 1.5rem; } .talk-entry:not(:has(.talk-entry-image)) { grid-template-columns: minmax(0, 1fr); } }
+</style>

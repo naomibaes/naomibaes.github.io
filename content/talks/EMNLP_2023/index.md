@@ -1,4 +1,5 @@
 ---
+talk_group: conference
 title: "Semantic Shifts in Mental Health-Related Concepts"
 
 event: The 4th International Workshop on Computational Approaches to Historical Language Change 2023 (LChange'23), collocated with the Empirical Methods in Natural Language Processing (EMNLP) 2023 Conference (Singapore)

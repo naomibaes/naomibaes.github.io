@@ -57,6 +57,7 @@ sections:
       title: ""
       text: |
         <h2>Projects & research tools</h2>
+
         - **[SIBling](/project/sibling/)** — A framework for measuring sentiment, intensity and breadth in semantic change.
         - **[Synthetic-LSC pipeline](/project/synthetic-lsc_pipeline/)** — Synthetic data for evaluating dimensions of semantic change.
         - **[Sense tracking pipeline](/project/sense_prevalence/)** — Tracking word-sense prevalence in historical text.

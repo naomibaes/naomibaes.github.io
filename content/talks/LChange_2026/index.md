@@ -1,4 +1,5 @@
 ---
+talk_group: posters
 title: "Threshold-Calibrated Word Sense Disambiguation: Semantic Broadening Without Sense Redistribution in Schizophrenia"
 
 event: "The 6th International Workshop on Computational Approaches to Language Change (LChange’26), co-located with EACL 2026"

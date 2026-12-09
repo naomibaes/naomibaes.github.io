@@ -1,4 +1,5 @@
 ---
+talk_group: conference
 title: 'Shifting Media Representations of Schizophrenia in U.S. News (1985-2025): A Multidimensional Analysis of Semantic Change'
 authors:
 - admin

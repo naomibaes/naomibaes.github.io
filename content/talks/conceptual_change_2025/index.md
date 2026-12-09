@@ -1,4 +1,5 @@
 ---
+talk_group: invited
 title: "Invited Talk - Dimensions of Semantic Change: Validation and Application of the SIBling Framework"
 event: "Change is Key! – Using LLMs in the Humanities and Social Sciences"
 event_url: "https://www.changeiskey.org/"
