@@ -1,3 +1,31 @@
+- id: shifting-attitudes
+  group: articles
+  title: How our words reveal shifting attitudes to mental health
+  outlet: Pursuit · University of Melbourne
+  date_label: 17 September 2026
+  authors: Jemima Kang, Naomi Baes, Alsa Wu and Nick Haslam
+  url: https://pursuit.unimelb.edu.au/articles/how-our-words-reveal-shifting-attitudes-to-mental-health
+  paper: publication/journal-article_2026_IF_PF
+  summary: How person-first and identity-first language has changed across mental
+    health and disability terms.
+  image: media/shifting-attitudes.png
+  image_alt: A newspaper feature with the headline Coping with ADHD.
+  image_style: photo
+  image_credit: Getty Images
+- id: autistic-person
+  group: articles
+  title: Should you say ‘autistic person’ or ‘person with autism’? Here’s how language
+    has changed
+  outlet: The Conversation
+  date_label: 16 September 2026
+  authors: Co-authored with Jemima Kang, Alsa Wu and Nick Haslam
+  url: https://theconversation.com/should-you-say-autistic-person-or-person-with-autism-heres-how-language-has-changed-289230
+  paper: publication/journal-article_2026_IF_PF
+  summary: Research on changing preferences for person-first and identity-first terminology.
+  image: media/autistic-person.png
+  image_alt: People seated together in a discussion.
+  image_style: photo
+  image_credit: ''
 - id: mental-distress
   group: articles
   title: Mental illness, psychiatric disorder or psychological problem. What should
@@ -8,8 +36,10 @@
   url: https://theconversation.com/mental-illness-psychiatric-disorder-or-psychological-problem-what-should-we-call-mental-distress-226748
   paper: publication/journal-article_2024_6_PLOS Mental Health
   summary: How the language we use for mental ill health has changed over time.
-  image_alt: Study figure showing historical changes in the relative popularity of
-    terms for mental ill health.
+  image_alt: A person resting their head on one hand.
+  image: media/mental-distress.png
+  image_style: photo
+  image_credit: Engin Akyurt / Pexels
 - id: common-good
   group: articles
   title: What does the ‘common good’ actually mean? Our research found common ground
@@ -20,9 +50,10 @@
   url: https://theconversation.com/what-does-the-common-good-actually-mean-our-research-found-common-ground-across-the-political-divide-220843
   paper: publication/journal-article_2024_4_BJSP
   summary: Exploring shared understandings of the common good across political differences.
-  image: media/common-good.svg
-  image_alt: Illustration linking people, processes and outcomes as aspects of the
-    common good.
+  image: media/common-good.png
+  image_alt: People walking through a public indoor space, viewed from above.
+  image_style: photo
+  image_credit: Timon Studler / Unsplash
 - id: anxiety-depression
   group: articles
   title: Do we think about anxiety and depression differently now?
@@ -32,8 +63,10 @@
   url: https://pursuit.unimelb.edu.au/articles/do-we-think-about-anxiety-and-depression-differently-now
   paper: publication/journal-article_2023_06_PLOSOne
   summary: A corpus study of changing meanings of anxiety and depression.
-  image_alt: Study figure showing changes in the relative frequency of depression,
-    disorder and symptom across decades.
+  image_alt: A hand painting the word depression in blue.
+  image: media/anxiety-depression.png
+  image_style: photo
+  image_credit: Getty Images
 - id: science-hierarchy
   group: coverage
   title: In the Academy of Science, are some sciences more equal than others?
@@ -46,8 +79,10 @@
   summary: Media coverage of our research on scientific recognition and fellowship
     in the Australian Academy of Science.
   feature_title: Science of science
-  image: media/science-of-science.svg
-  image_alt: Illustration of diverse research fields connected around a learned academy.
+  image: media/science-of-science.png
+  image_alt: The domed Australian Academy of Science building beneath a blue sky.
+  image_style: photo
+  image_credit: Robert Bell
 - id: diverse-research
   group: coverage
   title: Policy advice benefits from diverse research

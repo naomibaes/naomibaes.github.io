@@ -2,5 +2,5 @@
 {{ with .image }}{{ $image = resources.Get . }}{{ else }}{{ with .paper }}{{ with site.GetPage . }}{{ $image = .Resources.GetMatch "featured*" }}{{ end }}{{ end }}{{ end }}
 {{ with $image }}
   {{ if ne .MediaType.SubType "svg" }}{{ $image = .Resize "640x webp" }}{{ end }}
-  <div class="media-thumbnail"><img src="{{ $image.RelPermalink }}" alt="{{ $.image_alt }}" {{ if ne $image.MediaType.SubType "svg" }}width="{{ $image.Width }}" height="{{ $image.Height }}"{{ else }}width="640" height="420"{{ end }} loading="lazy" decoding="async"></div>
+  <figure class="media-thumbnail {{ if eq $.image_style "photo" }}media-photo{{ end }}"><img src="{{ $image.RelPermalink }}" alt="{{ $.image_alt }}" {{ if ne $image.MediaType.SubType "svg" }}width="{{ $image.Width }}" height="{{ $image.Height }}"{{ else }}width="640" height="420"{{ end }} loading="lazy" decoding="async">{{ with $.image_credit }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>
 {{ end }}

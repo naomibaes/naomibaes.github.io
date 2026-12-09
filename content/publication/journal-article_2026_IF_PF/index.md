@@ -53,3 +53,5 @@ image:
 projects: []
 slides: ""
 ---
+
+{{< related-media >}}
