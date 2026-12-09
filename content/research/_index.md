@@ -10,9 +10,9 @@ sections:
       text: |
         <h1>Research</h1>
 
-        How can computational methods help us understand changing language, cultural representations and social understanding? My research connects **natural language processing, computational social science and social psychology** through three questions: how to measure meaning, how it changes over time, and how people and groups are represented in language.
+        My research brings together **psychology, linguistics and natural language processing** to investigate meaning, social representations and cultural change.
 
-        I develop and evaluate methods alongside substantive studies, so that the concepts we want to understand guide how we measure them.
+        I draw on psychological and linguistic theory to develop and evaluate computational methods, and use these methods to address questions across psychology and other social sciences at scale.
     design:
       columns: 1
       css_class: research-overview-wide
@@ -28,7 +28,7 @@ sections:
 
         I led the development of **SIBling**, which separates semantic change into Sentiment, Intensity and Breadth, and **LSC-Eval**, which uses controlled synthetic data to test methods’ sensitivity to different kinds of change. I also co-developed **SenseRel**, a benchmark of relations between word senses, and a theory-grounded benchmark for evaluating mental health stigma in online communication.
 
-        These contributions connect methodological development with construct validity: checking what a measure detects, rather than treating every change score as evidence of the same phenomenon.
+        Psychological theory and human judgments inform how I design and evaluate computational measures. For example, SIBling combines corpus analysis with human valence and arousal ratings to distinguish affective dimensions of change. This connects linguistic theories of meaning with construct validity: checking whether measures capture the phenomena they are intended to represent.
 
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
     design:
@@ -44,7 +44,7 @@ sections:
 
         **What do changing word meanings and representations reveal about cultural and psychological change?**
 
-        My established work examines concept creep and semantic change in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, and links their semantic shifts to cultural shifts (e.g., stigmatization, normalization, pathologization, concept creep).
+        My established work draws on **historical semantics and psychological research on concept creep** to examine changes in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, and links their semantic shifts to cultural shifts (e.g., stigmatization, normalization, pathologization, concept creep).
 
         Across these studies, I use a wide range of text corpora including **scientific article abstracts, news media, Google Books and general American English**.
 
