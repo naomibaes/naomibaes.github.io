@@ -52,4 +52,18 @@ sections:
       css_class: research-overview-wide
       spacing:
         padding: ["2rem", "0", "2rem", "0"]
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h2>Projects & research tools</h2>
+        - **[SIBling](/project/sibling/)** — A framework for measuring sentiment, intensity and breadth in semantic change.
+        - **[Synthetic-LSC pipeline](/project/synthetic-lsc_pipeline/)** — Synthetic data for evaluating dimensions of semantic change.
+        - **[Sense tracking pipeline](/project/sense_prevalence/)** — Tracking word-sense prevalence in historical text.
+        - **[Mental health stigma benchmark](/project/stigma_benchmark/)** — Human-annotated data for evaluating mental health stigma in online communication.
+
+        [Browse all projects](/project/) · [All code, data & benchmarks](/resources/)
+    design:
+      columns: 1
+      css_class: research-overview-wide
 ---

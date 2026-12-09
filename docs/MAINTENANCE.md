@@ -72,3 +72,9 @@ No issues, comments, email integrations or chat automations are created. One wor
 ## Presentations and posters
 
 Follow [PRESENTATIONS.md](PRESENTATIONS.md) for the permanent intake path, source retrieval, canonical bundle resources, role/date conventions, public-release gate, export backlog and review evidence. [The presentation inventory](presentations/inventory.csv) is generated from canonical talk metadata; [SlideShare metadata](presentations/slideshare-metadata.json) preserves the retrieved original descriptions. Run `python scripts/presentation_intake.py` for read-only file matching, `python scripts/presentation_inventory.py` to refresh the inventory, and `python scripts/presentation_inventory.py --check` alongside the normal build/validator commands. Future additions should need only an exported PDF and a short instruction when event metadata already exists online.
+
+## Navigation and content hierarchy
+
+The main navigation is About, Research, Publications, Talks and Media. Preserve /resources/, /project/, /awards/ and /updates/ as accessible pages rather than deleting records to shorten navigation. Research contains concise links to the existing projects and the resource catalogue. About links to awards/funding/service; the homepage has three brief recent highlights and links to the full Updates archive. The CV is the comprehensive academic record; it does not replace these reader-facing website routes. The CV button remains withheld until its source is updated.
+
+Update homepage highlights selectively from verified canonical records and keep the full chronology in Updates. Do not copy long award/funding lists into the biography or homepage. Detailed awards, support and service remain on /awards/; no amounts or roles are removed as part of this navigation change. Do not replace the current research streams with provisional positioning labels without approval.
