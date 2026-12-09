@@ -1,35 +1,7 @@
 {
   "reason": "Existing debt audited 2026-12-09; remove entries as fixed; additions require review.",
   "issues": [
-    "link|/news/conferences/index.html|missing /publication/preprint_2025/",
-    "metadata|content/publication/journal-article_2022_Frontiers_Psychology/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2022_Frontiers_Psychology/index.md|template example association",
-    "metadata|content/publication/journal-article_2022_Frontiers_Psychology/index.md|unnamed custom link",
-    "metadata|content/publication/journal-article_2023_06_PLOSOne/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2023_06_PLOSOne/index.md|template example association",
-    "metadata|content/publication/journal-article_2023_12_EMNLP/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2023_12_EMNLP/index.md|template example association",
-    "metadata|content/publication/journal-article_2023_12_EMNLP/index.md|unnamed custom link",
-    "metadata|content/publication/journal-article_2023_PLC/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2023_PLC/index.md|template example association",
-    "metadata|content/publication/journal-article_2023_PLC/index.md|unnamed custom link",
-    "metadata|content/publication/journal-article_2024_4_BJSP/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2024_4_BJSP/index.md|template example association",
-    "metadata|content/publication/journal-article_2024_4_BJSP/index.md|unnamed custom link",
-    "metadata|content/publication/journal-article_2024_6_PLOS Mental Health/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2024_6_PLOS Mental Health/index.md|template example association",
-    "metadata|content/publication/journal-article_2024_6_PLOS Mental Health/index.md|unnamed custom link",
-    "metadata|content/publication/journal-article_2024_ACL_SIBling/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2024_ACL_SIBling/index.md|template example association",
-    "metadata|content/publication/journal-article_2024_ACL_SIBling/index.md|unnamed custom link",
-    "metadata|content/publication/journal-article_2024_JSP/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2024_JSP/index.md|template example association",
-    "metadata|content/publication/journal-article_2024_JSP/index.md|unnamed custom link",
-    "metadata|content/publication/journal-article_2025_ACL-Findings/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2025_ACL-Findings/index.md|template example association",
     "metadata|content/publication/journal-article_2026_AACL-Main/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/journal-article_2026_ACL-Main/index.md|DOI needs verification (may be unavailable)",
-    "metadata|content/publication/workshop-paper-2026_sense-prevalence/index.md|template example association",
-    "metadata|content/research/methods-tools/_index.md|missing YAML front matter"
+    "metadata|content/publication/journal-article_2026_ACL-Main/index.md|DOI needs verification (may be unavailable)"
   ]
 }

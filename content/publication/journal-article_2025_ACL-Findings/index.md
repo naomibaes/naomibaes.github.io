@@ -15,7 +15,7 @@ authors:
 author_notes:
 
 date: '2025-07-28T07:43:00Z'
-doi: ''
+doi: "10.18653/v1/2025.findings-acl.570"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -71,6 +71,6 @@ projects: []
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
-slides: example
+slides: ""
 ---
 

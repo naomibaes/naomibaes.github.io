@@ -5,7 +5,7 @@ authors:
 - Henry Speagle
 - Nick Haslam
 date: "2022-05-30T00:00:00Z"
-doi: ""
+doi: "10.3389/fpsyg.2022.870549"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -30,7 +30,7 @@ tags:
 featured: false
 
 links:
-- name: 
+- name: Related resource
   url: 'https://x.com/naomi_baes/status/1533420005123321856'
 url_pdf: 'https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2022.870549/full'
 url_code: 'https://osf.io/5nzse/'
@@ -53,14 +53,13 @@ image:
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `internal-project` references `content/project/internal-project/index.md`.
 #   Otherwise, set `projects: []`.
-projects:
-- internal-project
+projects: []
 
 # Slides (optional).
 #   Associate this publication with Markdown slides.
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
-slides: example
+slides: ""
 ---
 

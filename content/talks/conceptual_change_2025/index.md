@@ -1,7 +1,7 @@
 ---
 title: "Invited Talk - Dimensions of Semantic Change: Validation and Application of the SIBling Framework"
 event: "Change is Key! – Using LLMs in the Humanities and Social Sciences"
-event_url: "https://www.gu.se/en/event/change-is-key-using-llms-in-the-humanities-and-social-sciences"
+event_url: "https://www.changeiskey.org/"
 location: "University of Gothenburg, Dept. of Philosophy, Linguistics & Theory of Science"
 address:
   city: Gothenburg
@@ -34,3 +34,5 @@ tags:
   - NLP
   - Computational Social Science
 ---
+
+The original university event listing is no longer available. Original address: `https://www.gu.se/en/event/change-is-key-using-llms-in-the-humanities-and-social-sciences`.
