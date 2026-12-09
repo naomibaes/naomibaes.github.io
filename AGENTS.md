@@ -41,3 +41,5 @@
 - Talk location labels include countries. Online/remote talks identify the host country separately and do not imply physical attendance.
 
 - Public attachment labels are Paper, Slides and Poster, without file-format suffixes. Do not render Cite buttons.
+
+- Media entries follow docs/MEDIA.md and data/media.yaml. Distinguish co-authored articles, independent research coverage and syndication; verify bylines and link canonical related papers.

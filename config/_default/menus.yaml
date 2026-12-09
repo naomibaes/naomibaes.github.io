@@ -31,3 +31,7 @@ main:
   - name: Code & Data
     url: resources/
     weight: 35
+
+  - name: Media
+    url: media/
+    weight: 45

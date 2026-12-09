@@ -1,0 +1,47 @@
+- id: mental-distress
+  group: articles
+  title: Mental illness, psychiatric disorder or psychological problem. What should
+    we call mental distress?
+  outlet: The Conversation
+  date_label: June 2024
+  authors: Nick Haslam and Naomi Baes
+  url: https://theconversation.com/mental-illness-psychiatric-disorder-or-psychological-problem-what-should-we-call-mental-distress-226748
+  paper: publication/journal-article_2024_6_PLOS Mental Health
+  summary: How the language we use for mental ill health has changed over time.
+- id: common-good
+  group: articles
+  title: What does the ‘common good’ actually mean? Our research found common ground
+    across the political divide
+  outlet: The Conversation
+  date_label: January 2024
+  authors: Melissa Wheeler, Naomi Baes, Samuel Wilson and Vlad Demsar
+  url: https://theconversation.com/what-does-the-common-good-actually-mean-our-research-found-common-ground-across-the-political-divide-220843
+  paper: publication/journal-article_2024_4_BJSP
+  summary: Exploring shared understandings of the common good across political differences.
+- id: anxiety-depression
+  group: articles
+  title: Do we think about anxiety and depression differently now?
+  outlet: Pursuit · University of Melbourne
+  date_label: 5 July 2023
+  authors: Nick Haslam, Naomi Baes, Ekaterina Vylomova and Yu Xiao
+  url: https://pursuit.unimelb.edu.au/articles/do-we-think-about-anxiety-and-depression-differently-now
+  paper: publication/journal-article_2023_06_PLOSOne
+  summary: A corpus study of changing meanings of anxiety and depression.
+- id: science-hierarchy
+  group: coverage
+  title: In the Academy of Science, are some sciences more equal than others?
+  outlet: Cosmos · archived on ConnectSci
+  date_label: 5 November 2023
+  authors: Petra Stock
+  url: https://connectsci.au/news/news-parent/5791/In-the-Academy-of-Science-are-some-sciences-more
+  paper_url: https://doi.org/10.1007/s11192-023-04870-8
+  paper_title: Scientific eminence and scientific hierarchy
+  summary: Coverage of Nick Haslam and Naomi Baes’s study of fellowship in the Australian
+    Academy of Science, featuring comments from Nick Haslam.
+- id: diverse-research
+  group: coverage
+  title: Policy advice benefits from diverse research
+  outlet: Cosmos · archived on ConnectSci
+  url: https://connectsci.au/news/news-parent/5790/Policy-advice-benefits-from-diverse-research
+  paper_url: https://doi.org/10.1007/s11192-023-04870-8
+  paper_title: Scientific eminence and scientific hierarchy

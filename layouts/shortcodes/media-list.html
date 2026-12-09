@@ -1,0 +1,11 @@
+<div class="media-list">
+{{ range where site.Data.media "group" (.Get "group") }}
+<article class="media-item">
+  <p class="media-meta">{{ .outlet }}{{ with .date_label }} · {{ . }}{{ end }}</p>
+  <h3><a href="{{ .url }}">{{ .title }}</a></h3>
+  {{ with .authors }}<p class="media-byline">{{ . }}</p>{{ end }}
+  {{ with .summary }}<p>{{ . }}</p>{{ end }}
+  <p class="media-paper">{{ with .paper }}{{ with site.GetPage . }}<a href="{{ .RelPermalink }}">Related paper: {{ .Title }}</a>{{ end }}{{ else }}<a href="{{ .paper_url }}">Related paper: {{ .paper_title }}</a>{{ end }}</p>
+</article>
+{{ end }}
+</div>
