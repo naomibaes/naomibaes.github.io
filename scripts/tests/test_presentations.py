@@ -1,5 +1,7 @@
 """Protect provenance, canonical PDF storage and event identity gates."""
 import hashlib
+import csv
+import io
 import importlib.util
 from pathlib import Path
 import tempfile
@@ -28,6 +30,16 @@ class PresentationTests(unittest.TestCase):
         path = root/'docs/presentations'
         path.mkdir(parents=True)
         (path/'pending.yaml').write_text('[]', encoding='utf-8')
+
+    def test_inventory_order_is_identical_on_windows_and_linux(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self.pending(root)
+            self.make_record(root, slug='Zebra')
+            self.make_record(root, slug='apple')
+            rendered, _ = validator.inventory(root)
+            rows = list(csv.DictReader(io.StringIO(rendered)))
+            self.assertEqual([row['id'] for row in rows], ['apple', 'Zebra'])
 
     def test_unapproved_pdf_cannot_pass_even_when_draft(self):
         with tempfile.TemporaryDirectory() as temp:

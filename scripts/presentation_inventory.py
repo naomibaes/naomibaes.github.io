@@ -25,7 +25,7 @@ def read_record(path):
 
 def inventory(root):
     rows, errors, hashes, identities = [], [], {}, set()
-    for path in sorted((root / 'content/talks').glob('*/index.md')):
+    for path in sorted((root / 'content/talks').glob('*/index.md'), key=lambda p: p.parent.name.casefold()):
         d = read_record(path)
         source = d.get('presentation_source') or {}
         slug = path.parent.name

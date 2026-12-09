@@ -17,10 +17,10 @@ The supplied internal seminars and completion seminar are already publicly viewa
 
 ## Validation
 
-- Eight unit tests pass, including provenance/hash, duplicate-PDF/event and unapproved-draft-PDF guards.
+- Nine unit tests pass, including provenance/hash, duplicate-PDF/event and unapproved-draft-PDF guards.
 - Hugo extended 0.136.5 production build succeeds: 189 pages, six paginator pages; no generated output committed.
 - Pagefind 1.3.0 succeeds: 122 indexed pages. Its existing full-body indexing warning remains; search configuration was not changed.
-- Presentation inventory/canonical PDF checks pass. All 16 event routes exist; all eleven built PDFs match source hashes and return HTTP 200 with application/pdf under desktop and mobile user agents.
+- Presentation inventory/canonical PDF checks pass. Linux CI exposed platform-dependent path sorting; inventory ordering is now explicitly case-insensitive, with a cross-platform regression test. All 16 event routes exist; all eleven built PDFs match source hashes and return HTTP 200 with application/pdf under desktop and mobile user agents.
 - Site validator: zero duplicate publication groups, zero new issues. Two existing DOI-verification baseline entries remain unchanged.
 - Audited 21 baseline/profile presentation/poster links: 20 return HTTP 200; obsolete ICWSM upload returns 410 and has been replaced with a verified public re-upload. Full-site external checks: no HTTP 404/410; 12 blocked/uncertain publisher, institutional and profile links remain for manual review (the initial pass had eight; four University of Melbourne endpoints returned 403 on the final pass).
 - Visual review in the local browser at normal desktop width and 390 × 844: ICWSM, completion seminar and publication cross-links render without horizontal overflow (375px content viewport at 390px window width). Jemima’s role and completion supervisors were verified in rendered content. Light/dark appearance and keyboard traversal were checked, and local search returned 71 SIBling results including presentation pages. The in-app browser did not apply zoom shortcuts, so actual 200% browser zoom remains unverified. No full accessibility audit is claimed.
