@@ -1,3 +1,10 @@
+# Naomi Baes — academic website
+
+Maintenance instructions: [AGENTS.md](AGENTS.md). Local checks, content intake and review workflow: [docs/MAINTENANCE.md](docs/MAINTENANCE.md). Initial prioritized findings: [docs/AUDIT.md](docs/AUDIT.md).
+
+Changes use separate branches and draft pull requests. Never merge or deploy without Naomi's approval. The existing Hugo Blox template documentation and attribution follow.
+
+---
 # [Hugo Academic CV Theme](https://github.com/HugoBlox/theme-academic-cv)
 
 [![Screenshot](.github/preview.webp)](https://hugoblox.com/templates/)

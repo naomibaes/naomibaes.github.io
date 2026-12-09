@@ -1,0 +1,28 @@
+name: Website content update
+description: Supply verified facts once for a publication, project, award, talk, news item or software resource.
+title: 'Website update: '
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Content type
+      options: [Publication, Research project, Award or funding, Invited talk, News, Software or data resource]
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Verified facts and primary sources
+      description: Include title, dates, people in order, venue or host, status, DOI/URL and your contribution. Public information only.
+    validations:
+      required: true
+  - type: textarea
+    id: existing
+    attributes:
+      label: Existing page and relationships
+      description: Link any existing publication, project or talk page; indicate whether this updates an existing item. Preserve its URL.
+  - type: textarea
+    id: decisions
+    attributes:
+      label: Wording or positioning that needs approval
+      description: Note provisional claims, embargoes, featured status, or research-stream choices. Do not infer achievements from a title.

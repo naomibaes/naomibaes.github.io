@@ -1,0 +1,70 @@
+# Website maintenance
+
+The website uses Hugo Blox, Hugo extended **0.136.5**, Go modules and GitHub Pages. Start with [AGENTS.md](../AGENTS.md); [AUDIT.md](AUDIT.md) records the initial evidence and backlog. This workflow does not change hosting or academic categories.
+
+## Safe development and review
+
+1. Fetch origin and inspect status, branch history and existing PRs. Use a fresh codex/<task> branch in a separate worktree from origin/main. Never repurpose the preserved streamline-homepage branch; it predates the current biography.
+2. Record the request, evidence and acceptance criteria. Separate factual/positioning decisions from technical changes.
+3. Make the smallest coherent change, preserving existing URLs. Review staged diff, run validation, and open a draft PR to main. Include before/after screenshots for design work and sources for academic claims.
+4. Naomi reviews the draft and approves substantive decisions. Never merge or deploy automatically. Main pushes already trigger the existing Pages workflow. Manual deploy previews may also publish content: do not invoke them without approval.
+
+## Local checks
+
+Use Python 3.12 and Go (CI pins 1.23.2), plus Hugo extended 0.136.5. CI installs Node 22 and Pagefind 1.3.0 for search validation. PowerShell:
+
+```powershell
+python -m pip install -r scripts/requirements.txt
+python -m unittest discover -s scripts/tests -v
+$env:HUGO_ENVIRONMENT = 'production'
+$env:HUGO_BUILD_WRITESTATS = 'false'
+$env:HUGO_RESOURCEDIR = '.maintenance-build/resources'
+hugo --minify --destination .maintenance-build --baseURL https://naomibaes.github.io/
+npx --yes pagefind@1.3.0 --site .maintenance-build
+python scripts/validate_site.py
+python scripts/validate_site.py --external --report .maintenance-reports/external.json
+```
+
+On POSIX use `export HUGO_ENVIRONMENT=production HUGO_BUILD_WRITESTATS=false HUGO_RESOURCEDIR=.maintenance-build/resources` before the same commands. Build from a clean output directory when changing/removing URLs; remove only the resolved .maintenance-build path in this checkout, then rebuild. Output and reports are ignored; do not build into tracked public/ or commit generated resources.
+
+The validator parses YAML source, checks required publication fields, field shapes and dates, exact normalized title/DOI duplicates, generated href/src/srcset/poster destinations and HTML fragments. It resolves same-site absolute URLs locally, so link checks do not accidentally test the old live site. File names are compared case-sensitively even on Windows. Pagefind paths are checked by the separate CI asset step. It does not execute JavaScript, check CSS URLs, fuzzy duplicate titles, external fragments, scholarly correctness, accessibility conformance, or citation-file equivalence.
+
+The baseline contains 30 existing issues at initial audit. CI fails on new issues and any duplicate group; the report always includes the full backlog and resolved baseline entries. Remove resolved baseline entries in the fixing PR. `--write-baseline` is an explicit bootstrap/review tool, never a routine fix. DOI absence is a verification task, not proof a DOI exists; document verified non-availability before accepting a narrow exception.
+
+External checks deduplicate rendered HTTP(S) links and use bounded parallel GET requests. 404/410 fail; 403/429, timeouts, certificate failures and other server errors are reported for manual review. They are opt-in to avoid flaky PR gates. Review redirects and full reports; a 200 response can still be a soft 404, login page, or wrong paper.
+
+## Reusable content intake
+
+Use the Website content update issue form or provide the same fields in chat: type, verified title/date/status, primary source, contribution, canonical existing page, related pages and approval questions. AI prepares the draft and PR; Naomi supplies only missing facts and approves decisions. Never create placeholder achievements.
+
+| Type | Canonical location and minimum evidence | Reuse and checks |
+| --- | --- | --- |
+| Publication | Existing bundle in content/publication/<stable-slug>/index.md, or new lowercase hyphenated slug. Primary publisher/ACL/DOI record; exact title, ordered authors, date, venue, CSL publication_types list, abstract, DOI if available and paper/code/data links. | Keep one page when a preprint becomes published; update status/links. Verify equal-contribution notes. Use admin for Naomi in new records; preserve coauthors. Attach cite.bib only after checking against the same source. Avoid renaming legacy slugs. |
+| Research project | content/project/<slug>/index.md; verified title, dates/status, collaborators, aims and own role; links to publications/software. | Explain the research question and contribution once. Distinguish planned aims from results. Do not select a provisional stream without approval. |
+| Award or funding | content/awards/_index.md; official announcement, date, awarding body, individual vs team attribution, currency/amount and role if disclosed. | Link a short update to the canonical awards section; do not repeat funding detail in multiple biographies. Do not imply team awards are personal wins. |
+| Invited talk | content/talks/<slug>/index.md; host/event evidence, exact title, time with timezone, location/remote, invited vs conference status, abstract/summary and slides/video if public. | Set date_end and all_day correctly. Link the related paper/project; record who presented. Retain old event URLs even after events pass. |
+| News | Brief dated entry in content/updates/_index.md (current chronological ledger). | Link the canonical publication/talk/award. Do not add a second full record under content/news/ for the same event. Keep existing news URLs intact; migration needs a separate redirect plan. |
+| Software, data or benchmark | content/resources/<slug>/index.md; repository/archive URL, purpose, related paper, license and version/DOI if verified. | Reuse tags benchmark, code, dataset or script as appropriate so existing collections discover it. Cross-link rather than duplicate project descriptions; verify install/use documentation upstream. |
+
+Copy a structurally valid adjacent bundle for the content type, remove all template examples and replace every factual field from evidence. New pages may be draft: true until facts are confirmed; validate with a separate --buildDrafts preview as well as production. Keep date (academic/event date) distinct from publishDate (website visibility). Do not infer publication dates from folder names.
+
+### Bibliography and import policy
+
+Curated publication bundles are the display source for now. publications.bib and individual cite.bib files need a separate reconciliation before they can become a reliable single source. The existing importer opens a PR when publications.bib changes on main; inspect every generated path and metadata diff before any merge. This change makes importer PRs draft. Never import directly into main or allow generated slugs to duplicate existing bundles. A future safe importer should match DOI first, normalized title second, and preserve the original bundle path and manually curated links.
+
+## Recurring audit mechanism (recommended, not activated)
+
+After this PR is approved, run a monthly GitHub Actions schedule using the validation workflow's build and --external check, upload the JSON report and notify on failures. Run a quarterly AI-assisted review against that report: recheck affiliation/CV, publication status, stale event language, metadata, canonical links, mobile/keyboard/search, accessibility, and evidence for featured contributions. Prepare one scoped draft improvement PR at a time; no automatic academic rewrites, merges, or deployments.
+
+The workflow currently supports manual dispatch with an external-link option and PR/maintenance-branch checks. No new recurring schedule or chat automation is enabled by this PR. Scheduled GitHub workflows run from the default branch only, so they cannot operate before approval/merge. Later choose a notification channel and cadence with Naomi. Avoid silently creating GitHub issues or posting messages as part of audits.
+
+## Repository map
+
+- content/authors/admin/index.md: canonical biography, role and affiliation.
+- content/_index.md and content/research/: homepage and current research framing.
+- content/publication/, talks/, project/, resources/: academic bundles.
+- content/updates/_index.md and awards/_index.md: manually curated ledgers; content/news/ contains older event pages.
+- config/_default/: Hugo, menu, SEO, modules and appearance configuration.
+- layouts/partials/hooks/head-end/: local presentation override.
+- .github/workflows/publish.yaml: existing build/search/deploy on main; import-publications.yml: BibTeX-to-PR; updater-wip.yml: starter updater, inactive for this owner.
+- public/, resources/_gen/ and hugo_stats.json: existing tracked generated artifacts. Retained unchanged; future cleanup needs a dedicated PR and build equivalence check.

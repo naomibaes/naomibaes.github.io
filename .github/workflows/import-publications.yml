@@ -40,6 +40,7 @@ jobs:
         id: cpr
         uses: peter-evans/create-pull-request@v5
         with:
+          draft: true
           commit-message: 'content: import publications from Bibtex'
           title: Hugo Blox Builder - Import latest publications
           body: |
