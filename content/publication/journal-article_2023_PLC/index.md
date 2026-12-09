@@ -6,7 +6,7 @@ authors:
 - Michael Zyphur
 - Nick Haslam
 date: "2023-08-11T00:00:00Z"
-doi: ""
+doi: "10.58734/plc-2023-0002"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -34,7 +34,7 @@ tags:
 featured: false
 
 links:
-- name: 
+- name: Related resource
   url: 'https://x.com/naomi_baes/status/1629649620690403328'
 url_pdf: https://intapi.sciendo.com/pdf/10.58734/plc-2023-0002
 url_code: 'https://osf.io/xg758/'
@@ -57,15 +57,14 @@ image:
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `internal-project` references `content/project/internal-project/index.md`.
 #   Otherwise, set `projects: []`.
-projects:
-- internal-project
+projects: []
 
 # Slides (optional).
 #   Associate this publication with Markdown slides.
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
-slides: example
+slides: ""
 ---
 
 This work is the culmination of my Honours thesis. Link to slides: https://www.slideshare.net/slideshow/the-semantic-inflation-of-trauma-in-psychology-naomi-baes-ekaterina-vylomova-mike-j-zyphur-nick-haslam/254846644

@@ -27,3 +27,7 @@ main:
   - name: Projects
     url: project/
     weight: 70
+
+  - name: Code & Data
+    url: resources/
+    weight: 35

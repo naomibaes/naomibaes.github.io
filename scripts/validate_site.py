@@ -71,6 +71,8 @@ def source_issues(root):
             continue
         if path.parent.parent.name != 'publication' or path.name != 'index.md':
             continue
+        if data.get('layout') == 'legacy-redirect':
+            continue
         records.append({'path': rel, 'title': data.get('title'), 'doi': data.get('doi')})
         for field in ('title', 'authors', 'date', 'publication', 'publication_types', 'abstract'):
             if not data.get(field):

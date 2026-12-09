@@ -30,7 +30,7 @@ tags:
 featured: false
 
 links:
-- name: 
+- name: Related resource
   url: 'https://x.com/datepsych/status/1801743065931256167'
 url_pdf: https://www.tandfonline.com/doi/full/10.1080/00224545.2024.2363354#abstract
 url_code: 'https://osf.io/4zkw6'
@@ -53,14 +53,13 @@ image:
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `internal-project` references `content/project/internal-project/index.md`.
 #   Otherwise, set `projects: []`.
-projects:
-- internal-project
+projects: []
 
 # Slides (optional).
 #   Associate this publication with Markdown slides.
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
-slides: example
+slides: ""
 ---
 

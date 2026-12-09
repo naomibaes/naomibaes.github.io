@@ -5,7 +5,7 @@ authors:
 - Nick Haslam
 - Ekaterina Vylomova
 date: "2024-08-11T00:00:00Z"
-doi: ""
+doi: "10.18653/v1/2024.acl-long.76"
 
 # Schedule page publish date (NOT publication's date).
 publishDate: ""
@@ -32,7 +32,7 @@ tags:
 featured: true
 
 links:
-- name: 
+- name: Related resource
   url: 'https://x.com/naomi_baes/status/1822225205822996539'
 url_pdf: https://aclanthology.org/2024.acl-long.76/
 url_code: 'https://github.com/naomibaes/lexical_semantic_change_framework'
@@ -55,15 +55,14 @@ image:
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `internal-project` references `content/project/internal-project/index.md`.
 #   Otherwise, set `projects: []`.
-projects:
-- internal-project
+projects: []
 
 # Slides (optional).
 #   Associate this publication with Markdown slides.
 #   Simply enter your slide deck's filename without extension.
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
-slides: example
+slides: ""
 ---
 
 This work outlines the core of my PhD thesis. See slides from my ACL Main Conference presentation here: [A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications](https://www.slideshare.net/slideshow/a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications/270910049).
