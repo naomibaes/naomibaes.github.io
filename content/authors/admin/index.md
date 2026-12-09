@@ -72,7 +72,7 @@ education:
 
 
 <p>
-  I received my PhD
+  I received my <a href="https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd">PhD</a>
   (<a href="https://psychologicalsciences.unimelb.edu.au/research/msps-research-groups/social-personality-laboratory">Social Psychology</a>
   and
   <a href="https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/alumni">Natural Language Processing</a>)
