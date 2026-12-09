@@ -96,12 +96,12 @@ def inventory(root):
                          type='Coauthored conference presentation materials',
                          presenters='; '.join(materials.get('presenters') or []),
                          website_page='/publication/' + path.parent.name.lower() + '/',
-                         metadata_status='Supplied PDF checked; event date/presenter not recorded',
+                         metadata_status='Supplied PDF checked; event date not recorded' if materials.get('presenters') else 'Supplied PDF checked; event date/presenter not recorded',
                          pdf_availability='Hosted on paper page', local_pdf=pdf.relative_to(root).as_posix(),
                          poster_availability='Hosted (PNG)' if (path.parent / 'poster.png').exists() else '',
                          size_mib=round(pdf.stat().st_size/1048576, 2), migration_status='Local PDF primary',
                          missing_information='Preparation: ' + ', '.join(materials.get('prepared_by') or []) +
-                         '. Not attributed as a personal talk. Presentation date and presenter unverified.'))
+                         ('. Not attributed as a personal talk. Presentation date unverified.' if materials.get('presenters') else '. Not attributed as a personal talk. Presentation date and presenter unverified.')))
     pending = root / 'docs/presentations/pending.yaml'
     for d in yaml.safe_load(pending.read_text(encoding='utf-8')) or []:
         rows.append(dict(id=d['id'], title=d['title'], event=d['event'], date=d['date'],
