@@ -1,7 +1,7 @@
 ---
 title: Computational Methods & Evaluation
 ---
-I develop computational tools for measuring how word meanings change over time. My work sits between basic science and substantive application: I build methods for studying semantic change, then apply them to culturally important language about mental health, harm, identity, and social evaluation.
+I develop computational methods for studying language and evaluating models, with particular strengths in semantic change and construct validity. My work sits between basic science and substantive application: I build methods for studying semantic change, then apply them to culturally important language about mental health, harm, identity, and social evaluation.
 
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; margin-top: 1.4rem;">
 
@@ -24,6 +24,18 @@ I develop computational tools for measuring how word meanings change over time. 
       <p>A threshold-calibrated pipeline for estimating how the prevalence of a word's senses changes across historical corpora.</p>
       <p style="font-size: 0.95rem;">Useful for distinguishing contextual change from shifts in literal, metaphorical, or diagnostic senses.</p>
       <p><a href="/publication/workshop-paper-2026_sense-prevalence/">Project</a></p>
+    </div>
+
+    <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
+      <h3 style="margin-top: 0;">SenseRel</h3>
+      <p>I co-developed a benchmark for evaluating denotational and connotational relations between word senses.</p>
+      <p><a href="/publication/journal-article_2026_acl-main/">Paper and research-visit context</a></p>
+    </div>
+
+    <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
+      <h3 style="margin-top: 0;">Benchmarks for model evaluation</h3>
+      <p>I co-developed a theory-grounded benchmark for evaluating mental health stigma in online communication. My contributions to multilingual evaluation also include Romanian-language annotation for BRIGHTER and Australian English co-leadership for SemEval 2026 Task 7.</p>
+      <p><a href="/publication/journal-article_2026_aacl-main/">Stigma benchmark</a> &middot; <a href="/publication/brighter-2025/">BRIGHTER</a> &middot; <a href="/publication/semeval-2026-task-7/">SemEval Task 7</a></p>
     </div>
 
     <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">

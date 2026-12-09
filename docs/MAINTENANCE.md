@@ -99,3 +99,11 @@ Corpus descriptions name scientific article abstracts, news media, Google Books 
 The homepage is curated rather than a newest-five feed. Exactly four papers are featured, in featured_order: SIBling, LSC-Eval, the mental health stigma benchmark and computational dehumanization. This draft selection foregrounds the signature framework, evaluation, benchmark contribution and substantive computational social science application. ADHD and SenseRel remain in the full Publications page; they are not removed from the portfolio. Keep count: 4 and sort_by: featured_order with ascending order. Propose changes to the selection for Naomi’s review rather than silently allowing a newer publication to replace a foundational one.
 
 The local article-grid view preserves complete scientific figures in the homepage papers block (contain/Fit); other grids retain upstream behavior. Compare this small upstream override when upgrading Hugo Blox.
+
+## Distinct roles for homepage, Research and Publications
+
+The homepage introduces Naomi and shows recent highlights plus four curated papers. Avoid restoring separate long Research and Selected contributions blocks that repeat the bio and the research agenda before readers reach the evidence.
+
+Research explains the questions connecting the three streams, specific contributions and the developing agenda. Its question/contribution paragraphs are not paper abstracts or a second bibliography. Keep leadership language precise (led SIBling/LSC-Eval; co-developed SenseRel and the stigma benchmark; contributor roles for shared benchmarks). Diachronic framing remains explicitly developing; MindShift remains a co-investigator role. Text-source details live here, while biography links to the research agenda. The old research detail routes and resource/project catalogues remain accessible.
+
+Publications is the evidence record: grouped citations, full authorship, contribution labels and materials. Cross-links connect it to Research, but do not replicate the full lists on both pages. Repeating a recognisable framework name is useful; duplicating whole explanations and lists is not. The revised copy is a reviewable draft, not a new claim of research outcomes or independent programme funding.
