@@ -1,0 +1,6 @@
+.maintenance-build/
+.maintenance-reports/
+__pycache__/
+# Build products (existing tracked artifacts remain tracked)
+resources/_gen/
+.hugo_build.lock
