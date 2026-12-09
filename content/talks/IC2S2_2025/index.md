@@ -4,7 +4,7 @@ title: "SIBling: A Multidimensional Framework for Evaluating Lexical Semantic Ch
 event: "11th International Conference on Computational Social Science"
 event_url: "https://ic2s2-2025.org/"
 
-location: "Linköping University, Norrköping"
+location: Linköping University, Norrköping, Sweden
 address:
   street: ''
   city: 'Norrköping'

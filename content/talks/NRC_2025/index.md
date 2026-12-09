@@ -1,7 +1,7 @@
 ---
 title: "Invited Talk - Dimensions of Semantic Change: Validation and Application of the SIBling Framework"
 event: "National Research Council Canada – September 24 – Dimensions of Semantic Change: Validation and Application of the SIBling Framework by Naomi Baes"
-location: "Remote"
+location: 'Remote (host: National Research Council Canada)'
 address:
   city: 
   country: Canada

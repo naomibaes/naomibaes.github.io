@@ -4,7 +4,7 @@ title: 'LSC-Eval: A General Framework to Evaluate Methods for Assessing Dimensio
 event: "The 63rd Annual Meeting of the Association for Computational Linguistics"
 event_url: "https://2025.aclweb.org/"
 
-location: "The Austria Center Vienna"
+location: The Austria Center Vienna
 address:
   street: ''
   city: 'Vienna'

@@ -18,7 +18,7 @@ related_publications:
 related_resources:
 - project/sibling
 - project/synthetic-LSC_pipeline
-location: University of Tübingen
+location: University of Tübingen, Germany
 publishDate: '2026-12-09'
 featured: false
 projects:

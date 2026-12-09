@@ -4,7 +4,7 @@ title: "A Multidimensional Computational Analysis of Dehumanization in Incel Dis
 event: "Twentieth International AAAI Conference on Web and Social Media (ICWSM 2026)"
 event_url: https://www.icwsm.org/2026/program.html
 
-location: "Los Angeles, California"
+location: Los Angeles, California, United States
 address:
   street: ''
   city: 'Los Angeles'

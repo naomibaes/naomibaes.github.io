@@ -88,7 +88,7 @@
   {{ end }}
 <a class="hb-attachment-link {{ if $is_list }}hb-attachment-small{{else}}hb-attachment-large{{end}}" href="{{ $link }}" target="_blank" rel="noopener">
   {{ partial "functions/get_icon" (dict "name" "photo" "attributes" "style=\"height: 1em\" class='inline-block'") }}
-  {{ if strings.HasSuffix (lower $link) ".pdf" }}Poster (PDF){{ else }}{{ i18n "btn_poster" }}{{ end }}
+  {{ if strings.HasSuffix (lower $link) ".pdf" }}Poster (PDF){{ else if strings.HasSuffix (lower $link) ".png" }}Poster (PNG){{ else }}{{ i18n "btn_poster" }}{{ end }}
 </a>
 {{ end }}
 {{ if $page.Params.slides }}

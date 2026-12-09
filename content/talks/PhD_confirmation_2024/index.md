@@ -4,7 +4,7 @@ event: PhD Confirmation Presentation, Melbourne School of Psychological Sciences
 date: '2024-02-25'
 all_day: true
 publishDate: '2026-12-09'
-location: University of Melbourne
+location: University of Melbourne, Australia
 authors:
 - admin
 - Ekaterina Vylomova
@@ -37,5 +37,10 @@ presentation_source:
   notes:
   - 'Actual event date confirmed by Naomi: 25 February 2024. Upload date 9 March 2024 is not the event date. Exact clock time unverified. Export 50-slide PDF; original public description preserved; no new summary inferred.'
 event_short: PhD Confirmation Presentation
+image:
+  caption: Naomi Baes presenting her PhD confirmation seminar, 25 February 2024.
+  alt_text: Naomi Baes explaining the Sentiment, Intensity and Breadth framework at her PhD confirmation seminar.
+  focal_point: Right
+  preview_only: false
 ---
 {{< presentation-details >}}

@@ -4,7 +4,7 @@ title: "The Semantic Inflation of 'Trauma' in Psychology"
 event: Computational Cognitive Sciences Laboratory, Complex Human Data Hub, University of Melbourne
 event_url: 
 
-location: Melbourne Connect
+location: Melbourne Connect, Australia
 address:
   street: 700 Swanston St, Carlton VIC  
   city: 'Melbourne'

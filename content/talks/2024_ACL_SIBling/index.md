@@ -4,7 +4,7 @@ title: "A Multidimensional Framework for Evaluating Lexical Semantic Change with
 event: "The 62nd Annual Meeting of the Association for Computational Linguistics (ACL 2024)"
 event_url: "https://aclanthology.org/2024.acl-long.76/"
 
-location: "Centara Grand Convention Center"
+location: Centara Grand Convention Center, Thailand
 address:
   street: ''
   city: 'Bangkok'

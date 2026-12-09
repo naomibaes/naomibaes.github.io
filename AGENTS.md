@@ -37,3 +37,5 @@
 
 - Talk previews show event/location/date rather than research abstracts. Keep full abstracts on detail pages. Do not render SlideShare links on talk or related publication detail pages; preserve them only in provenance/inventory.
 - Publications using SIBling/LSC-Eval link the psychology corpus as a related resource; LSC-Eval also links resources/LSC-Eval (LSCD_method_evaluation) alongside the synthetic-LSC pipeline. Talks inherit shared resources from related publications via functions/presentation_resources.html.
+
+- Talk location labels include countries. Online/remote talks identify the host country separately and do not imply physical attendance.

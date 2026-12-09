@@ -4,7 +4,7 @@ title: "Semantic Shifts in Mental Health-Related Concepts"
 event: The 4th International Workshop on Computational Approaches to Historical Language Change 2023 (LChange'23), collocated with the Empirical Methods in Natural Language Processing (EMNLP) 2023 Conference (Singapore)
 event_url: https://aclanthology.org/volumes/2023.lchange-1/
 
-location: Resorts World Convention Centre
+location: Resorts World Convention Centre, Singapore
 address:
   street: 8 Sentosa Gateway 
   city: ''

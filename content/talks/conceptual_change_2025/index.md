@@ -2,7 +2,7 @@
 title: "Invited Talk - Dimensions of Semantic Change: Validation and Application of the SIBling Framework"
 event: "Change is Key! – Using LLMs in the Humanities and Social Sciences"
 event_url: "https://www.changeiskey.org/"
-location: Humanisten, Room J330 (Näckrossalen), University of Gothenburg
+location: Humanisten, Room J330 (Näckrossalen), University of Gothenburg, Sweden
 
 address:
   city: Gothenburg
