@@ -6,12 +6,13 @@
   authors: Jemima Kang, Naomi Baes, Alsa Wu and Nick Haslam
   url: https://pursuit.unimelb.edu.au/articles/how-our-words-reveal-shifting-attitudes-to-mental-health
   paper: publication/journal-article_2026_IF_PF
-  summary: How person-first and identity-first language has changed across mental
-    health and disability terms.
+  summary: The largest-ever study of mental health terminology shows how language
+    has changed over 45 years, reflecting our changing attitudes towards mental health.
   image: media/shifting-attitudes.png
   image_alt: A newspaper feature with the headline Coping with ADHD.
   image_style: photo
   image_credit: Getty Images
+  show_image_credit: false
 - id: autistic-person
   group: articles
   title: Should you say ‘autistic person’ or ‘person with autism’? Here’s how language
@@ -21,11 +22,13 @@
   authors: Co-authored with Jemima Kang, Alsa Wu and Nick Haslam
   url: https://theconversation.com/should-you-say-autistic-person-or-person-with-autism-heres-how-language-has-changed-289230
   paper: publication/journal-article_2026_IF_PF
-  summary: Research on changing preferences for person-first and identity-first terminology.
+  summary: New research charts how preferences have changed over the past 45 years,
+    and where they stand now.
   image: media/autistic-person.png
   image_alt: People seated together in a discussion.
   image_style: photo
   image_credit: ''
+  show_image_credit: false
 - id: mental-distress
   group: articles
   title: Mental illness, psychiatric disorder or psychological problem. What should
@@ -35,11 +38,13 @@
   authors: Nick Haslam and Naomi Baes
   url: https://theconversation.com/mental-illness-psychiatric-disorder-or-psychological-problem-what-should-we-call-mental-distress-226748
   paper: publication/journal-article_2024_6_PLOS Mental Health
-  summary: How the language we use for mental ill health has changed over time.
+  summary: Is one term less pathologising than another? Here’s what our new research
+    found.
   image_alt: A person resting their head on one hand.
   image: media/mental-distress.png
   image_style: photo
   image_credit: Engin Akyurt / Pexels
+  show_image_credit: false
 - id: common-good
   group: articles
   title: What does the ‘common good’ actually mean? Our research found common ground
@@ -49,11 +54,13 @@
   authors: Melissa Wheeler, Naomi Baes, Samuel Wilson and Vlad Demsar
   url: https://theconversation.com/what-does-the-common-good-actually-mean-our-research-found-common-ground-across-the-political-divide-220843
   paper: publication/journal-article_2024_4_BJSP
-  summary: Exploring shared understandings of the common good across political differences.
+  summary: Finding common ground is a crucial first step in overcoming differences
+    of opinion and perspective.
   image: media/common-good.png
   image_alt: People walking through a public indoor space, viewed from above.
   image_style: photo
   image_credit: Timon Studler / Unsplash
+  show_image_credit: false
 - id: anxiety-depression
   group: articles
   title: Do we think about anxiety and depression differently now?
@@ -62,11 +69,13 @@
   authors: Nick Haslam, Naomi Baes, Ekaterina Vylomova and Yu Xiao
   url: https://pursuit.unimelb.edu.au/articles/do-we-think-about-anxiety-and-depression-differently-now
   paper: publication/journal-article_2023_06_PLOSOne
-  summary: A corpus study of changing meanings of anxiety and depression.
+  summary: A new study investigates whether there’s been concept creep around how
+    we use the terms ‘anxiety’ and ‘depression’.
   image_alt: A hand painting the word depression in blue.
   image: media/anxiety-depression.png
   image_style: photo
   image_credit: Getty Images
+  show_image_credit: false
 - id: science-hierarchy
   group: coverage
   title: In the Academy of Science, are some sciences more equal than others?

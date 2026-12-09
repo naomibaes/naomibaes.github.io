@@ -37,3 +37,5 @@ Photo source hashes (for unchanged supplied inputs):
 Supplied photos preserve their full aspect ratio, including the wide discussion photo, so people at the edges are not cropped out. Hugo generates lightweight WebP thumbnails without altering the supplied PNG sources.
 
 Naomi subsequently supplied the Robert Bell photograph of the Australian Academy of Science building for the Science of science feature. It replaces the concept illustration; preserve the embedded credit and full frame. Source SHA-256: a8bf1ee0b02776a600a7749d65a3501cdd45d1443b77a467ec40d4a82ed62bb5.
+
+Naomi supplied revised subtitles for all five authored articles; retain her wording with spelling/punctuation corrections. She requested no separate credit captions for the article photos: show_image_credit: false hides these captions while retaining credit metadata. The Robert Bell building credit remains displayed and embedded in its unchanged source image.
