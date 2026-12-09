@@ -44,7 +44,8 @@ url_code: 'https://github.com/naomibaes/threshold-calibrated_wsd'
 url_dataset: 'https://github.com/naomibaes/threshold-calibrated_wsd'
 url_poster: ''
 url_project: ''
-url_slides: 'https://www.changeiskey.org/event/2026-eacl-lchange/slides/7.pdf'
+url_slides: /talks/lchange_2026/slides.pdf
+
 url_source: ''
 url_video: ''
 
@@ -70,3 +71,4 @@ projects: []
 slides: ""
 ---
 
+{{< presentation-list >}}

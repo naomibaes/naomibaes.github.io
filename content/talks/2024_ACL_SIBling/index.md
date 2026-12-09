@@ -46,10 +46,32 @@ url_slides: 'https://www.slideshare.net/slideshow/a-multidimensional-framework-f
 url_code: 'https://github.com/naomibaes/lexical_semantic_change_framework'
 url_video: 'https://underline.io/lecture/102655-a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications'
 url_project: ''
-url_poster: ''
+url_poster: 'https://x.com/naomi_baes/status/1822225205822996539/photo/1'
 url_source: ''
 
 slides: ""
 
-projects: []
+projects:
+- sibling
+
+
+presentation_type: Conference presentation
+presenters:
+- Naomi Baes
+related_publications:
+- publication/journal-article_2024_ACL_SIBling
+related_resources:
+- project/sibling
+- resources/sibling
+presentation_source:
+  slideshare_url: https://www.slideshare.net/slideshow/a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications/270910049
+  slideshare_id: '270910049'
+  retrieved: '2026-12-09'
+  upload_date: 2024-08-10 10:42:47 UTC
+  public_status: verified-public
+  original_website_record: true
+  notes:
+  - Export slides PDF from PowerPoint; retain working SlideShare link until supplied.
 ---
+
+{{< presentation-details >}}

@@ -7,7 +7,8 @@ tags:
   - benchmark
   - dataset
 ---
-
 Synthetic datasets to evaluate key dimensions of LSC, generated using LLMs and WordNet. 
 
 <!--more-->
+
+{{< presentation-list >}}

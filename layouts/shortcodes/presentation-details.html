@@ -1,0 +1,18 @@
+{{ $p := .Page }}
+<section aria-label="Presentation details">
+  <h2>Presentation details</h2>
+  {{ with $p.Params.presentation_type }}<p><strong>Type:</strong> {{ . }}</p>{{ end }}
+  {{ with $p.Params.presenters }}<p><strong>Presenter{{ if gt (len .) 1 }}s{{ end }}:</strong> {{ delimit . ", " }}</p>{{ end }}
+  {{ with $p.Params.session }}<p><strong>Session:</strong> {{ . }}</p>{{ end }}
+  {{ with $p.Params.presentation_duration }}<p><strong>Duration:</strong> {{ . }}</p>{{ end }}
+  {{ with $p.Params.supervisors }}<p><strong>Supervisors:</strong> {{ delimit . ", " }}</p>{{ end }}
+  {{ with $p.Params.related_publications }}
+  <h3>Related publications</h3>
+  <ul>{{ range . }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
+  {{ end }}
+  {{ with $p.Params.related_resources }}
+  <h3>Projects and resources</h3>
+  <ul>{{ range . }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
+  {{ end }}
+  {{ with $p.Params.presentation_source.slideshare_url }}<p>Also available on <a href="{{ . }}">SlideShare</a>.</p>{{ end }}
+</section>

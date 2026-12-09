@@ -29,3 +29,8 @@
 - Visually review representative pages at 390px and desktop widths; test navigation, search, keyboard access, light/dark mode, and 200% zoom when changing UI. Do not claim a full accessibility audit from automated tests.
 - Do not commit generated output, reports, caches, credentials, or personal intake notes. Inspect staged diff and Git status before committing.
 - Report what changed, test results, existing debt, and any unverified claims. Keep PRs scoped; no automatic main merges or deployments.
+
+## Presentations and posters
+- Follow docs/PRESENTATIONS.md. Use the existing external intake folder at ~/Desktop/website/presentations_pdf (or PRESENTATION_INTAKE). Preserve all originals and filenames; inspect title slides and metadata, match public records, deduplicate by SHA-256, and copy only verified-public or explicitly approved PDFs to the canonical talk bundle. Previously private/internal decks require Naomi’s approval before any public-repository copy, even on a draft branch. A draft Hugo page does not keep its PDF private.
+- Keep one event record in content/talks/<existing-bundle>/index.md and one slides.pdf/poster.pdf per actual asset. Distinguish presenters, research authors and supervisors; date is the actual event date, never the upload date. Preserve old URLs and supplementary SlideShare links.
+- Use related_publications/related_resources and the presentation shortcodes for cross-links. Regenerate docs/presentations/inventory.csv using scripts/presentation_inventory.py and run --check before committing. scripts/presentation_intake.py scans intake without modifying it. Record source URLs, dates, public availability/approval, hashes and unresolved facts. Do not copy private notes or download tokens into the metadata archive.

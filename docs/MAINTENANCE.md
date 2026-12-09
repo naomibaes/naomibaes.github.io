@@ -68,3 +68,7 @@ No issues, comments, email integrations or chat automations are created. One wor
 - layouts/partials/hooks/head-end/: local presentation override.
 - .github/workflows/publish.yaml: existing build/search/deploy on main; import-publications.yml: BibTeX-to-PR; updater-wip.yml: starter updater, inactive for this owner.
 - public/, resources/_gen/ and hugo_stats.json: existing tracked generated artifacts. Retained unchanged; future cleanup needs a dedicated PR and build equivalence check.
+
+## Presentations and posters
+
+Follow [PRESENTATIONS.md](PRESENTATIONS.md) for the permanent intake path, source retrieval, canonical bundle resources, role/date conventions, public-release gate, export backlog and review evidence. [The presentation inventory](presentations/inventory.csv) is generated from canonical talk metadata; [SlideShare metadata](presentations/slideshare-metadata.json) preserves the retrieved original descriptions. Run `python scripts/presentation_intake.py` for read-only file matching, `python scripts/presentation_inventory.py` to refresh the inventory, and `python scripts/presentation_inventory.py --check` alongside the normal build/validator commands. Future additions should need only an exported PDF and a short instruction when event metadata already exists online.

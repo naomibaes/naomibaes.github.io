@@ -1,0 +1,28 @@
+{{ $page := .Page }}
+{{ $topic := .Get "topic" | default "" }}
+{{ $matches := slice }}
+{{ range where site.RegularPages "Section" "talks" }}
+  {{ $include := false }}
+  {{ range (.Params.related_publications | default slice) }}
+    {{ with site.GetPage . }}{{ if eq .RelPermalink $page.RelPermalink }}{{ $include = true }}{{ end }}{{ end }}
+  {{ end }}
+  {{ range (.Params.related_resources | default slice) }}
+    {{ with site.GetPage . }}{{ if eq .RelPermalink $page.RelPermalink }}{{ $include = true }}{{ end }}{{ end }}
+  {{ end }}
+  {{ if eq $topic "dehumanization" }}{{ if in (.Params.tags | default slice) "Dehumanization" }}{{ $include = true }}{{ end }}{{ end }}
+  {{ if eq $topic "semantic-change" }}{{ if .Params.related_publications }}{{ if not (in (.Params.tags | default slice) "Dehumanization") }}{{ $include = true }}{{ end }}{{ end }}{{ end }}
+  {{ if $include }}{{ $matches = $matches | append . }}{{ end }}
+{{ end }}
+{{ with $matches }}
+<section aria-label="Related presentations">
+  <h2>Related presentations</h2>
+  <ul>
+  {{ range sort . "Date" "desc" }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a> — {{ .Date.Format "2 January 2006" }}, {{ .Params.event }}
+      {{ with .Resources.GetMatch "slides.pdf" }} · <a href="{{ .RelPermalink }}">Slides (PDF)</a>{{ end }}
+      {{ with .Resources.GetMatch "poster.pdf" }} · <a href="{{ .RelPermalink }}">Poster (PDF)</a>{{ end }}
+    </li>
+  {{ end }}
+  </ul>
+</section>
+{{ end }}

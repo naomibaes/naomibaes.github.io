@@ -1,7 +1,6 @@
 ---
 title: Methods, tools, and applications
 ---
-
 I develop computational tools for measuring how word meanings change over time. My work sits between basic science and substantive application: I build methods for studying semantic change, then apply them to culturally important language about mental health, harm, identity, and social evaluation.
 
   <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; margin-top: 1.4rem;">
@@ -35,3 +34,5 @@ I develop computational tools for measuring how word meanings change over time. 
     </div>
 
   </div>
+
+{{< presentation-list topic="semantic-change" >}}

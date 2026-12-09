@@ -66,5 +66,23 @@ slides: ""
 #   Simply enter your project's folder or file name without extension.
 #   E.g. `projects = ["internal-project"]` references `content/project/deep-learning/index.md`.
 #   Otherwise, set `projects = []`.
-projects: []
+projects:
+- sibling
+
+
+presentation_type: Conference poster
+presenters:
+- Naomi Baes
+related_publications:
+- publication/journal-article_2024_ACL_SIBling
+related_resources:
+- project/sibling
+- resources/sibling
+presentation_source:
+  retrieved: '2026-12-09'
+  original_website_record: true
+  notes:
+  - No separate SlideShare record found for this poster. Export poster PDF; social-media photograph remains supplementary evidence. Exact presenter identity inferred from existing Naomi presentation record; verify if updating attribution.
 ---
+
+{{< presentation-details >}}

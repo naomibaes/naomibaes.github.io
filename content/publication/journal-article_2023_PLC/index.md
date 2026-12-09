@@ -35,13 +35,17 @@ featured: false
 
 links:
 - name: Related resource
-  url: 'https://x.com/naomi_baes/status/1629649620690403328'
+  url: https://x.com/naomi_baes/status/1629649620690403328
+- name: SlideShare
+  url: https://www.slideshare.net/slideshow/the-semantic-inflation-of-trauma-in-psychology-naomi-baes-ekaterina-vylomova-mike-j-zyphur-nick-haslam/254846644
+
 url_pdf: https://intapi.sciendo.com/pdf/10.58734/plc-2023-0002
 url_code: 'https://osf.io/xg758/'
 url_dataset: ''
 url_poster: ''
 url_project: ''
-url_slides: 'https://www.slideshare.net/slideshow/the-semantic-inflation-of-trauma-in-psychology-naomi-baes-ekaterina-vylomova-mike-j-zyphur-nick-haslam/254846644'
+url_slides: /talks/cocosci_2022/slides.pdf
+
 url_source: ''
 url_video: ''
 
@@ -66,6 +70,6 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 ---
-
 This work is the culmination of my Honours thesis. Link to slides: https://www.slideshare.net/slideshow/the-semantic-inflation-of-trauma-in-psychology-naomi-baes-ekaterina-vylomova-mike-j-zyphur-nick-haslam/254846644
 
+{{< presentation-list >}}

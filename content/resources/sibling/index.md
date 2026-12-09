@@ -6,7 +6,8 @@ external_link: https://github.com/naomibaes/lexical_semantic_change_framework
 tags:
   - code 
 ---
-
 Evaluate dimensions of LSC concurrently, and sociocultural drivers, to study conceptual change.
 
 <!--more-->
+
+{{< presentation-list >}}

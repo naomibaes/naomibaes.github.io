@@ -2,7 +2,6 @@
 title: Social meaning in contested language
 summary: Computational social science projects on dehumanization, stigma, identity language, and social evaluation.
 ---
-
 I also contribute to computational social science projects on socially contested language. These projects use NLP methods to study how language reflects, organizes, and reshapes social and psychological categories.
 
 This stream includes work on dehumanization, mental health stigma, identity/person-first language, and lay understandings of the common good.
@@ -19,3 +18,5 @@ This stream includes work on dehumanization, mental health stigma, identity/pers
 - Mental health stigma detection in online communication
 - Identity/person-first language for mental health conditions
 - [Lay understandings of the common good](/publication/journal-article_2024_4_bjsp/)
+
+{{< presentation-list topic="dehumanization" >}}
