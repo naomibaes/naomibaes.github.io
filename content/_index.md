@@ -34,9 +34,9 @@ sections:
 
         My research has three interconnected strands:
 
-        - **Language and cultural change.** I investigate how the meanings of socially important concepts change over time, including concept creep (the semantic expansion of harm-related concepts), and am extending this interest to how social groups and public issues are represented and framed over time.
-        - **Computational methods and evaluation.** I develop and evaluate interpretable methods and benchmarks for measuring distinct dimensions of lexical semantic change, with particular attention to construct validity.
-        - **Social and psychological applications.** I study mental health concepts, stigma, identity-related language, and dehumanization in historical texts and online discourse.
+        - **Language Change & Cultural Change.** I investigate how the meanings of socially important concepts change over time, including concept creep (the semantic expansion of harm-related concepts), and am extending this interest to how social groups and public issues are represented and framed over time.
+        - **Computational Methods & Evaluation.** I develop and evaluate interpretable methods and benchmarks for measuring distinct dimensions of lexical semantic change, with particular attention to construct validity.
+        - **Cognition & Communication.** I study mental health concepts, stigma, identity-related language, and dehumanization in historical texts and online discourse.
 
         [Explore research areas](/research/)
     design:

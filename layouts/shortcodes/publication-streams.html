@@ -1,0 +1,10 @@
+{{ $papers := where (site.GetPage "publication").RegularPages "Params.redirect_to" "eq" nil }}
+<nav class="talk-group-nav" aria-label="Publication research streams">{{ range site.Data.research_streams }}<a href="#{{ .id }}">{{ .title }}</a>{{ end }}</nav>
+{{ range site.Data.research_streams }}
+<section class="publication-stream" aria-labelledby="{{ .id }}">
+<h2 id="{{ .id }}">{{ .title }}</h2><p>{{ .summary }}</p>
+<ol>{{ range (where $papers "Params.research_stream" .id).ByDate.Reverse }}
+<li><p><a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a><br>{{ $names := slice }}{{ range .Params.authors }}{{ $name := . }}{{ if eq . "admin" }}{{ $name = "Naomi Baes" }}{{ end }}{{ $names = $names | append $name }}{{ end }}{{ delimit $names ", " }}<br>{{ .Params.publication_short | default .Params.publication | markdownify }} &middot; {{ .Date | time.Format "2006" }}</p>
+{{ partial "page_links.html" (dict "page" . "is_list" true) }}
+</li>{{ end }}</ol>
+</section>{{ end }}

@@ -1,5 +1,5 @@
 ---
-talk_group: conference
+talk_group: posters
 title: "A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications"
 
 event: "The 62nd Annual Meeting of the Association for Computational Linguistics (ACL 2024)"
@@ -56,7 +56,7 @@ projects:
 - sibling
 
 
-presentation_type: Conference presentation
+presentation_type: Conference poster
 presenters:
 - Naomi Baes
 related_publications:

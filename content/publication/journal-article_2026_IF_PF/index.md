@@ -1,4 +1,5 @@
 ---
+research_stream: language-culture
 title: 'Who you are or what you have: Historical trends in identity-first and person-first language in books and news media'
 
 authors:

@@ -1,4 +1,5 @@
 ---
+research_stream: language-culture
 title: "The semantic inflation of “trauma” in psychology"
 authors:
 - admin

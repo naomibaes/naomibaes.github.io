@@ -1,0 +1,14 @@
+- id: methods
+  title: Computational Methods & Evaluation
+  summary: Frameworks, benchmarks and tools for measuring and evaluating meaning.
+- id: language-culture
+  title: Language Change & Cultural Change
+  summary: Historical changes in concepts, labels and representations across scientific
+    and public discourse.
+- id: cognition-communication
+  title: Cognition & Communication
+  summary: Meaning, social evaluation and shared understandings expressed through
+    language.
+- id: science-of-science
+  title: Science of Science
+  summary: Additional research on the structure and development of scientific disciplines.

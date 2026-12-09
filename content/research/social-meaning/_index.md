@@ -1,8 +1,8 @@
 ---
-title: Social meaning in contested language
+title: Cognition & Communication
 summary: Computational social science projects on dehumanization, stigma, identity language, and social evaluation.
 ---
-I also contribute to computational social science projects on socially contested language. These projects use NLP methods to study how language reflects, organizes, and reshapes social and psychological categories.
+I study meaning and social understanding through language, drawing on natural language processing, computational social science and social psychology. These projects use NLP methods to study how language reflects, organizes, and reshapes social and psychological categories.
 
 This stream includes work on dehumanization, mental health stigma, identity/person-first language, and lay understandings of the common good.
 
@@ -15,8 +15,8 @@ This stream includes work on dehumanization, mental health stigma, identity/pers
 ## Relevant work
 
 - [Dehumanization of women in incel discourse](/publication/journal-article_2026_icwsm/)
-- Mental health stigma detection in online communication
-- Identity/person-first language for mental health conditions
+- [Mental health stigma detection in online communication](/publication/journal-article_2026_aacl-main/)
+- [Identity/person-first language for mental health conditions](/publication/journal-article_2026_if_pf/)
 - [Lay understandings of the common good](/publication/journal-article_2024_4_bjsp/)
 
 {{< presentation-list topic="dehumanization" >}}

@@ -1,12 +1,17 @@
 ---
-title: Selected Publications
+title: Selected publications
 cms_exclude: true
+type: landing
+sections:
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h1>Selected publications</h1>
 
-view: citation
+        Publications grouped by their main contribution. The streams overlap: methods developed in one project support substantive questions in others.
 
-banner:
-  caption: ''
-  image: ''
+        {{< publication-streams >}}
+    design:
+      columns: 1
 ---
-
-My work clusters around two main areas: (1) **NLP and computational linguistics**, including semantic change frameworks, benchmarks, word sense modeling, and human--LLM evaluation; and (2) **computational social science and psychology applications**, including concept creep in mental health concepts, dehumanization of social groups, stigma, and contested social categories.

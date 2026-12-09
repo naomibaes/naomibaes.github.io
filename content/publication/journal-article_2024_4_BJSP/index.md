@@ -1,4 +1,5 @@
 ---
+research_stream: cognition-communication
 title: "A search for commonalities in defining the common good: Using folk theories to unlock shared conceptions"
 authors:
 - Melissa A Wheeler

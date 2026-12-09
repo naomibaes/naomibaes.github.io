@@ -1,4 +1,5 @@
 ---
+research_stream: language-culture
 title: 'Shifting focus: Changing representations of ADHD in US news media'
 
 authors:

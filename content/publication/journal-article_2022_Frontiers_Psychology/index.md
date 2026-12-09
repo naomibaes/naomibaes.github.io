@@ -1,4 +1,5 @@
 ---
+research_stream: language-culture
 title: "Has Psychology Become More Positive? Trends in Language Use in Article Abstracts"
 authors:
 - admin

@@ -1,4 +1,5 @@
 ---
+research_stream: cognition-communication
 title: 'A Multidimensional Computational Analysis of Dehumanization in Incel Discourse'
 
 authors:

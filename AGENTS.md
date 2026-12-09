@@ -4,7 +4,7 @@
 - Maintain Naomi Baes's academic website at https://naomibaes.github.io/ using the existing Hugo Blox infrastructure. Read docs/MAINTENANCE.md and docs/AUDIT.md before substantial work.
 - Present both methodological contributions to NLP and substantive contributions to computational social science and psychology. Do not inflate impact, authorship, awards, funding, acceptance status, or findings. Use supplied evidence or authoritative publisher/institutional sources; record sources in the PR.
 - Existing biography is in content/authors/admin/index.md. Verify time-sensitive affiliation and career claims rather than copying older branches. The streamline-homepage branch is preserved historical work, not the current factual source.
-- Provisional streams are Computational Methods & Evaluation; Language & Cultural Change; Language & Cognition. These require Naomi's approval before replacing existing categories, navigation, or academic framing.
+- Naomi requested streams Computational Methods & Evaluation and Language Change & Cultural Change, with Cognition & Communication recommended in the draft over her alternative Social Cognition & Representations. Keep diachronic framing identified as a developing direction. Science of Science is an additional publication group, not a fourth headline stream. Changes remain subject to her PR review.
 - Technical maintenance may proceed on a branch; substantive positioning, selection of featured work, and changes to research claims require review and explicit approval.
 
 ## Preserve work and compatibility

@@ -1,4 +1,5 @@
 ---
+research_stream: methods
 title: 'Sense Rel: A Sense-Level Benchmark for Denotational and Connotational Meaning Relations'
 
 authors:

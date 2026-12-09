@@ -1,4 +1,5 @@
 ---
+research_stream: methods
 title: 'LSC-Eval: A General Framework to Evaluate Methods for Assessing Dimensions of Lexical Semantic Change Using LLM-Generated Synthetic Data'
 
 # Authors

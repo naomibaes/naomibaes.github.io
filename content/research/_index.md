@@ -23,20 +23,20 @@ sections:
         <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin-top: 1.2rem; max-width: 980px; margin-left: auto; margin-right: auto;">
 
           <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
-            <h3 style="margin-top: 0;">Methods & tools for semantic change</h3>
+            <h3 style="margin-top: 0;">Computational Methods &amp; Evaluation</h3>
             <p>I develop frameworks, benchmarks, and pipelines for making lexical semantic change more interpretable and evaluable.</p>
             <p><a href="/research/methods-tools/">Read more</a></p>
           </div>
 
           <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
-            <h3 style="margin-top: 0;">Conceptual change in the mental health domain</h3>
-            <p>I study how psychological and mental health concepts change in meaning, salience, severity, and use across historical corpora.</p>
+            <h3 style="margin-top: 0;">Language Change &amp; Cultural Change</h3>
+            <p>I study how concepts and representations change across historical corpora, with a developing focus on diachronic framing and cultural change.</p>
             <p><a href="/research/mental-health-language/">Read more</a></p>
           </div>
 
           <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
-            <h3 style="margin-top: 0;">Social meaning in contested language</h3>
-            <p>I use NLP and computational social science methods to study dehumanization, stigma, identity language, and other socially contested forms of discourse.</p>
+            <h3 style="margin-top: 0;">Cognition &amp; Communication</h3>
+            <p>I study how language expresses social evaluations and shared understandings, including stigma, dehumanization and identity-related meaning.</p>
             <p><a href="/research/social-meaning/">Read more</a></p>
           </div>
 
