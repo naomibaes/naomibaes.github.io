@@ -4,7 +4,7 @@ Preserves all existing research categories, public academic wording and URLs. Re
 
 ## Metadata evidence
 
-Eight previously blank DOIs completed from exact-title primary records:
+Nine previously blank DOIs completed from exact-title primary records:
 - Frontiers Psychology: https://doi.org/10.3389/fpsyg.2022.870549 (Crossref title match).
 - PLOS One: https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0288027
 - Semantic Shifts: https://aclanthology.org/2023.lchange-1.13/
@@ -14,7 +14,7 @@ Eight previously blank DOIs completed from exact-title primary records:
 - SIBling: https://aclanthology.org/2024.acl-long.76/
 - LSC-Eval: https://aclanthology.org/2025.findings-acl.570/
 
-Removed irrelevant example project/slides associations and labeled unnamed custom resource links. No authorship, abstract, findings, or date changes inferred from identifiers. Three blank DOI fields initially remain: JSP, SenseRel and AACL. Publisher checks must distinguish absent DOIs from failed requests. Crossref search was rate-limited (429); it is not evidence that a DOI is unavailable. AACL publisher record exists at https://aclanthology.org/2026.aacl-long.120/ and does not display a DOI. Existing date fields may represent preprint/online publication rather than final venue dates; date reconciliation remains separate and must not invent day precision.
+Removed irrelevant example project/slides associations and labeled unnamed custom resource links. No authorship, abstract, findings, or date changes inferred from identifiers. Two blank DOI fields remain: SenseRel and AACL. Publisher checks must distinguish absent DOIs from failed requests. Crossref search was rate-limited (429); it is not evidence that a DOI is unavailable. AACL publisher record exists at https://aclanthology.org/2026.aacl-long.120/ and does not display a DOI. Existing date fields may represent preprint/online publication rather than final venue dates; date reconciliation remains separate and must not invent day precision.
 
 Existing identifiers for ADHD, ICWSM, identity/person-first language and sense prevalence were retained. No bulk bibliography import or author-identity rewrite performed.
 
@@ -25,3 +25,5 @@ The missing preprint links now point to the curated LSC-Eval page. The removed G
 ## Validation and limitations
 
 Hugo extended 0.136.5 production build succeeds. Five validator tests pass. External audit: no confirmed 404/410 URLs after repairs. Blocked requests remain manual checks. No full WCAG certification claimed. Research mobile overflow was measured before (555px at 390px) and after repair (within viewport). Desktop/mobile visual review performed; final landing layout retained to avoid introducing dated child-page listings. Full screen-reader, 200% zoom and search interaction review remain limitations. All three provisional research-stream labels remain unapplied.
+
+JSP DOI independently verified via https://pubmed.ncbi.nlm.nih.gov/38852168/ and https://www.tandfonline.com/doi/full/10.1080/00224545.2024.2363354. Online-first versus issue publication dates differ; no date was overwritten.

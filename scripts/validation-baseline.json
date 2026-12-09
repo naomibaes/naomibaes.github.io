@@ -1,7 +1,6 @@
 {
   "reason": "Existing debt audited 2026-12-09; remove entries as fixed; additions require review.",
   "issues": [
-    "metadata|content/publication/journal-article_2024_JSP/index.md|DOI needs verification (may be unavailable)",
     "metadata|content/publication/journal-article_2026_AACL-Main/index.md|DOI needs verification (may be unavailable)",
     "metadata|content/publication/journal-article_2026_ACL-Main/index.md|DOI needs verification (may be unavailable)"
   ]
