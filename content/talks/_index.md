@@ -9,7 +9,7 @@ sections:
       text: |
         <h1>Talks & presentations</h1>
 
-        Invited talks, conference presentations, posters and PhD milestones. Browse by format below; dates, venues and locations are shown for each event.
+        Invited talks, conference presentations, posters and PhD milestones.
 
         {{< talk-groups >}}
     design:
