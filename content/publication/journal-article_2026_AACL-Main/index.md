@@ -85,3 +85,7 @@ links:
   url: https://aclanthology.org/2026.aacl-long.120/
 ---
 Presentation materials prepared and presented by Jemima Kang and Alsa Wu.
+
+## Funding
+
+This research was funded through seed grant **026796** from the University of Melbourne's [Hallmark Research Initiative on Fighting Harmful Online Communication](https://research.unimelb.edu.au/strengths/initiatives/interdisciplinary/hallmark/fighting-harmful-online-communication).

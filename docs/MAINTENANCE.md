@@ -77,7 +77,7 @@ Follow [PRESENTATIONS.md](PRESENTATIONS.md) for the permanent intake path, sourc
 
 The main navigation is About, Research, Publications, Talks and Media. Preserve /resources/, /project/, /awards/ and /updates/ as accessible pages rather than deleting records to shorten navigation. Research contains concise links to the existing projects and the resource catalogue. About links to awards/funding/service; the homepage has four brief recent highlights and links to the full Updates archive. The CV is the comprehensive academic record; it does not replace these reader-facing website routes. The CV button remains withheld until its source is updated.
 
-Update homepage highlights selectively from verified canonical records and keep the full chronology in Updates. Do not copy long award/funding lists into the biography or homepage. Detailed awards, support and service remain on /awards/; no amounts or roles are removed as part of this navigation change. Research streams were subsequently aligned to Naomi’s requested names; see the research-stream section below.
+Update homepage highlights selectively from verified canonical records and keep the full chronology in Updates. The PhD highlight links to the completion seminar as a PhD research overview until a public thesis record is verified; keep the seminar date and degree-conferral date distinct. Do not copy long award/funding lists into the biography or homepage. Detailed awards, support and service remain on /awards/; no amounts or roles are removed as part of this navigation change. Research streams were subsequently aligned to Naomi’s requested names; see the research-stream section below.
 
 ## Research streams and publications
 
