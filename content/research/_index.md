@@ -20,7 +20,7 @@ sections:
     content:
       title: ""
       text: |
-        <h2>Computational Methods &amp; Evaluation</h2>
+        <h2 class="research-stream-heading" data-research-stream="methods">Computational Methods &amp; Evaluation</h2>
 
         {{< research-figure id="methods" >}}
 
@@ -38,7 +38,7 @@ sections:
     content:
       title: ""
       text: |
-        <h2>Language Change &amp; Cultural Change</h2>
+        <h2 class="research-stream-heading" data-research-stream="language-culture">Language Change &amp; Cultural Change</h2>
 
         {{< research-figure id="language" >}}
 
@@ -56,7 +56,7 @@ sections:
     content:
       title: ""
       text: |
-        <h2>Cognition &amp; Communication</h2>
+        <h2 class="research-stream-heading" data-research-stream="cognition-communication">Cognition &amp; Communication</h2>
 
         {{< research-figure id="cognition" >}}
 

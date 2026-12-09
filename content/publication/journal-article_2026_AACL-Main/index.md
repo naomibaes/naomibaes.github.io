@@ -80,9 +80,7 @@ publication_date: 2026-11
 publication_date_precision: month
 publication_source: https://aclanthology.org/2026.aacl-long.120/
 publication_notes: Published proceedings metadata verified from ACL Anthology. Existing page date retained because the source specifies only publication month and year.
-links:
-- name: Published paper
-  url: https://aclanthology.org/2026.aacl-long.120/
+links: []
 ---
 Presentation materials prepared and presented by Jemima Kang and Alsa Wu.
 
