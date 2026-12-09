@@ -47,5 +47,6 @@ presentation_source:
     sha256: 2bf7f9812986ca47f519c9438e0a0702c8ec53d89720c1fb535fdc713150e6ec
     bytes: 1989234
     pages: 21
+event_short: SfS Workshop
 ---
 {{< presentation-details >}}

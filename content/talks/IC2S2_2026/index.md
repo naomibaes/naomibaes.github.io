@@ -49,5 +49,6 @@ image:
   alt_text: Title slide for Shifting Media Representations of Schizophrenia in U.S. News, presented at IC2S2 Virtual Day on 21 July 2026.
   focal_point: Center
   preview_only: false
+event_short: IC2S2 2026 · Virtual Day
 ---
 {{< presentation-details >}}

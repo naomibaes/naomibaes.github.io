@@ -10,9 +10,8 @@
   <h3>Related publications</h3>
   <ul>{{ range . }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
   {{ end }}
-  {{ with $p.Params.related_resources }}
+  {{ with (partial "functions/presentation_resources.html" $p) }}
   <h3>Projects and resources</h3>
-  <ul>{{ range . }}{{ with site.GetPage . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
+  <ul>{{ range . }}{{ with site.GetPage . }}<li><a href="{{ if eq .Section "resources" }}{{ .Params.external_link | default .RelPermalink }}{{ else }}{{ .RelPermalink }}{{ end }}">{{ .Title }}</a></li>{{ end }}{{ end }}</ul>
   {{ end }}
-  {{ with $p.Params.presentation_source.slideshare_url }}<p>Also available on <a href="{{ . }}">SlideShare</a>.</p>{{ end }}
 </section>

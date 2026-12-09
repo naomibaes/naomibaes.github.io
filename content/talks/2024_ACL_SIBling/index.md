@@ -42,7 +42,7 @@ image:
   focal_point: 'Smart'
 
 url_pdf: 'https://aclanthology.org/2024.acl-long.76.pdf'
-url_slides: 'https://www.slideshare.net/slideshow/a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications/270910049'
+url_slides: ''
 url_code: 'https://github.com/naomibaes/lexical_semantic_change_framework'
 url_video: 'https://underline.io/lecture/102655-a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications'
 url_project: ''
@@ -71,7 +71,7 @@ presentation_source:
   public_status: verified-public
   original_website_record: true
   notes:
-  - Export slides PDF from PowerPoint; retain working SlideShare link until supplied.
+  - Export slides PDF from PowerPoint; original SlideShare URL retained only in inventory/provenance at Naomi’s request.
+event_short: ACL 2024
 ---
-
 {{< presentation-details >}}

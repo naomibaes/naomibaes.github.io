@@ -62,6 +62,7 @@ presentation_source:
     bytes: 3536282
     pages: 46
     public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: Change is Key! Conference
 ---
 The original university event listing is no longer available. Original address: `https://www.gu.se/en/event/change-is-key-using-llms-in-the-humanities-and-social-sciences`.
 

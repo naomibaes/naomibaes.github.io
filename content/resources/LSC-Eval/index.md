@@ -6,9 +6,15 @@ tags:
   - code
   - benchmark
   - dataset
+related_resources:
+- resources/psychology_corpus
+- project/synthetic-LSC_pipeline
 ---
 Evaluation framework for LSC detection methods in experimental settings using LLM-generated Data (Synthetic datasets to evaluate key dimensions of LSC, generated using LLMs and WordNet). 
 
 <!--more-->
 
 {{< presentation-list >}}
+
+
+{{< related-resources >}}

@@ -94,5 +94,6 @@ presentation_source:
     bytes: 1663538
     pages: 20
     public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: ICWSM 2026
 ---
 {{< presentation-details >}}

@@ -15,7 +15,7 @@ presentation_type: PhD confirmation seminar
 featured: false
 summary: This thesis proposes a multidimensional framework for evaluating lexical semantic change, particularly in the context of psychological concepts such as mental health and illness. It integrates historical linguistic forms and computational methodologies, addressing the growing trend of pathologization and normalization in mental health terminology. The research aims to illustrate the framework's applicability across different domains to better understand social and cultural changes in language use.
 abstract: This thesis proposes a multidimensional framework for evaluating lexical semantic change, particularly in the context of psychological concepts such as mental health and illness. It integrates historical linguistic forms and computational methodologies, addressing the growing trend of pathologization and normalization in mental health terminology. The research aims to illustrate the framework's applicability across different domains to better understand social and cultural changes in language use.
-url_slides: https://www.slideshare.net/slideshow/naomi-baess-phd-confirmation-presentation-a-multidimensional-framework-for-evaluating-lexical-semantic-change-with-social-science-applications/266702645
+url_slides: ''
 slides: ''
 projects:
 - sibling
@@ -36,5 +36,6 @@ presentation_source:
   date_evidence: Naomi confirmed 25 February 2024 in this chat on 9 December 2026.
   notes:
   - 'Actual event date confirmed by Naomi: 25 February 2024. Upload date 9 March 2024 is not the event date. Exact clock time unverified. Export 50-slide PDF; original public description preserved; no new summary inferred.'
+event_short: PhD Confirmation Presentation
 ---
 {{< presentation-details >}}

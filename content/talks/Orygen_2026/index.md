@@ -45,5 +45,6 @@ image:
   alt_text: "Title slide for Schizophrenia in U.S. news media: Concept creep and shifting label norms, Orygen Seminar Series, 10 July 2026."
   focal_point: Center
   preview_only: false
+event_short: Mental Health PhD Program Colloquium · Orygen Seminar Series
 ---
 {{< presentation-details >}}

@@ -48,6 +48,6 @@ presentation_source:
     bytes: 1852920
     pages: 17
     public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: Mental Health PhD Program Conference
 ---
-
 {{< presentation-details >}}

@@ -83,6 +83,6 @@ presentation_source:
     pages: 32
     public_match: All page counts and title slides match; full-page text compared to public transcripts
 url_slides: slides.pdf
+event_short: Computational Cognitive Sciences Lab Seminar
 ---
-
 {{< presentation-details >}}

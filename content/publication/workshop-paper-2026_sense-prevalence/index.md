@@ -69,6 +69,11 @@ projects: []
 #   E.g. `slides: "example"` references `content/slides/example/index.md`.
 #   Otherwise, set `slides: ""`.
 slides: ""
+related_resources:
+- resources/psychology_corpus
+- resources/sibling
 ---
-
 {{< presentation-list >}}
+
+
+{{< related-resources >}}

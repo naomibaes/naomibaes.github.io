@@ -83,6 +83,6 @@ presentation_source:
   original_website_record: true
   notes:
   - No separate SlideShare record found for this poster. Export poster PDF; social-media photograph remains supplementary evidence. Exact presenter identity inferred from existing Naomi presentation record; verify if updating attribution.
+event_short: IC2S2 2025
 ---
-
 {{< presentation-details >}}

@@ -1,0 +1,8 @@
+{{ with (partial "functions/presentation_resources.html" .Page) }}
+<section aria-label="Related research resources">
+  <h2>Related resources</h2>
+  <ul>{{ range . }}{{ with site.GetPage . }}
+    <li><a href="{{ if eq .Section "resources" }}{{ .Params.external_link | default .RelPermalink }}{{ else }}{{ .RelPermalink }}{{ end }}">{{ .Title }}</a></li>
+  {{ end }}{{ end }}</ul>
+</section>
+{{ end }}

@@ -43,3 +43,11 @@ Future request example: **“Add my invited talk at Stuttgart University.”** T
 ## Exports still needed
 
 Consult `inventory.csv` for current status. At this audit: slides for **ACL 2024 SIBling**, **SASP 2023**, **LChange/EMNLP 2023**, and **PhD confirmation**; distinct poster PDFs for **ACL 2024**, **ACL 2025**, **IC2S2 2025**, **ICWSM 2026**, and **LChange 2026** where such posters exist. Existing poster photographs/posts are retained. No need to rename exports or re-enter metadata available from existing sources. Supply any additional previously private presentation only after explicitly approving its public release.
+
+## Resource and preview conventions
+
+Talk previews show `event_short` (falling back to `event`), location and event date. Full abstracts and research summaries remain in canonical metadata and on individual talk pages. The scoped `views/card.html` override leaves cards for other content types unchanged.
+
+The psychology corpus is a related resource for papers and talks using SIBling and LSC-Eval. LSC-Eval references must include both the LSCD method evaluation framework (`resources/LSC-Eval`) and the synthetic-LSC pipeline where applicable. Keep these shared `related_resources` references on canonical publication pages; `functions/presentation_resources.html` merges them with each talk's own resources and deduplicates them. Resource links use the repository URL stored on the canonical resource record. This labels them as related resources without implying that every application used the psychology corpus as its analysis dataset.
+
+At Naomi's request, individual talk and related publication pages no longer render SlideShare links, including slide buttons for missing local exports. Original SlideShare URLs remain in metadata, the inventory and the source archive. Do not remove abstracts from source records to shorten the previews. The remaining export backlog is unchanged.

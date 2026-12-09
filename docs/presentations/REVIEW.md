@@ -37,3 +37,9 @@ No merges, deployment workflows or public preview hosting were invoked. This dra
 ## SfS addition
 
 Naomi approved public release of the complete 21-slide SfS flash talk and supplied title image in this chat on 9 December 2026. Added the 30 November 2026 workshop record with separate presenter attribution and related publications/resources; under-review work remains described as under review. Current inventory: 17 event records and 12 distinct hosted slide decks. No SlideShare upload or public workshop programme was found; dates/title/host come from the supplied title slide.
+
+## Resource and preview revision
+
+Added the psychology corpus and LSC-Eval evaluation framework to canonical research resource references, inherited by related talks. Cards now show event information rather than abstracts, and SlideShare links are absent from all 17 talk detail pages while source URLs remain archived. Full abstracts and local PDF links remain available on detail pages. Hugo build and source/rendered-link validation pass with no new issues.
+
+Final resource/preview checks: all 17 full talk abstracts match the previous revision exactly; rendered talk and publication pages contain no SlideShare links. The external pass has no HTTP 404/410 and 15 blocked/uncertain endpoints, up from 12 on the previous pass. Both supplied GitHub resource repositories were verified reachable. Desktop and 390px mobile event cards were checked in light/dark mode with no horizontal overflow.

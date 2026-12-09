@@ -69,6 +69,6 @@ presentation_source:
     bytes: 3628136
     pages: 46
     public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: National Research Council Canada Seminar
 ---
-
 {{< presentation-details >}}

@@ -98,6 +98,6 @@ presentation_source:
     bytes: 3063491
     pages: 31
     public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: ACL 2025
 ---
-
 {{< presentation-details >}}

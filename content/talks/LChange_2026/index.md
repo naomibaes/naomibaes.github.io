@@ -77,6 +77,6 @@ presentation_source:
     bytes: 1180192
     pages: 13
     public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: LChange’26 Workshop · EACL 2026
 ---
-
 {{< presentation-details >}}

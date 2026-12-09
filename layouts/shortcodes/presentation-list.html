@@ -6,7 +6,7 @@
   {{ range (.Params.related_publications | default slice) }}
     {{ with site.GetPage . }}{{ if eq .RelPermalink $page.RelPermalink }}{{ $include = true }}{{ end }}{{ end }}
   {{ end }}
-  {{ range (.Params.related_resources | default slice) }}
+  {{ range (partial "functions/presentation_resources.html" .) }}
     {{ with site.GetPage . }}{{ if eq .RelPermalink $page.RelPermalink }}{{ $include = true }}{{ end }}{{ end }}
   {{ end }}
   {{ if eq $topic "dehumanization" }}{{ if in (.Params.tags | default slice) "Dehumanization" }}{{ $include = true }}{{ end }}{{ end }}

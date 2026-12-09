@@ -10,3 +10,6 @@ tags:
 Scientific abstracts (~871k) from 875 journals, from E-Research and PubMed databases.
 
 <!--more-->
+
+
+{{< presentation-list >}}

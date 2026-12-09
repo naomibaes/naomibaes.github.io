@@ -74,9 +74,16 @@ projects: []
 #   Otherwise, set `slides: ""`.
 slides: ""
 
-links:
-- name: SlideShare
-  url: https://www.slideshare.net/slideshow/lsc-eval-a-general-framework-to-evaluate-methods-for-assessing-dimensions-of-lexical-semantic-change-using-llm-generated-synthetic-data/282770740
+links: []
+related_resources:
+- resources/psychology_corpus
+- resources/LSC-Eval
+- project/synthetic-LSC_pipeline
+- resources/synthetic_SIB
+slideshare_sources:
+- https://www.slideshare.net/slideshow/lsc-eval-a-general-framework-to-evaluate-methods-for-assessing-dimensions-of-lexical-semantic-change-using-llm-generated-synthetic-data/282770740
 ---
-
 {{< presentation-list >}}
+
+
+{{< related-resources >}}

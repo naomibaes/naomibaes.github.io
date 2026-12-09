@@ -55,5 +55,6 @@ image:
   alt_text: Naomi Baes speaking beside a screen showing the thesis contributions at her PhD completion seminar.
   focal_point: Left
   preview_only: false
+event_short: PhD Completion Seminar
 ---
 {{< presentation-details >}}

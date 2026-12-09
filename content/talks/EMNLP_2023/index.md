@@ -70,7 +70,7 @@ presenters:
 related_publications:
 - publication/journal-article_2023_12_EMNLP
 related_resources: []
-url_slides: https://www.slideshare.net/slideshow/semantic-shifts-in-mental-healthrelated-concepts/264396458
+url_slides: ''
 presentation_source:
   slideshare_url: https://www.slideshare.net/slideshow/semantic-shifts-in-mental-healthrelated-concepts/264396458
   slideshare_id: '264396458'
@@ -79,7 +79,7 @@ presentation_source:
   public_status: verified-public
   original_website_record: true
   notes:
-  - Export slides PDF from PowerPoint; retain working SlideShare link until supplied.
+  - Export slides PDF from PowerPoint; original SlideShare URL retained only in inventory/provenance at Naomi’s request.
+event_short: LChange’23 Workshop · EMNLP 2023
 ---
-
 {{< presentation-details >}}

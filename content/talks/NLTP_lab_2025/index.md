@@ -55,6 +55,6 @@ presentation_source:
     bytes: 3636960
     pages: 47
     public_match: All page counts and title slides match; full-page text compared to public transcripts
+event_short: NLTP Content Meeting · Utrecht University
 ---
-
 {{< presentation-details >}}
