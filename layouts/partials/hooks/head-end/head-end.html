@@ -121,3 +121,21 @@
 .publication-author-note { font-size: .85rem; line-height: 1.5; }
 .equal-contribution-marker { font-size: .75em; margin-inline-start: .08em; }
 </style>
+
+<style>
+/* Quiet emerald panel for the shared data approach; retain theme text colours. */
+.research-data-callout .prose {
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #f2f8f5;
+  border: 1px solid #d6e8df;
+  border-radius: .8rem;
+  padding: clamp(1.1rem, 3vw, 2rem);
+}
+.dark .research-data-callout .prose {
+  background-color: #1b302a;
+  border-color: #35574a;
+}
+.research-data-callout .prose > :first-child { margin-top: 0; }
+.research-data-callout .prose > :last-child { margin-bottom: 0; }
+</style>

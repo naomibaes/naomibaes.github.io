@@ -69,6 +69,7 @@ sections:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
   - block: markdown
+    id: data-approach
     content:
       title: ""
       text: |
@@ -79,7 +80,7 @@ sections:
         Examples of scale in these studies: [~501 million words in the general-English SIBling analysis](https://aclanthology.org/2024.acl-long.76/); [10.3 million forum posts](https://ojs.aaai.org/index.php/ICWSM/article/download/42632/50192).
     design:
       columns: 1
-      css_class: research-overview-wide
+      css_class: research-overview-wide research-data-callout
   - block: markdown
     content:
       title: ""
@@ -95,6 +96,8 @@ sections:
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
+      spacing:
+        padding: ["2rem", "0", "0.5rem", "0"]
   - block: markdown
     content:
       title: ""
@@ -107,6 +110,8 @@ sections:
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
+      spacing:
+        padding: ["0.5rem", "0", "2rem", "0"]
   - block: markdown
     content:
       title: ""
