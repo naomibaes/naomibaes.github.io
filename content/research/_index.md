@@ -46,8 +46,6 @@ sections:
 
         My established work draws on **historical semantics and psychological research on concept creep** to examine changes in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, and links their semantic shifts to cultural shifts (e.g., stigmatization, normalization, pathologization, concept creep).
 
-        Across these studies, I use a wide range of text corpora including **scientific article abstracts, news media, Google Books and general American English**.
-
         [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
     design:
       columns: 1
@@ -70,6 +68,18 @@ sections:
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h2>Data and analytical approach</h2>
+
+        I focus on naturally occurring human language, primarily written text. I build reproducible pipelines to analyse scientific abstracts, historical books, news media, online discussions and survey responses, combining linguistic preprocessing, statistical modelling and transformer-based NLP across corpora containing hundreds of millions of words and millions of posts.
+
+        Examples of scale in these studies: [~501 million words in the general-English SIBling analysis](https://aclanthology.org/2024.acl-long.76/); [10.3 million forum posts](https://ojs.aaai.org/index.php/ICWSM/article/download/42632/50192).
+    design:
+      columns: 1
+      css_class: research-overview-wide
   - block: markdown
     content:
       title: ""
@@ -107,10 +117,6 @@ sections:
 
         I have also enjoyed contributing to **[science-of-science research](/publication/#science-of-science)** on predictors of scientific recognition, disciplinary organisation within institutions and the structure of psychology as a scientific discipline. My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
 
-        <details>
-        <summary>About the text sources</summary>
-        <p>Sources vary by study. General American English corpora include the Corpus of Historical American English (COHA) and the Corpus of Contemporary American English (COCA). Other studies analyse scientific article abstracts, news media, Google Books or text from online communities. Each paper describes its own data and scope.</p>
-        </details>
     design:
       columns: 1
       css_class: research-overview-wide
