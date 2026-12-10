@@ -7,7 +7,9 @@ cms_exclude: true
 
 - **2026** — Co-investigator on [MindShift](/awards/#competitive-grants--team-funding), a project awarded **SEK 5.73 million** by Riksbankens Jubileumsfond for 2027–2029.
 
-- **October 2026** — *[Automatic Evaluation of Mental Health Stigma in Online Communication](/publication/journal-article_2026_aacl-main/)** was accepted for publication at **AACL 2026**. The paper develops a computational framework for evaluating multiple forms of mental health stigma in online communication.
+- **November 2026** — [Automatic Evaluation of Mental Health Stigma in Online Communication](/publication/journal-article_2026_aacl-main/) was published at **AACL-IJCNLP 2026**, following acceptance in October.
+
+- **October 2026** — *[Automatic Evaluation of Mental Health Stigma in Online Communication](/publication/journal-article_2026_aacl-main/)* was accepted for publication at **AACL 2026**. The paper develops a computational framework for evaluating multiple forms of mental health stigma in online communication.
 
 - **October 1 2026** — Delighted to announce that I have joined the University of Tübingen as a postdoctoral researcher (Computational Social Science & NLP) in Professor Lea Frermann’s Cognition and Communication Lab, within the ([Department of General and Computational Linguistics](https://uni-tuebingen.de/en/faculties/faculty-of-humanities/departments/modern-languages/department-of-linguistics/chairs/general-and-computational-linguistics-ascl/)) in the Faculty of Humanities.
 
@@ -17,13 +19,13 @@ cms_exclude: true
 
 - **July 2026** — Selected to [present](https://www.slideshare.net/slideshow/schizophrenia-in-u-s-news-media-concept-creep-and-shifting-label-norms/288449898) **“Schizophrenia in U.S. News Media: Concept Creep and Shifting Label Norms”** at the University of Melbourne’s **Mental Health PhD Program Colloquium**, held as part of the **Orygen Seminar Series**.
 
-- **July 2026** — *[SenseRel: A Sense-Level Benchmark for Denotational and Connotational Meaning Relations](https://naomibaes.github.io/publication/journal-article_2026_acl-main/)* was presented as an oral paper at the **63rd Annual Meeting of the Association for Computational Linguistics (ACL 2026)** in San Diego, United States, by Dr Pierluigi Cassotti on behalf of the author team - and published in [Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)](https://aclanthology.org/2026.acl-long.20/).
+- **July 2026** — *[SenseRel: A Sense-Level Benchmark for Denotational and Connotational Meaning Relations](https://naomibaes.github.io/publication/journal-article_2026_acl-main/)* was presented as an oral paper at the **64th Annual Meeting of the Association for Computational Linguistics (ACL 2026)** in San Diego, United States, by Dr Pierluigi Cassotti on behalf of the author team - and published in [Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)](https://aclanthology.org/2026.acl-long.20/).
 
 - **June 2026** — Submitted my Ph.D. thesis for examination, **“A Multidimensional Framework for Evaluating Lexical Semantic Change with Social Science Applications,”** at the University of Melbourne (27 June).
 
 - **May 2026** — *[A Multidimensional Computational Analysis of Dehumanization in Incel Discourse](https://naomibaes.github.io/publication/journal-article_2026_icwsm/)* published in the **International Conference on Web and Social Media (ICWSM) 2026** proceedings, with the conference presentation delivered on behalf of the author team by Jemima Kang in Los Angeles, United States.
 
-- **March 2026** — Presented a threshold-calibrated word sense disambiguation [paper](https://naomibaes.github.io/publication/workshop-paper-2026_sense-prevalence/) at **6th International Workshop on Computational Approaches to Language Change 2026 ([LChange'26](https://www.changeiskey.org/event/2026-eacl-lchange/))**, co-located with EACL 2026 in Rabat, Morocco -extending a hypothesis-driven framework to track how the prevalence of word senses shifts over time, applied to *schizophrenia*.
+- **March 2026** — Presented a threshold-calibrated word sense disambiguation [paper](https://naomibaes.github.io/publication/workshop-paper-2026_sense-prevalence/) at **6th International Workshop on Computational Approaches to Language Change 2026 ([LChange'26](https://www.changeiskey.org/event/2026-eacl-lchange/))**, co-located with EACL 2026. I presented online (host event: Rabat, Morocco), extending a hypothesis-driven framework to track how the prevalence of word senses shifts over time, applied to *schizophrenia*.
 
 - **March 2026** — Served as Program Chair for **[LChange'26](https://www.changeiskey.org/event/2026-eacl-lchange/)**, 
 the 6th International Workshop on Computational Approaches to Language Change, co-located with EACL 2026; 

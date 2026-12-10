@@ -1,16 +1,16 @@
 {{ $papers := where (site.GetPage "publication").RegularPages "Params.redirect_to" "eq" nil }}
 <nav class="talk-group-nav research-stream-nav" aria-label="Publication research streams">{{ range site.Data.research_streams }}<a href="#{{ .id }}" data-research-stream="{{ .id }}">{{ .title }}</a>{{ end }}</nav>
+<p class="publication-author-note">* Shared first authorship.</p>
 {{ range site.Data.research_streams }}
 <section class="publication-stream" data-research-stream="{{ .id }}" aria-labelledby="{{ .id }}">
 <h2 id="{{ .id }}">{{ .title }}</h2><p>{{ .summary }}</p>
 <ol>{{ range (where $papers "Params.research_stream" .id).ByDate.Reverse }}
 <li class="publication-entry">
 <p><a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a></p>
-{{ $names := slice }}{{ range .Params.authors }}{{ $name := . }}{{ if eq . "admin" }}{{ $name = "Naomi Baes" }}{{ end }}{{ $names = $names | append $name }}{{ end }}
 {{ if .Params.collaborative }}
 {{ if ne .Params.show_collaborative_label false }}<p><strong>Collaborative paper</strong></p>{{ end }}{{ with .Params.contribution }}<p>{{ . }}</p>{{ end }}
-<details><summary>Full author list</summary><p>{{ delimit $names ", " }}</p></details>
-{{ else }}<p>{{ delimit $names ", " }}</p>{{ end }}
+<details><summary>Full author list</summary><p>{{ partial "publication-authors.html" . }}</p></details>
+{{ else }}<p>{{ partial "publication-authors.html" . }}</p>{{ end }}
 {{ with .Params.research_context }}<p>{{ . }}</p>{{ end }}
 <p>{{ .Params.publication_short | default .Params.publication | markdownify }} &middot; {{ .Date | time.Format "2006" }}</p>
 <div class="publication-entry-links">{{ partial "page_links.html" (dict "page" . "is_list" true) }}</div>

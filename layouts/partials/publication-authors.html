@@ -1,0 +1,7 @@
+{{- $equal := partial "functions/equal_first_authors.html" . -}}
+{{- range $index, $author := .Params.authors -}}
+  {{- if $index }}, {{ end -}}
+  {{- $name := $author -}}
+  {{- if eq $name "admin" }}{{ $name = "Naomi Baes" }}{{ end -}}
+  {{- $name -}}{{- if in $equal $name -}}<sup class="equal-contribution-marker" aria-label="shared first author">*</sup>{{- end -}}
+{{- end -}}

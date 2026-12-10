@@ -1,0 +1,11 @@
+{{/* These notes are used only for publisher-verified shared-first-author records. */}}
+{{- $names := slice -}}
+{{- $authors := .Params.authors | default slice -}}
+{{- range $index, $note := .Params.author_notes -}}
+  {{- if and (lt $index (len $authors)) (eq (lower $note) "equal contribution") -}}
+    {{- $name := index $authors $index -}}
+    {{- if eq $name "admin" }}{{ $name = "Naomi Baes" }}{{ end -}}
+    {{- $names = $names | append $name -}}
+  {{- end -}}
+{{- end -}}
+{{- return $names -}}

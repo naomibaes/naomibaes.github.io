@@ -1,5 +1,6 @@
 {{/* Talk cards show canonical event metadata; abstracts remain on detail pages. */}}
 {{ $item := .item }}
+{{ $publication_date := partial "functions/publication_date.html" $item }}
 
 {{ $link := $item.RelPermalink }}
 {{ $target := "" }}
@@ -33,7 +34,7 @@
         {{ with $item.Params.location }}<p class="mt-1 text-sm text-gray-500 dark:text-gray-400">{{ . | plainify }}</p>{{ end }}
       {{ end }}
       <p class="mt-2 text-gray-500 dark:text-gray-400 text-sm">
-        {{- $item.Date | time.Format (site.Params.locale.date_format | default ":date_long") -}}
+        {{- $publication_date.display -}}
       </p>
     </div>
   </div>

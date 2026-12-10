@@ -12,7 +12,7 @@ sections:
     content:
       username: admin
       text: ""
-      # CV button removed until /resume.pdf is updated (currently June 2026).
+      # CV button withheld until Naomi supplies her updated CV.
     design:
       css_class: dark
       background:
