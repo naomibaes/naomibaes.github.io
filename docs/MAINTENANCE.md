@@ -127,15 +127,8 @@ Use `publication_date: YYYY-MM` with `publication_date_precision: month` when th
 
 Aligned `authors` and `author_notes` lists remain the source of verified equal-contribution credit. The current shared-first-author records are the stigma benchmark (Baes/Kang), SenseRel (Cassotti/Baes/De Pascale), and the identity-first/person-first study (Kang/Baes/Wu). Preserve author order. The publication list marks these names with an asterisk and a shared-first-authorship legend; detail pages name the shared first authors. Do not infer this status for other papers. Compare `layouts/publication/single.html` with the upstream Blox single-page template on theme upgrades.
 
-## Updating the downloadable CV
+## CV and teaching content
 
-Keep personal CV intake/profile data outside the public repository. `scripts/build_cv.py` combines an explicitly supplied private JSON profile with the curated publication, editorial and media records. It does not update the served CV automatically. Use Python 3.12 and the optional CV dependencies:
+Naomi will update her own CV. Keep the existing CV asset unchanged and the homepage download button withheld until she supplies an updated version. CV generation and replacement are outside this website PR.
 
-```powershell
-python -m pip install -r scripts/requirements-cv.txt
-python scripts/build_cv.py --profile <private-profile.json> --output <private-review.pdf>
-```
-
-The private profile contains name, updated date, current role/lab/institution/appointment period, public profile links, research-profile paragraphs, education, skills, research experience, teaching, funding, support, service and presentation credits. Do not commit the profile, review renders or machine-local source paths. Keep original CV files intact. Inspect every rendered PDF page and verify current appointments, Unicode, publication credits, team funding and actual presenters before requesting release approval. Only copy the approved PDF to the existing `static/resume.pdf` URL and restore the homepage CV button after that review. The June 2026 served CV remains unchanged while approval of the replacement is pending.
-
-Teaching visibility on the homepage should be a concise account grounded in the CV, with detailed teaching and student-support history kept in the CV. Do not imply formal supervision where the role was support for NLP components.
+Keep teaching and mentoring details in the CV for now, without a homepage section. A future teaching-materials page can be considered when Naomi has materials ready to share; no additional navigation item is being added now.
