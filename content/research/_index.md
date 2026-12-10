@@ -96,6 +96,8 @@ sections:
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
+      spacing:
+        padding: ["2rem", "0", "0.5rem", "0"]
   - block: markdown
     content:
       title: ""
@@ -108,6 +110,8 @@ sections:
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
+      spacing:
+        padding: ["0.5rem", "0", "2rem", "0"]
   - block: markdown
     content:
       title: ""
