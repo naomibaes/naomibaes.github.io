@@ -1,0 +1,3 @@
+-r requirements.txt
+reportlab==4.4.3
+pypdf==5.9.0

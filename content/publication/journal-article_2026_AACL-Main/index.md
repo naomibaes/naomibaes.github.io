@@ -19,6 +19,7 @@ author_notes:
 
 date: '2026-10-02T00:00:00+10:00'
 publishDate: '2026-10-02T00:00:00+10:00'
+lastmod: '2026-12-10'
 doi: 10.18653/2026.aacl-long.120
 publication_types: ["paper-conference"]
 
@@ -79,7 +80,7 @@ presentation_materials:
 publication_date: 2026-11
 publication_date_precision: month
 publication_source: https://aclanthology.org/2026.aacl-long.120/
-publication_notes: Published proceedings metadata verified from ACL Anthology. Existing page date retained because the source specifies only publication month and year.
+publication_notes: Published proceedings metadata verified from ACL Anthology. The date and publishDate fields preserve the original website record timestamp. publication_date supplies the verified publication month for display; no publication day is inferred.
 links: []
 ---
 Presentation materials prepared and presented by Jemima Kang and Alsa Wu.

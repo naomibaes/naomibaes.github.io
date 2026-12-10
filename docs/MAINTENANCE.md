@@ -119,3 +119,23 @@ Captions describe content and link its source study, without personal contributi
 The Research wording updates (phenomena, corpus specificity, links to cultural shifts, natural language processing, human–AI interaction and science-of-science scope) are Naomi’s supplied revisions. Preserve them as author-approved wording. The duck–rabbit is an illustrative analogy for interpretation, not a result of the developing framing study.
 
 The Research introduction explicitly connects psychology, linguistics and natural language processing, following Naomi's approved framing. Keep the contribution reciprocal: psychological and linguistic theory inform computational method design and evaluation, while computation enables substantive research at scale. The Methods stream gives SIBling's distributional semantics, human valence/arousal ratings and contextualized embeddings as concrete examples. Describe embeddings as measuring semantic breadth, linked to generalization/specialization and concept creep, without implying they directly classify linguistic change types. The language-change stream names historical semantics and concept creep. Distinguish corpus collocates from associations elicited from participants, and avoid blanket claims that a method directly captures cognitive representations.
+
+
+## Publication dates and shared first authorship
+
+Use `publication_date: YYYY-MM` with `publication_date_precision: month` when the publisher verifies only a publication month. The publication date helper displays that month on detail pages and cards without inventing a day. `date` and `publishDate` may retain the original website-record timestamps; page Open Graph creation metadata continues to describe the web page. The AACL-IJCNLP 2026 stigma paper was published in November after October acceptance. Keep these events distinct in Updates.
+
+Aligned `authors` and `author_notes` lists remain the source of verified equal-contribution credit. The current shared-first-author records are the stigma benchmark (Baes/Kang), SenseRel (Cassotti/Baes/De Pascale), and the identity-first/person-first study (Kang/Baes/Wu). Preserve author order. The publication list marks these names with an asterisk and a shared-first-authorship legend; detail pages name the shared first authors. Do not infer this status for other papers. Compare `layouts/publication/single.html` with the upstream Blox single-page template on theme upgrades.
+
+## Updating the downloadable CV
+
+Keep personal CV intake/profile data outside the public repository. `scripts/build_cv.py` combines an explicitly supplied private JSON profile with the curated publication, editorial and media records. It does not update the served CV automatically. Use Python 3.12 and the optional CV dependencies:
+
+```powershell
+python -m pip install -r scripts/requirements-cv.txt
+python scripts/build_cv.py --profile <private-profile.json> --output <private-review.pdf>
+```
+
+The private profile contains name, updated date, current role/lab/institution/appointment period, public profile links, research-profile paragraphs, education, skills, research experience, teaching, funding, support, service and presentation credits. Do not commit the profile, review renders or machine-local source paths. Keep original CV files intact. Inspect every rendered PDF page and verify current appointments, Unicode, publication credits, team funding and actual presenters before requesting release approval. Only copy the approved PDF to the existing `static/resume.pdf` URL and restore the homepage CV button after that review. The June 2026 served CV remains unchanged while approval of the replacement is pending.
+
+Teaching visibility on the homepage should be a concise account grounded in the CV, with detailed teaching and student-support history kept in the CV. Do not imply formal supervision where the role was support for NLP components.

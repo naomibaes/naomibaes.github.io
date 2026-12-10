@@ -12,7 +12,7 @@ sections:
     content:
       username: admin
       text: ""
-      # CV button removed until /resume.pdf is updated (currently June 2026).
+      # CV button withheld pending approval of the reviewed replacement PDF.
     design:
       css_class: dark
       background:
@@ -38,6 +38,19 @@ sections:
         - **September 2026** — PhD conferred by the University of Melbourne. [Thesis](https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd).
 
         [All updates](/updates/) · [Awards, funding & academic service](/awards/)
+    design:
+      columns: 1
+      css_class: research-overview-wide
+      spacing:
+        padding: ["1rem", "0", "1rem", "0"]
+
+  - block: markdown
+    content:
+      title: ""
+      text: |
+        <h2>Teaching and mentoring</h2>
+
+        I have taught Natural Language Processing workshops for Master of Business Analytics students at Melbourne Business School, supported the NLP components of two Psychology Honours projects, and trained three research assistants in corpus construction and NLP workflows.
     design:
       columns: 1
       css_class: research-overview-wide

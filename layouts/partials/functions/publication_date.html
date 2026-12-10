@@ -1,0 +1,10 @@
+{{/* Prefer an evidenced publication month; .Date remains the website-record timestamp. */}}
+{{- $result := dict "display" (.Date | time.Format (site.Params.locale.date_format | default ":date_long")) "datetime" (.Date | time.Format "2006-01-02") -}}
+{{- if and (eq .Section "publication") .Params.publication_date -}}
+  {{- $value := string .Params.publication_date -}}
+  {{- if and (eq .Params.publication_date_precision "month") (findRE `^\d{4}-\d{2}$` $value) -}}
+    {{- $month := time (printf "%s-01" $value) -}}
+    {{- $result = dict "display" ($month | time.Format "January 2006") "datetime" $value -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}
