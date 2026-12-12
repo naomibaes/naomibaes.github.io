@@ -93,7 +93,7 @@ education:
   <a href="/publication/journal-article_2026_aacl-main/"><strong>stigma</strong></a>
   and
   <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization</strong></a>
-  are expressed in language, and how computational methods can measure these phenomena.
+  are expressed in language, and how computational methods can measure these fuzzy phenomena.
 </p>
 
 
