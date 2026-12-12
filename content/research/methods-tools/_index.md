@@ -1,7 +1,17 @@
 ---
 title: Computational Methods & Evaluation
 ---
-I develop computational methods for studying language and evaluating models, with particular strengths in semantic change and construct validity. My work sits between basic science and substantive application: I build methods for studying semantic change, then apply them to culturally important language about mental health, harm, identity, and social evaluation.
+**How can we tell whether computational methods measure what we intend them to measure?**
+
+I develop and evaluate computational approaches to meaning, linking measures to clearly defined linguistic and psychological constructs. This stream connects method development with construct validity: testing what a measure detects and what can be inferred from its output. For example, SIBling combines distributional information with human valence and arousal ratings to distinguish affective dimensions of change. It also uses contextualized embeddings to measure semantic breadth, linking linguistic accounts of generalization and specialization with psychological research on concept creep.
+
+## Questions guiding this stream
+
+- Can methods distinguish changes in emotional connotation, contextual breadth and sense prevalence?
+- How sensitive are different measures to controlled changes in synthetic data?
+- How closely do model outputs align with human judgments and annotations?
+
+## Methods and benchmarks
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; margin-top: 1.4rem;">
 

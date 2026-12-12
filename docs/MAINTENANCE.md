@@ -141,3 +141,12 @@ The profile distinguishes the Doctor of Philosophy qualification from its resear
 Collaborative examples distinguish referring expressions, stigma expressed in text and multidimensional dehumanizing language. Science-of-science work is represented by the Haslam/Baes Scientometrics study of bibliometric predictors of election to the Australian Academy of Science and disciplinary differences (10.1007/s11192-023-04870-8). The publisher reports differences after controlling a composite citation index; this is not evidence that discipline causes election outcomes. Cosmos coverage included an Academy response; do not imply the study caused institutional reform. Keep this as an additional contribution, rather than a fourth headline stream or a claim that Naomi independently processed all bibliometric data.
 
 Research descriptions distinguish corpus patterns from effects on readers or psychological processes. Diachronic framing is developing; MindShift (2027-2029) retains its implications for human-AI interaction as a future research direction. Preserve the four curated featured papers and the separately maintained CV.
+
+
+## Question-led research streams
+
+The Research overview and detail pages organise existing work around three central questions: whether computational methods measure what is intended; how mental health concepts change across contexts and time; and how social judgments and shared understandings are expressed in language. Keep the existing stream names, colours, publication groups and URLs. The central question precedes its illustration so it remains visible first on mobile.
+
+Use the studies and resources as evidence of how each question has been pursued, preserving leadership and collaborative contribution distinctions. Retain the concrete role of psychological/linguistic theory and human judgments in measurement. Mental health is a central empirical focus; methods and selected collaborations extend beyond it. These are research questions, not assertions that every study tests effects on readers or directly measures cognitive representations.
+
+The streams do not imply separate funded grants or completed programmes. Diachronic framing remains developing, and MindShift retains its named co-investigator role, project period and prospective implications for human-AI interaction. Science-of-science work remains an additional collaborative contribution. Question wording and proposed positioning remain subject to Naomi's review before publication.
