@@ -87,6 +87,9 @@ education:
   and
   <a href="https://aclanthology.org/2025.findings-acl.570/"><strong>LSC-Eval</strong></a>,
   computational frameworks for measuring and evaluating lexical semantic change with social science applications.
+</p>
+
+<p>
   Alongside this methodological work, my collaborative research examines
   <a href="/publication/journal-article_2026_if_pf/"><strong>changing ways of referring to people in relation to mental health and disability</strong></a>,
   how
