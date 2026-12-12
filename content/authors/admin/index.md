@@ -90,7 +90,12 @@ education:
   I also co-developed
   <a href="https://www.changeiskey.org/publication/2026-acl/2026.acl.pdf"><strong>SenseRel</strong></a>,
   a benchmark for relations between word senses.
-  My applied research examines changing meanings of mental health concepts, mental health stigma, identity-related language, and dehumanizing language in online communities.
+  Alongside this methodological work, I use NLP to investigate psychological and social phenomena.
+  With collaborators, I co-developed a
+  <a href="/publication/journal-article_2026_aacl-main/"><strong>mental health stigma benchmark</strong></a>
+  for evaluating language models and examined
+  <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization in online communities</strong></a>
+  through a multidimensional computational analysis.
 </p>
 
 
