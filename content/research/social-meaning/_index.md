@@ -2,17 +2,23 @@
 title: Cognition & Communication
 summary: Computational social science projects on dehumanization, stigma, identity language, and social evaluation.
 ---
-My collaborative research draws on natural language processing, corpus analysis and statistical methods to study referring expressions, stigma and dehumanization in text, and how people articulate shared concepts.
+**How are social judgments, stereotypes and shared understandings expressed in language?**
 
-This stream includes work on dehumanization, mental health stigma, identity/person-first language, and lay understandings of the common good.
+My collaborative research examines the language of mental health stigma and gendered dehumanization, and how people articulate shared concepts such as the common good. These projects draw on natural language processing, corpus analysis and statistical methods.
 
-## Key questions
+I am also interested in **gender stereotype content**: the attributes associated with gender groups and how these are expressed in language.
 
-- How are social groups evaluated, dehumanized, or morally characterized in language?
-- How does the use of identity-first and person-first referring expressions vary across conditions and over time?
-- How can computational methods measure forms of stigma and dehumanization expressed in text?
+Related work on identity-first and person-first language connects this stream with historical research on referring expressions.
 
-## Relevant work
+## Questions guiding this stream
+
+- How can forms of stigma be detected and distinguished in online communication?
+- How do dimensions of dehumanizing language vary between women-associated and men-associated terms in incel forums?
+- How is the content of gender stereotypes expressed in language?
+- What recurring themes appear in people's definitions of the common good?
+- How can psychological theory and human annotation inform the evaluation of language models?
+
+## Selected studies
 
 - [Gendered dehumanization in incel discourse](/publication/journal-article_2026_icwsm/)
 - [Mental health stigma detection in online communication](/publication/journal-article_2026_aacl-main/)
