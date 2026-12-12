@@ -99,7 +99,7 @@ education:
   are expressed in language, and how computational methods can measure these fuzzy phenomena.
   I also enjoy
   <a href="/publication/scientific-eminence-2023/"><strong>science-of-science research</strong></a>,
-  which has included bibliometric predictors of election to the Academy of Science and disciplinary differences.
+  which has included bibliometric predictors of election to the Academy of Science.
 </p>
 
 
