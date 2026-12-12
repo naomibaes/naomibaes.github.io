@@ -30,6 +30,8 @@ sections:
 
         Psychological theory and human judgments inform how I design and evaluate computational measures. For example, SIBling combines distributional semantics with human valence and arousal ratings to distinguish affective dimensions of change. It also uses contextualized embeddings to measure semantic breadth, linking linguistic accounts of generalization and specialization with psychological research on concept creep. This connects linguistic theories of meaning with construct validity: checking whether measures capture the phenomena they are intended to represent.
 
+        The [schizophrenia sense-tracking study](/publication/workshop-paper-2026_sense-prevalence/) illustrates why measurement matters: distributional change scores increased even while estimated sense proportions remained stable.
+
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
     design:
       columns: 1
@@ -42,9 +44,11 @@ sections:
 
         {{< research-figure id="language" >}}
 
-        **What do changing word meanings and representations reveal about cultural and psychological change?**
+        **How do word meanings and usage change, and how do these patterns relate to cultural and psychological change?**
 
-        My established work draws on **historical semantics and psychological research on concept creep** to examine changes in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, and links their semantic shifts to cultural shifts (e.g., stigmatization, normalization, pathologization, concept creep).
+        My established work draws on **historical semantics and psychological research on concept creep** to examine changes in mental health language, including *trauma*, *anxiety*, *depression*, *mental illness*, *ADHD* and *schizophrenia*. It distinguishes changes in breadth, sentiment and intensity, providing evidence for debates about stigmatization, normalization, pathologization and concept creep.
+
+        The [identity-first/person-first language study](/publication/journal-article_2026_if_pf/) documents different trends across conditions, showing why terminology debates need evidence specific to the condition and period being discussed.
 
         [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
     design:
@@ -58,11 +62,11 @@ sections:
 
         {{< research-figure id="cognition" >}}
 
-        **How are people and groups described and evaluated, and what shared understandings appear in language?**
+        **How are people referred to, and how are stigma, dehumanization and shared understandings expressed in language?**
 
-        My collaborative work examines dehumanization in online communities, mental health stigma, identity-first and person-first language, and lay understandings of the common good. These studies connect natural language processing with specific psychological questions about social evaluation, identity and shared meaning.
+        My collaborative work examines dehumanization in online communities, mental health stigma, identity-first and person-first language, and lay understandings of the common good. These studies connect natural language processing and corpus analysis with psychological questions about social evaluation, reference and shared meaning.
 
-        This work also informs evaluation: for example, the stigma benchmark tests whether language models capture forms of stigma that conventional sentiment and toxicity classifiers miss.
+        The [stigma benchmark](/publication/journal-article_2026_aacl-main/) shows why sentiment and toxicity classifiers cannot be assumed to measure stigma, and provides a resource for evaluating language models against human annotations.
 
         [Cognition and communication in detail](/research/social-meaning/) · [Papers in this stream](/publication/#cognition-communication)
     design:
@@ -91,7 +95,7 @@ sections:
 
         {{< research-figure id="framing" >}}
 
-        My developing focus is **diachronic framing**: how ways of representing social groups and public issues change over time, and what those changes reveal about cultural and psychological processes. This extends my work on word meanings towards changing frames and social representations.
+        My developing focus is **diachronic framing**: how ways of representing social groups and public issues change over time, and how those changes relate to cultural and psychological processes. This extends my work on word meanings towards changing frames and social representations.
 
     design:
       columns: 1
@@ -106,7 +110,7 @@ sections:
 
         {{< research-figure id="mindshift" >}}
 
-        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I am also contributing to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, and whether language models can recover their intended meanings and emotional significance - and what impact this ultimately has on human-AI interaction.
+        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I will contribute to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, including whether language models can recover their intended meanings and emotional significance, and the implications for human-AI interaction.
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
@@ -120,7 +124,9 @@ sections:
 
         [Projects and pipelines](/project/) · [Code, data and benchmarks](/resources/) · [Talks and presentations](/talks/)
 
-        I have also enjoyed contributing to **[science-of-science research](/publication/#science-of-science)** on predictors of scientific recognition, disciplinary organisation within institutions and the structure of psychology as a scientific discipline. My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
+        I also contribute to **[science-of-science research](/publication/#science-of-science)** on scientific recognition, disciplinary organisation within institutions and the structure of psychology. With Nick Haslam, I examined [bibliometric predictors and disciplinary differences in election to the Australian Academy of Science](/publication/scientific-eminence-2023/). Differences between fields remained after accounting for a composite citation index; [independent reporting](https://connectsci.au/news/news-parent/5791/In-the-Academy-of-Science-are-some-sciences-more) included a response from the Academy.
+
+        My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
 
     design:
       columns: 1

@@ -52,12 +52,12 @@ interests:
   - Mental Health & Stigma
 
 education:
-  - area: PhD, Social Psychology & Natural Language Processing
+  - area: Doctor of Philosophy
     institution: University of Melbourne
     date_start: 2023-06-30
     date_end: 2026-09-29
     summary: |
-      My doctoral research developed and evaluated interpretable approaches to lexical semantic change, with applications to mental health concepts and social science. Supervised by [Prof. Nick Haslam](https://findanexpert.unimelb.edu.au/profile/6837-nicholas-haslam) and [A/Prof. Ekaterina Vylomova](https://kat.academy/). Degree conferred in September 2026.
+      Research focus: social psychology, natural language processing and computational linguistics. My doctoral research developed and evaluated interpretable approaches to lexical semantic change, with applications to mental health concepts and social science. Supervised by [Prof. Nick Haslam](https://findanexpert.unimelb.edu.au/profile/6837-nicholas-haslam) and [A/Prof. Ekaterina Vylomova](https://kat.academy/). Degree conferred in September 2026.
   - area: Graduate Diploma in Psychology (Advanced) with Honours
     institution: University of Melbourne
     date_start: 2021-01-01
@@ -66,29 +66,40 @@ education:
       Honours research examined the changing meaning of *trauma* in psychology.
 ---
 
-<p>I study how language reflects changing understandings of socially important concepts, groups, and public issues. My work brings together <strong>natural language processing, computational social science, and social psychology</strong> to investigate changes in meaning, framing, and social evaluation.</p>
+<p>I study changes in language about socially important concepts, groups and public issues. My work combines <strong>natural language processing, computational social science and social psychology</strong> to investigate meaning, language use and their relationships with cultural and psychological change. My work contributes evidence to debates about mental health language and provides tools and benchmarks for studying language change and evaluating language technologies.</p>
 
-<p>I am a postdoctoral researcher in <a href="https://www.frermann.de/">Prof. Lea Frermann's</a> <a href="https://uni-tuebingen.de/en/research/core-research/cluster-of-excellence-machine-learning/research/research/cluster-research-groups/professorships/general-and-computational-linguistics/">Cognition and Communication Lab</a> at the University of Tübingen, where I am developing research on how frames and social representations change over time &mdash; and what such shifts reveal about wider cultural and psychological change. I am also a co-investigator on <a href="https://mindshiftresearch.github.io/"><strong>MindShift</strong></a> (2027&ndash;2029), funded by Riksbankens Jubileumsfond.</p>
+<p>I am a postdoctoral researcher in <a href="https://www.frermann.de/">Prof. Lea Frermann's</a> <a href="https://uni-tuebingen.de/en/research/core-research/cluster-of-excellence-machine-learning/research/research/cluster-research-groups/professorships/general-and-computational-linguistics/">Cognition and Communication Lab</a> at the University of Tübingen, where I am developing research on how representations of frames change over time, and how these shifts relate to wider cultural and psychological change. I am also a co-investigator on <a href="https://mindshiftresearch.github.io/"><strong>MindShift</strong></a> (2027&ndash;2029), funded by Riksbankens Jubileumsfond, where we will investigate how psychiatric terms are used and interpreted across clinical and everyday contexts, and their implications for human&ndash;AI interaction.</p>
 
 
 <p>
-  I received my <a href="https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd">PhD</a>
-  (<a href="https://psychologicalsciences.unimelb.edu.au/research/msps-research-groups/social-personality-laboratory">Social Psychology</a>
-  and
-  <a href="https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/alumni">Natural Language Processing</a>)
-  from the University of Melbourne in 2026, under the supervision of
+  My academic training spans international development studies, psychology and natural language processing.
+  I received my <a href="https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd">Doctor of Philosophy (PhD)</a>
+  from the University of Melbourne in 2026, where my doctoral research brought together
+  <a href="https://psychologicalsciences.unimelb.edu.au/research/msps-research-groups/social-personality-laboratory">social psychology</a>,
+  <a href="https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/alumni">NLP</a>
+  and computational linguistics.
+  Under the supervision of
   <a href="https://findanexpert.unimelb.edu.au/profile/6837-nick-haslam">Prof. Nick Haslam</a>
   and
   <a href="https://findanexpert.unimelb.edu.au/profile/738094-ekaterina-vylomova">A/Prof. Ekaterina Vylomova</a>,
-  where I led the development of
+  I led the development of
   <a href="https://aclanthology.org/2024.acl-long.76/"><strong>SIBling</strong></a>
   and
   <a href="https://aclanthology.org/2025.findings-acl.570/"><strong>LSC-Eval</strong></a>,
   computational frameworks for measuring and evaluating lexical semantic change with social science applications.
-  I also co-developed
-  <a href="https://www.changeiskey.org/publication/2026-acl/2026.acl.pdf"><strong>SenseRel</strong></a>,
-  a benchmark for relations between word senses.
-  My applied research examines changing meanings of mental health concepts, mental health stigma, identity-related language, and dehumanizing language in online communities.
+</p>
+
+<p>
+  Alongside this methodological work, my collaborative research examines
+  <a href="/publication/journal-article_2026_if_pf/"><strong>changing ways of referring to people in relation to mental health and disability</strong></a>,
+  how
+  <a href="/publication/journal-article_2026_aacl-main/"><strong>stigma</strong></a>
+  and
+  <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization</strong></a>
+  are expressed in language, and how computational methods can measure these fuzzy phenomena.
+  I also enjoy
+  <a href="/publication/scientific-eminence-2023/"><strong>science-of-science research</strong></a>,
+  which has included bibliometric predictors of election to the Academy of Science and disciplinary differences.
 </p>
 
 

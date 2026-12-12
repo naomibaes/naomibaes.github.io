@@ -132,3 +132,12 @@ Aligned `authors` and `author_notes` lists remain the source of verified equal-c
 Naomi will update her own CV. Keep the existing CV asset unchanged and the homepage download button withheld until she supplies an updated version. CV generation and replacement are outside this website PR.
 
 Keep teaching and mentoring details in the CV for now, without a homepage section. A future teaching-materials page can be considered when Naomi has materials ready to share; no additional navigation item is being added now.
+
+
+## Biography and research contribution wording
+
+The profile distinguishes the Doctor of Philosophy qualification from its research focus in social psychology, NLP and computational linguistics. Keep the approved academic training across international development studies, psychology and NLP. The contribution sentence describes evidence for debates about mental health language and tools/benchmarks for research and model evaluation; it does not claim changes in policy, attitudes or wellbeing.
+
+Collaborative examples distinguish referring expressions, stigma expressed in text and multidimensional dehumanizing language. Science-of-science work is represented by the Haslam/Baes Scientometrics study of bibliometric predictors of election to the Australian Academy of Science and disciplinary differences (10.1007/s11192-023-04870-8). The publisher reports differences after controlling a composite citation index; this is not evidence that discipline causes election outcomes. Cosmos coverage included an Academy response; do not imply the study caused institutional reform. Keep this as an additional contribution, rather than a fourth headline stream or a claim that Naomi independently processed all bibliometric data.
+
+Research descriptions distinguish corpus patterns from effects on readers or psychological processes. Diachronic framing is developing; MindShift (2027-2029) retains its implications for human-AI interaction as a future research direction. Preserve the four curated featured papers and the separately maintained CV.

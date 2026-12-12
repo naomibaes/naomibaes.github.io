@@ -41,7 +41,7 @@ I develop computational methods for studying language and evaluating models, wit
 <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
 <h3 style="margin-top: 0;">Substantive applications</h3>
 <p>I apply these methods to socially important language, including mental health concepts, schizophrenia-related discourse, dehumanization, stigma, and contested social categories.</p>
-<p style="font-size: 0.95rem;">These applications show how computational tools can help study changing cultural understandings of harm, disorder, identity, and social evaluation.</p>
+<p style="font-size: 0.95rem;">These applications use computational tools to examine socially important patterns in language at scale.</p>
 <p><a href="/research/mental-health-language/">Mental health</a> &middot; <a href="/research/social-meaning/">Social meaning</a></p>
 </div>
 
