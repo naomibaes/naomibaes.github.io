@@ -26,11 +26,11 @@ sections:
 
         {{< research-figure id="methods" >}}
 
-        **Method development and construct validation should occur in tandem.** Computational results are often used to test theories or draw inferences about the world, so we need evidence that the measures estimate the intended constructs as closely as possible.
+        **Method development and construct validation should occur in tandem.** Computational results are often used to test theories or draw inferences about the world, so we need evidence that the measures capture as much of the intended constructs as possible.
 
-        I led the development of **SIBling**, which distinguishes three major dimensions of lexical semantic change (Sentiment, Intensity and Breadth), and **LSC-Eval**, which offers a framework to evaluate methods using controlled synthetic changes. I also co-developed **SenseRel** (Sense Relations) and the **mental health stigma benchmark**, which support model evaluation against human judgments and annotations.
+        I led the development of **SIBling**, which distinguishes three major dimensions of lexical semantic change (Sentiment, Intensity and Breadth), and **LSC-Eval**, which offers a framework to evaluate methods using controlled synthetic changes. I also co-developed **SenseRel** (Types and Dimensions of Word Sense Relations) and the **Mental Health Stigma Types Benchmark**, which support model evaluation against human judgments and annotations.
 
-        TL;DR: Constructs (especially linguistic and social science ones) are fuzzy, and our measures are imperfect estimates. I use theory, human judgments and controlled comparisons to attempt to minimize measurement error. **Interpretability matters:** the goal is to clarify what a result captures and which inferences it can support while improving measurement and model development.
+        TL;DR: Constructs (especially linguistic and social science ones) are often fuzzy, and our measures are imperfect estimates. I use theory, human judgments and controlled comparisons to attempt to minimize measurement error. **Interpretability matters:** the goal is to clarify what a result captures and which inferences it can support while improving measurement and model development.
 
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
     design:
@@ -48,9 +48,9 @@ sections:
 
         I study how the meanings (connotations and uses) of mental health-related terms change across contexts and over time, including *trauma*, *mental illness*, *ADHD* and *schizophrenia*. Theories from historical semantics and psychology's 'concept creep' inform which forms of change I examine and how I interpret them.
 
-        **Theory guides both measurement and interpretation.** For example, horizontal concept creep involves sense extension to new kinds of phenomena or contexts. I examine whether the lexeme or concept is used in a wider range of linguistic contexts while the dominant sense remains stable.
+        **Theory guides both measurement and interpretation.** For example, horizontal concept creep involves sense extension to new kinds of phenomena or contexts. I examine whether the lexeme is used in a wider range of linguistic contexts while the dominant sense remains stable.
 
-        I then use these distinctions to draw theory-guided inferences about cultural change, examining the evidence for claims about normalization, pathologization and concept creep.
+        I then use these trends to draw theory-guided inferences about cultural change, examining the evidence for claims about normalization, pathologization and concept creep.
 
         [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
     design:
@@ -81,7 +81,7 @@ sections:
       text: |
         <h2>How I study language</h2>
 
-        I focus on naturally occurring human language, primarily written text. I (attempt to) build reproducible workflows to prepare and analyse scientific abstracts, historical books, news media, online discussions and survey responses. I combine statistical analysis with natural language processing, including language models, to study text collections containing hundreds of millions of words and millions of posts.
+        I use naturally occurring human language as a window into cultural and societal change. I focus primarily on written text (e.g., scientific abstracts, historical books, news media, online discussions and survey responses). I (attempt to) build reproducible workflows that combine statistical analysis with natural language processing, including language models, to study text collections containing hundreds of millions of words and millions of posts.
 
         Examples of scale in these studies: [~501 million words in the general-English SIBling analysis](https://aclanthology.org/2024.acl-long.76/); [10.3 million forum posts](https://ojs.aaai.org/index.php/ICWSM/article/download/42632/50192).
     design:
