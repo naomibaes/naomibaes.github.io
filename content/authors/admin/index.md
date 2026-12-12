@@ -87,16 +87,13 @@ education:
   and
   <a href="https://aclanthology.org/2025.findings-acl.570/"><strong>LSC-Eval</strong></a>,
   computational frameworks for measuring and evaluating lexical semantic change with social science applications.
-</p>
-
-<p>
-  Alongside this methodological work, my collaborative research examines changing ways of referring to people in relation to mental health and disability, how stigma and dehumanization are expressed in language, and how computational methods can measure these phenomena.
-  This includes historical shifts in
-  <a href="/publication/journal-article_2026_if_pf/"><strong>identity-first and person-first language</strong></a>
-  in books and news media, a
-  <a href="/publication/journal-article_2026_aacl-main/"><strong>benchmark for evaluating language models’ detection of mental health stigma</strong></a>,
-  and a multidimensional computational analysis of
-  <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization in online communities</strong></a>.
+  Alongside this methodological work, my collaborative research examines
+  <a href="/publication/journal-article_2026_if_pf/"><strong>changing ways of referring to people in relation to mental health and disability</strong></a>,
+  how
+  <a href="/publication/journal-article_2026_aacl-main/"><strong>stigma</strong></a>
+  and
+  <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization</strong></a>
+  are expressed in language, and how computational methods can measure these phenomena.
 </p>
 
 
