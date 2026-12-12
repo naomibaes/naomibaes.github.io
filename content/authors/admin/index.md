@@ -52,12 +52,12 @@ interests:
   - Mental Health & Stigma
 
 education:
-  - area: PhD, Social Psychology & Natural Language Processing
+  - area: Doctor of Philosophy
     institution: University of Melbourne
     date_start: 2023-06-30
     date_end: 2026-09-29
     summary: |
-      My doctoral research developed and evaluated interpretable approaches to lexical semantic change, with applications to mental health concepts and social science. Supervised by [Prof. Nick Haslam](https://findanexpert.unimelb.edu.au/profile/6837-nicholas-haslam) and [A/Prof. Ekaterina Vylomova](https://kat.academy/). Degree conferred in September 2026.
+      Research focus: social psychology, natural language processing and computational linguistics. My doctoral research developed and evaluated interpretable approaches to lexical semantic change, with applications to mental health concepts and social science. Supervised by [Prof. Nick Haslam](https://findanexpert.unimelb.edu.au/profile/6837-nicholas-haslam) and [A/Prof. Ekaterina Vylomova](https://kat.academy/). Degree conferred in September 2026.
   - area: Graduate Diploma in Psychology (Advanced) with Honours
     institution: University of Melbourne
     date_start: 2021-01-01
@@ -66,14 +66,14 @@ education:
       Honours research examined the changing meaning of *trauma* in psychology.
 ---
 
-<p>I study how language reflects changing understandings of socially important concepts, groups, and public issues. My work brings together <strong>natural language processing, computational social science, and social psychology</strong> to investigate changes in meaning, framing, and social evaluation.</p>
+<p>I study changes in language about socially important concepts, groups and public issues. My work combines <strong>natural language processing, computational social science and social psychology</strong> to investigate meaning, language use and their relationships with cultural and psychological change.</p>
 
-<p>I am a postdoctoral researcher in <a href="https://www.frermann.de/">Prof. Lea Frermann's</a> <a href="https://uni-tuebingen.de/en/research/core-research/cluster-of-excellence-machine-learning/research/research/cluster-research-groups/professorships/general-and-computational-linguistics/">Cognition and Communication Lab</a> at the University of Tübingen, where I am developing research on how representations of frames change over time &mdash; and what such shifts reveal about wider cultural and psychological change. I am also a co-investigator on <a href="https://mindshiftresearch.github.io/"><strong>MindShift</strong></a> (2027&ndash;2029), funded by Riksbankens Jubileumsfond, where we study changing meanings of mental health terminology and their implications for human&ndash;AI interaction.</p>
+<p>I am a postdoctoral researcher in <a href="https://www.frermann.de/">Prof. Lea Frermann's</a> <a href="https://uni-tuebingen.de/en/research/core-research/cluster-of-excellence-machine-learning/research/research/cluster-research-groups/professorships/general-and-computational-linguistics/">Cognition and Communication Lab</a> at the University of Tübingen, where I am developing research on how representations of frames change over time, and how these shifts relate to wider cultural and psychological change. I am also a co-investigator on <a href="https://mindshiftresearch.github.io/"><strong>MindShift</strong></a> (2027&ndash;2029), funded by Riksbankens Jubileumsfond, where we will investigate how psychiatric terms are used and interpreted across clinical and everyday contexts, and their implications for human&ndash;AI interaction.</p>
 
 
 <p>
   My academic training spans international development studies, psychology and natural language processing.
-  I received my <a href="https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd">PhD</a>
+  I received my <a href="https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd">Doctor of Philosophy (PhD)</a>
   from the University of Melbourne in 2026, where my doctoral research brought together
   <a href="https://psychologicalsciences.unimelb.edu.au/research/msps-research-groups/social-personality-laboratory">social psychology</a>,
   <a href="https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/alumni">NLP</a>
@@ -90,7 +90,7 @@ education:
 </p>
 
 <p>
-  Alongside this methodological work, my collaborative research examines changing mental health language and how people and groups are represented.
+  Alongside this methodological work, my collaborative research examines changing ways of referring to people in relation to mental health and disability, how stigma and dehumanization are expressed in language, and how computational methods can measure these phenomena.
   This includes historical shifts in
   <a href="/publication/journal-article_2026_if_pf/"><strong>identity-first and person-first language</strong></a>
   in books and news media, a
