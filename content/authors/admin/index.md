@@ -77,10 +77,7 @@ education:
   from the University of Melbourne in 2026, where my doctoral research brought together
   <a href="https://psychologicalsciences.unimelb.edu.au/research/msps-research-groups/social-personality-laboratory">social psychology</a>,
   <a href="https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/alumni">NLP</a>
-  and computational linguistics to develop and evaluate methods for measuring lexical semantic change.
-</p>
-
-<p>
+  and computational linguistics.
   Under the supervision of
   <a href="https://findanexpert.unimelb.edu.au/profile/6837-nick-haslam">Prof. Nick Haslam</a>
   and
