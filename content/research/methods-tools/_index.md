@@ -1,15 +1,21 @@
 ---
 title: Computational Methods & Evaluation
 ---
-**How can we tell whether computational methods measure what we intend them to measure?**
+**Do our computational methods measure what we intend them to measure?**
 
-I develop and evaluate computational approaches to meaning, linking measures to clearly defined linguistic and psychological constructs. This stream connects method development with construct validity: testing what a measure detects and what can be inferred from its output. For example, SIBling combines distributional information with human valence and arousal ratings to distinguish affective dimensions of change. It also uses contextualized embeddings to measure semantic breadth, linking linguistic accounts of generalization and specialization with psychological research on concept creep.
+I develop and evaluate computational approaches to meaning, linking measures to clearly defined linguistic and psychological constructs. I treat **method development and construct validation as parallel, iterative processes**.
+
+This matters when computational results are used to test theories or draw real-world inferences. For constructs that cannot be observed directly, measurements are fallible estimates. I use theory, human judgments, annotated data and controlled comparisons to identify sources of error, reduce them where possible, and assess uncertainty. New evidence can require revising both the method and the way the construct is operationalised.
+
+**Interpretability** means making clear which aspects of meaning a measure captures and which interpretations its output can support. For example, SIBling combines distributional information with human valence and arousal ratings to distinguish affective dimensions of change. It also uses contextualized embeddings to measure semantic breadth, linking linguistic accounts of generalization and specialization with psychological research on concept creep.
 
 ## Questions guiding this stream
 
 - Can methods distinguish changes in emotional connotation, contextual breadth and sense prevalence?
 - How sensitive are different measures to controlled changes in synthetic data?
 - How closely do model outputs align with human judgments and annotations?
+- Which theoretical inferences are supported by a measure, and which alternative explanations remain?
+- How do measurement error and uncertainty vary across corpora, annotation decisions and model choices?
 
 ## Methods and benchmarks
 

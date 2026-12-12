@@ -22,15 +22,15 @@ sections:
       text: |
         <h2 class="research-stream-heading" data-research-stream="methods">Computational Methods &amp; Evaluation</h2>
 
-        **How can we tell whether computational methods measure what we intend them to measure?**
+        **Do our computational methods measure what we intend them to measure?**
 
         {{< research-figure id="methods" >}}
 
-        I develop and evaluate methods for measuring specific aspects of meaning. Psychological and linguistic theory guide the choice of constructs; human judgments, annotated data and controlled comparisons help test what the measures capture.
+        **Method development and construct validation go hand in hand.** When computational results are used to test theories or draw inferences about the world, we need evidence that the measures track the intended constructs.
 
         I led the development of **SIBling**, which distinguishes Sentiment, Intensity and Breadth, and **LSC-Eval**, which tests methods using controlled synthetic changes. I also co-developed **SenseRel** and the **mental health stigma benchmark**, which support evaluation against human judgments and annotations.
 
-        The [schizophrenia sense-tracking study](/publication/workshop-paper-2026_sense-prevalence/) illustrates why measurement matters: distributional change scores increased even while estimated sense proportions remained stable.
+        For complex linguistic and psychological constructs, our measures are imperfect estimates. I use theory, human judgments and controlled comparisons to identify sources of measurement error, reduce them where possible, and assess uncertainty. **Interpretability matters:** the goal is to make clear what a result captures and which inferences it can support.
 
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
     design:
@@ -42,15 +42,15 @@ sections:
       text: |
         <h2 class="research-stream-heading" data-research-stream="language-culture">Language Change &amp; Cultural Change</h2>
 
-        **How do mental health concepts change across contexts and over time?**
+        **How do mental health concepts change in meaning, and what can we infer about cultural change?**
 
         {{< research-figure id="language" >}}
 
-        I study changes in the meanings, connotations and uses of mental health terms, including *trauma*, *mental illness*, *ADHD* and *schizophrenia*. Drawing on historical semantics and psychological research on concept creep, I distinguish changes in frequency, contextual breadth, sentiment and intensity.
+        I study how the meanings, connotations and uses of mental health terms change across contexts and over time, including *trauma*, *mental illness*, *ADHD* and *schizophrenia*. Historical semantics and psychological theories of concept creep guide which forms of change I examine and how I interpret them.
 
-        A key question is whether different sources and measures support the same account of change. The [identity-first/person-first language study](/publication/journal-article_2026_if_pf/) also examines changes in referring expressions across books and news media, with different trajectories across conditions.
+        **Theory guides both measurement and interpretation.** For example, horizontal concept creep involves extension to new kinds of phenomena or contexts. I examine whether a wider range of linguistic contexts supports that interpretation, including cases where the dominant sense remains stable.
 
-        The aim is to establish what changes in language, in which sources and along which dimensions, and to examine the cultural and psychological significance of those patterns. This provides evidence for debates about normalization, pathologization and concept creep.
+        I use these distinctions to draw theory-guided inferences about cultural change, examining the evidence for claims about normalization, pathologization and concept creep.
 
         [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
     design:
@@ -62,11 +62,11 @@ sections:
       text: |
         <h2 class="research-stream-heading" data-research-stream="cognition-communication">Cognition &amp; Communication</h2>
 
-        **How are social judgments and shared understandings expressed in language?**
+        **How are social judgments, stereotypes and shared understandings expressed in language?**
 
         {{< research-figure id="cognition" >}}
 
-        My collaborative work examines **mental health stigma**, **gendered dehumanization in online communities**, and **lay definitions of the common good**. These studies connect substantive psychological questions with corpus analysis, human annotation and model evaluation.
+        My collaborative work examines **mental health stigma**, **gendered dehumanization in online communities**, and **lay definitions of the common good**. These studies connect substantive psychological questions with corpus analysis, human annotation and model evaluation. My broader interests include **gender stereotype content** and how stereotypes are expressed in language.
 
         The [stigma benchmark](/publication/journal-article_2026_aacl-main/) shows why sentiment and toxicity classifiers cannot be assumed to measure stigma, and provides a resource for evaluating language models against human annotations. The [dehumanization study](/publication/journal-article_2026_icwsm/) examines multiple dimensions of dehumanizing language associated with women and men in incel forums.
 
