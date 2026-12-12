@@ -94,9 +94,9 @@ education:
   and
   <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization</strong></a>
   are expressed in language, and how computational methods can measure these fuzzy phenomena.
-  I also contribute to
+  I also enjoy
   <a href="/publication/scientific-eminence-2023/"><strong>science-of-science research</strong></a>,
-  including work with Nick Haslam on bibliometric predictors of election to the Australian Academy of Science and differences between disciplines.
+  which has included bibliometric predictors of election to the Academy of Science and disciplinary differences.
 </p>
 
 
