@@ -66,7 +66,7 @@ education:
       Honours research examined the changing meaning of *trauma* in psychology.
 ---
 
-<p>I study changes in language about socially important concepts, groups and public issues. My work combines <strong>natural language processing, computational social science and social psychology</strong> to investigate meaning, language use and their relationships with cultural and psychological change.</p>
+<p>I study changes in language about socially important concepts, groups and public issues. My work combines <strong>natural language processing, computational social science and social psychology</strong> to investigate meaning, language use and their relationships with cultural and psychological change. My work contributes evidence to debates about mental health language and provides tools and benchmarks for studying language change and evaluating language technologies.</p>
 
 <p>I am a postdoctoral researcher in <a href="https://www.frermann.de/">Prof. Lea Frermann's</a> <a href="https://uni-tuebingen.de/en/research/core-research/cluster-of-excellence-machine-learning/research/research/cluster-research-groups/professorships/general-and-computational-linguistics/">Cognition and Communication Lab</a> at the University of Tübingen, where I am developing research on how representations of frames change over time, and how these shifts relate to wider cultural and psychological change. I am also a co-investigator on <a href="https://mindshiftresearch.github.io/"><strong>MindShift</strong></a> (2027&ndash;2029), funded by Riksbankens Jubileumsfond, where we will investigate how psychiatric terms are used and interpreted across clinical and everyday contexts, and their implications for human&ndash;AI interaction.</p>
 
@@ -94,6 +94,9 @@ education:
   and
   <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization</strong></a>
   are expressed in language, and how computational methods can measure these fuzzy phenomena.
+  I also contribute to
+  <a href="/publication/scientific-eminence-2023/"><strong>science-of-science research</strong></a>,
+  including work with Nick Haslam on bibliometric predictors of election to the Australian Academy of Science and differences between disciplines.
 </p>
 
 

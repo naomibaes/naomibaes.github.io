@@ -4,7 +4,7 @@ summary: Historical and computational studies of changing psychological and ment
 ---
 I study how language change relates to cultural change: how the meanings, connotations and representations of socially important concepts shift across historical texts.
 
-My established work focuses on conceptual and semantic change in mental health language. I am developing a broader focus on **diachronic framing**: how ways of representing groups and public issues change over time, and what these shifts reveal about cultural and psychological change.
+My established work focuses on conceptual and semantic change in mental health language. I am developing a broader focus on **diachronic framing**: how ways of representing groups and public issues change over time, and how these shifts relate to cultural and psychological change.
 
 ## Conceptual change in mental health
 
