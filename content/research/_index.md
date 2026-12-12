@@ -26,11 +26,11 @@ sections:
 
         {{< research-figure id="methods" >}}
 
-        **Method development and construct validation go hand in hand.** When computational results are used to test theories or draw inferences about the world, we need evidence that the measures track the intended constructs.
+        **Method development and construct validation should occur in tandem.** Computational results are often used to test theories or draw inferences about the world, so we need evidence that the measures estimate the intended constructs as closely as possible.
 
-        I led the development of **SIBling**, which distinguishes Sentiment, Intensity and Breadth, and **LSC-Eval**, which tests methods using controlled synthetic changes. I also co-developed **SenseRel** and the **mental health stigma benchmark**, which support evaluation against human judgments and annotations.
+        I led the development of **SIBling**, which distinguishes three major dimensions of lexical semantic change (Sentiment, Intensity and Breadth), and **LSC-Eval**, which offers a framework to evaluate methods using controlled synthetic changes. I also co-developed **SenseRel** (Sense Relations) and the **mental health stigma benchmark**, which support model evaluation against human judgments and annotations.
 
-        For complex linguistic and psychological constructs, our measures are imperfect estimates. I use theory, human judgments and controlled comparisons to identify sources of measurement error, reduce them where possible, and assess uncertainty. **Interpretability matters:** the goal is to make clear what a result captures and which inferences it can support.
+        TL;DR: Constructs (especially linguistic and social science ones) are fuzzy, and our measures are imperfect estimates. I use theory, human judgments and controlled comparisons to attempt to minimize measurement error. **Interpretability matters:** the goal is to clarify what a result captures and which inferences it can support while improving measurement and model development.
 
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
     design:
@@ -46,11 +46,11 @@ sections:
 
         {{< research-figure id="language" >}}
 
-        I study how the meanings, connotations and uses of mental health terms change across contexts and over time, including *trauma*, *mental illness*, *ADHD* and *schizophrenia*. Historical semantics and psychological theories of concept creep guide which forms of change I examine and how I interpret them.
+        I study how the meanings (connotations and uses) of mental health-related terms change across contexts and over time, including *trauma*, *mental illness*, *ADHD* and *schizophrenia*. Theories from historical semantics and psychology's 'concept creep' inform which forms of change I examine and how I interpret them.
 
-        **Theory guides both measurement and interpretation.** For example, horizontal concept creep involves extension to new kinds of phenomena or contexts. I examine whether a wider range of linguistic contexts supports that interpretation, including cases where the dominant sense remains stable.
+        **Theory guides both measurement and interpretation.** For example, horizontal concept creep involves sense extension to new kinds of phenomena or contexts. I examine whether the lexeme or concept is used in a wider range of linguistic contexts while the dominant sense remains stable.
 
-        I use these distinctions to draw theory-guided inferences about cultural change, examining the evidence for claims about normalization, pathologization and concept creep.
+        I then use these distinctions to draw theory-guided inferences about cultural change, examining the evidence for claims about normalization, pathologization and concept creep.
 
         [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
     design:
@@ -66,9 +66,9 @@ sections:
 
         {{< research-figure id="cognition" >}}
 
-        My collaborative work examines **mental health stigma**, **gendered dehumanization in online communities**, and **lay definitions of the common good**. These studies connect substantive psychological questions with corpus analysis, human annotation and model evaluation. My broader interests include **gender stereotype content** and how stereotypes are expressed in language.
+        My collaborative work examines **mental health stigma**, **gendered dehumanization in online communities**, and **lay definitions of the common good**. These studies connect substantive psychological questions with natural language processing.
 
-        The [stigma benchmark](/publication/journal-article_2026_aacl-main/) shows why sentiment and toxicity classifiers cannot be assumed to measure stigma, and provides a resource for evaluating language models against human annotations. The [dehumanization study](/publication/journal-article_2026_icwsm/) examines multiple dimensions of dehumanizing language associated with women and men in incel forums.
+        The [stigma benchmark](/publication/journal-article_2026_aacl-main/) provides a theory-grounded, human-annotated resource for evaluating stigma detection and classification in online communication. Our findings support treating stigma as a distinct construct from negative sentiment and toxicity. The [dehumanization study](/publication/journal-article_2026_icwsm/) examines multiple dimensions of dehumanizing language associated with women and men in incel forums.
 
         [Cognition and communication in detail](/research/social-meaning/) · [Papers in this stream](/publication/#cognition-communication)
     design:
@@ -79,9 +79,9 @@ sections:
     content:
       title: ""
       text: |
-        <h2>Data and analytical approach</h2>
+        <h2>How I study language</h2>
 
-        I focus on naturally occurring human language, primarily written text. I build reproducible pipelines to analyse scientific abstracts, historical books, news media, online discussions and survey responses, combining linguistic preprocessing, statistical modelling and transformer-based NLP across corpora containing hundreds of millions of words and millions of posts.
+        I focus on naturally occurring human language, primarily written text. I (attempt to) build reproducible workflows to prepare and analyse scientific abstracts, historical books, news media, online discussions and survey responses. I combine statistical analysis with natural language processing, including language models, to study text collections containing hundreds of millions of words and millions of posts.
 
         Examples of scale in these studies: [~501 million words in the general-English SIBling analysis](https://aclanthology.org/2024.acl-long.76/); [10.3 million forum posts](https://ojs.aaai.org/index.php/ICWSM/article/download/42632/50192).
     design:
@@ -95,11 +95,11 @@ sections:
 
         <h3>Diachronic framing</h3>
 
-        **How do ways of framing social groups and public issues change over time?**
+        **How do ways of framing public issues and social groups change over time?**
 
         {{< research-figure id="framing" >}}
 
-        My developing focus is **diachronic framing**: how ways of representing social groups and public issues change over time, and how those changes relate to cultural and psychological processes. This extends my work on word meanings towards changing frames and social representations.
+        My developing focus is **diachronic framing**: how ways of representing public issues and social groups change over time, and how those changes relate to cultural and psychological processes. This extends my work on word meanings towards changing frames and social representations.
 
     design:
       columns: 1
@@ -130,7 +130,7 @@ sections:
 
         [Projects and pipelines](/project/) · [Code, data and benchmarks](/resources/) · [Talks and presentations](/talks/)
 
-        I also contribute to **[science-of-science research](/publication/#science-of-science)** on scientific recognition, disciplinary organisation within institutions and the structure of psychology. With Nick Haslam, I examined [bibliometric predictors and disciplinary differences in election to the Australian Academy of Science](/publication/scientific-eminence-2023/). Differences between fields remained after accounting for a composite citation index; [independent reporting](https://connectsci.au/news/news-parent/5791/In-the-Academy-of-Science-are-some-sciences-more) included a response from the Academy.
+        I also contribute to **[science-of-science research](/publication/#science-of-science)** on scientific recognition, disciplinary organisation within institutions and the structure of psychology. With Nick Haslam, I examined [bibliometric predictors and disciplinary differences in election to the Australian Academy of Science](/publication/scientific-eminence-2023/).
 
         My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
 
