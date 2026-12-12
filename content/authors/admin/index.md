@@ -87,15 +87,16 @@ education:
   and
   <a href="https://aclanthology.org/2025.findings-acl.570/"><strong>LSC-Eval</strong></a>,
   computational frameworks for measuring and evaluating lexical semantic change with social science applications.
-  I also co-developed
-  <a href="https://www.changeiskey.org/publication/2026-acl/2026.acl.pdf"><strong>SenseRel</strong></a>,
-  a benchmark for relations between word senses.
-  Alongside this methodological work, I use NLP to investigate psychological and social phenomena.
-  With collaborators, I co-developed a
-  <a href="/publication/journal-article_2026_aacl-main/"><strong>mental health stigma benchmark</strong></a>
-  for evaluating language models and examined
-  <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization in online communities</strong></a>
-  through a multidimensional computational analysis.
+</p>
+
+<p>
+  Alongside this methodological work, my collaborative research examines changing mental health language and how people and groups are represented.
+  This includes historical shifts in
+  <a href="/publication/journal-article_2026_if_pf/"><strong>identity-first and person-first language</strong></a>
+  in books and news media, a
+  <a href="/publication/journal-article_2026_aacl-main/"><strong>benchmark for evaluating language models’ detection of mental health stigma</strong></a>,
+  and a multidimensional computational analysis of
+  <a href="/publication/journal-article_2026_icwsm/"><strong>dehumanization in online communities</strong></a>.
 </p>
 
 
