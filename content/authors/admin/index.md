@@ -72,15 +72,20 @@ education:
 
 
 <p>
+  My academic training spans international development studies, psychology and natural language processing.
   I received my <a href="https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd">PhD</a>
-  (<a href="https://psychologicalsciences.unimelb.edu.au/research/msps-research-groups/social-personality-laboratory">Social Psychology</a>
-  and
-  <a href="https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/alumni">Natural Language Processing</a>)
-  from the University of Melbourne in 2026, under the supervision of
+  from the University of Melbourne in 2026, where my doctoral research brought together
+  <a href="https://psychologicalsciences.unimelb.edu.au/research/msps-research-groups/social-personality-laboratory">social psychology</a>,
+  <a href="https://cis.unimelb.edu.au/research/artificial-intelligence/research/Natural-Language-Processing/people/alumni">NLP</a>
+  and computational linguistics to develop and evaluate methods for measuring lexical semantic change.
+</p>
+
+<p>
+  Under the supervision of
   <a href="https://findanexpert.unimelb.edu.au/profile/6837-nick-haslam">Prof. Nick Haslam</a>
   and
   <a href="https://findanexpert.unimelb.edu.au/profile/738094-ekaterina-vylomova">A/Prof. Ekaterina Vylomova</a>,
-  where I led the development of
+  I led the development of
   <a href="https://aclanthology.org/2024.acl-long.76/"><strong>SIBling</strong></a>
   and
   <a href="https://aclanthology.org/2025.findings-acl.570/"><strong>LSC-Eval</strong></a>,
