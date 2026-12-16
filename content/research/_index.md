@@ -79,7 +79,7 @@ sections:
     content:
       title: ""
       text: |
-        <h2>How I study language</h2>
+        <h2>Studying society and culture through language</h2>
 
         I use naturally occurring human language as a window into cultural and societal change. I focus primarily on written text (e.g., scientific abstracts, historical books, news media, online discussions and survey responses). I (attempt to) build reproducible workflows that combine statistical analysis with natural language processing, including language models, to study text collections containing hundreds of millions of words and millions of posts.
 

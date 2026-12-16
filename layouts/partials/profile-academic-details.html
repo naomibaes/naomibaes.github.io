@@ -1,0 +1,39 @@
+{{/* Fields and substantive interests are separate from awarded qualifications. */}}
+{{ $person := .person }}
+<div class="profile-academic-details dark:text-gray-300">
+  <div class="profile-research-lists">
+    {{ with $person.research_fields }}
+    <section aria-labelledby="profile-research-fields">
+      <h2 id="profile-research-fields" class="section-subheading">Research fields</h2>
+      <ul class="profile-research-list">
+        {{ range . }}<li>{{ . | markdownify | emojify }}</li>{{ end }}
+      </ul>
+    </section>
+    {{ end }}
+    {{ with $person.interests }}
+    <section aria-labelledby="profile-research-interests">
+      <h2 id="profile-research-interests" class="section-subheading">Research interests</h2>
+      <ul class="profile-research-list">
+        {{ range . }}<li>{{ . | markdownify | emojify }}</li>{{ end }}
+      </ul>
+    </section>
+    {{ end }}
+  </div>
+  {{ with $person.education }}
+  <section class="profile-education" aria-labelledby="profile-education">
+    <h2 id="profile-education" class="section-subheading">Education</h2>
+    <ul class="profile-education-list" role="list">
+      {{ range . }}
+      <li class="profile-education-entry">
+        {{ partial "functions/get_icon" (dict "name" "academic-cap" "attributes" "aria-hidden=\"true\" class=\"profile-education-icon\"") }}
+        <div class="profile-education-description">
+          <p class="profile-qualification">{{ .area }}</p>
+          {{ with .research_fields }}<p class="profile-research-focus">{{ . }}</p>{{ end }}
+          <p class="profile-institution">{{ .institution }}{{ with .year }}, {{ . }}{{ end }}</p>
+        </div>
+      </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
+</div>
