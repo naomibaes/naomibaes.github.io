@@ -5,7 +5,7 @@ cms_exclude: true
 
 ## 2026
 
-- **December 2026** — In [Spreading the word: The psychology of concept creep](/publication/concept-creep-chapter/), Nick Haslam and I review a decade of research on how concepts such as trauma have broadened over time. We also discuss how the SIBling framework can help researchers track changes in meaning.
+- **December 2026** — In [Spreading the word: The psychology of concept creep](/publication/concept-creep-chapter/), Professor Nick Haslam and I review a decade of research on how concepts such as trauma have broadened over time. We also discuss how the SIBling framework can help researchers track changes in meaning.
 
 - **2026** — Co-investigator on [MindShift](/awards/#competitive-grants--team-funding), a project awarded **SEK 5.73 million** by Riksbankens Jubileumsfond for 2027–2029.
 

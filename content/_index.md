@@ -32,7 +32,7 @@ sections:
       text: |
         <h2>Recent highlights</h2>
 
-        - **December 2026** — Nick Haslam and I review a decade of research on concept creep in our [new book chapter](/publication/concept-creep-chapter/) in *Advances in Experimental Social Psychology*.
+        - **December 2026** — Professor Nick Haslam and I review a decade of research on concept creep in our [new book chapter](/publication/concept-creep-chapter/) in *Advances in Experimental Social Psychology*.
         - **2026** — Co-investigator on [MindShift](/awards/#competitive-grants--team-funding), a project awarded **SEK 5.73 million** by Riksbankens Jubileumsfond for 2027–2029.
         - **November 2026** — [Automatic Evaluation of Mental Health Stigma in Online Communication](/publication/journal-article_2026_aacl-main/) published at AACL 2026. Research funded by the University of Melbourne's [Hallmark Research Initiative](/awards/#competitive-grants--team-funding).
         - **October 2026** — Joined [Professor Lea Frermann's Cognition and Communication Lab](https://uni-tuebingen.de/en/research/core-research/cluster-of-excellence-machine-learning/research/research/cluster-research-groups/professorships/general-and-computational-linguistics/) at the University of Tübingen as a postdoctoral researcher in Computational Social Science & NLP.
