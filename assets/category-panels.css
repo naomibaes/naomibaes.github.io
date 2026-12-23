@@ -1,0 +1,53 @@
+.grouped-talks.hbb-section { padding-top: 1.5rem; }
+:is(.stream-overview, .grouped-talks) .prose { width: 100%; min-width: 0; }
+:is(.stream-overview, .grouped-talks) .prose > h1 { margin: 0 0 .75rem; font-size: clamp(1.7rem, 5vw, 2.5rem); }
+:is(.stream-overview, .grouped-talks) .prose > p { font-size: 1.03rem; line-height: 1.6; margin: .75rem 0; }
+.category-panel { scroll-margin-top: 6rem; margin-top: .6rem; }
+.category-panel:first-of-type { margin-top: 1.35rem; }
+.category-panel > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .75rem;
+  padding: .8rem 1rem;
+  border: 1px solid currentColor;
+  border-radius: .45rem;
+  color: var(--stream-accent);
+  background: var(--stream-tint);
+  cursor: pointer;
+  list-style: none;
+}
+.category-panel > summary::-webkit-details-marker { display: none; }
+.category-panel > summary h2 { margin: 0; font-size: 1.04rem; line-height: 1.4; color: inherit; }
+.category-panel > summary span { font-weight: 400; white-space: nowrap; }
+.category-panel > summary::after {
+  content: "";
+  flex: none;
+  width: .55rem;
+  height: .55rem;
+  border-right: 2px solid;
+  border-bottom: 2px solid;
+  transform: translateY(-.15rem) rotate(45deg);
+}
+.category-panel[open] > summary::after { transform: translateY(.15rem) rotate(225deg); }
+.category-panel > summary:hover h2 { text-decoration: underline; text-underline-offset: .2em; }
+.category-panel[open] { display: flow-root; }
+.category-panel > .talk-entry:first-of-type { border: 0; }
+@media (max-width: 480px) {
+  .category-panel > summary { padding: .75rem; }
+  .category-panel > summary h2 { font-size: .96rem; }
+}
+
+.talk-group { margin-top: 0; border-bottom: 1px solid #80808040; }
+.talk-group > summary {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  color: inherit;
+  padding: .95rem .5rem .95rem 0;
+}
+.talk-group > summary h2 { font-weight: 600; }
+.talk-group > summary span { font-size: .9em; opacity: .8; }
+.talk-group > summary::after { color: #527779; }
+.dark .talk-group > summary::after { color: #96baba; }
+.talk-group > .talk-entry { border-top-color: #80808040; }

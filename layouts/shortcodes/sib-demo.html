@@ -1,0 +1,38 @@
+{{ $chart := resources.Get "media/research-schizophrenia.png" }}
+{{ $css := resources.Get "sib-demo.css" | fingerprint }}
+{{ $js := resources.Get "sib-demo.js" | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+<div class="sib-demo not-prose" id="sib-demo">
+  <h3>How does SIBling track changes in a word’s meaning?</h3>
+  <div class="sib-switch" hidden>
+    <button type="button" aria-pressed="true" aria-controls="sib-example">Sick · Illustration</button>
+    <button type="button" aria-pressed="false" aria-controls="sib-study">Schizophrenia · US news</button>
+  </div>
+  <div id="sib-example">
+    <p>Compare “I felt <em>sick</em> all night” with “That guitar solo was <em>sick</em>!” The second use might become more common alongside the first, changing the term's meaning on three dimensions.</p>
+    <div class="sib-grid">
+      <div>
+        <div class="sib-axis"><b>Sentiment ↑</b> The word takes on a more positive tone.</div>
+        <div class="sib-axis"><b>Intensity ↓</b> Here we assume casual praise carries less emotion than illness. An excited fan might say it just as strongly.</div>
+        <div class="sib-axis"><b>Breadth ↑</b> The word now describes both illness and something impressive.</div>
+      </div>
+      <div class="sib-plot" hidden>
+        <svg viewBox="0 0 360 292" role="img" aria-label="Hypothetical path through three dimensions. Over time, sentiment and breadth rise while intensity falls."></svg>
+        <div class="sib-hint">Drag to rotate · Select a point to inspect</div>
+      </div>
+    </div>
+    <div class="sib-controls" hidden>
+      <button type="button" data-play>Play</button>
+      <input type="range" min="0" max="8" value="8" aria-label="Illustrative time period">
+      <output></output>
+      <button type="button" data-reset>Reset view</button>
+    </div>
+    <small>This trajectory is hypothetical. Each point represents one time period.</small>
+  </div>
+  <div id="sib-study" hidden>
+    <p>How did US newspapers use <em>schizophrenia</em> and <em>schizophrenic</em> between 1985 and 2025? These three plots show the measured changes over time.</p>
+    <a href="{{ $chart.RelPermalink }}" target="_blank" rel="noopener"><img src="{{ $chart.RelPermalink }}" alt="{{ site.Data.research_figures.language.alt }}" loading="lazy"></a>
+    <small>Select the figure to enlarge it · <a href="{{ (site.GetPage "talks/IC2S2_2026").RelPermalink }}">Study presentation</a></small>
+  </div>
+</div>
+<script defer src="{{ $js.RelPermalink }}"></script>

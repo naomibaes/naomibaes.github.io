@@ -78,6 +78,7 @@ projects:
 presentation_type: Conference poster and presentation slides
 presenters:
 - Naomi Baes
+show_paper_link: true
 related_publications:
 - publication/journal-article_2025_ACL-Findings
 related_resources:

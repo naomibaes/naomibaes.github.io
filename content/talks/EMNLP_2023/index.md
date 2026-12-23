@@ -68,6 +68,7 @@ projects: []
 presentation_type: Workshop presentation
 presenters:
 - Naomi Baes
+show_paper_link: true
 related_publications:
 - publication/journal-article_2023_12_EMNLP
 related_resources: []

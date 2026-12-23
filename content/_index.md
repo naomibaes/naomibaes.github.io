@@ -38,7 +38,7 @@ sections:
         - **October 2026** — Joined [Professor Lea Frermann's Cognition and Communication Lab](https://uni-tuebingen.de/en/research/core-research/cluster-of-excellence-machine-learning/research/research/cluster-research-groups/professorships/general-and-computational-linguistics/) at the University of Tübingen as a postdoctoral researcher in Computational Social Science & NLP.
         - **September 2026** — PhD conferred by the University of Melbourne. [Thesis](https://minerva-access.unimelb.edu.au/items/bfe863d5-96c5-424c-875d-96cf27ce25cd).
 
-        [All updates](/updates/) · [Awards, funding & academic service](/awards/)
+        [All updates](/updates/) · [Leadership, funding & service](/awards/)
     design:
       columns: 1
       css_class: research-overview-wide

@@ -1,7 +1,7 @@
 ---
 research_stream: methods
 research_context: Result of my research internship with Change is Key! at the University of Gothenburg, Sweden.
-title: 'Sense Rel: A Sense-Level Benchmark for Denotational and Connotational Meaning Relations'
+title: 'SenseRel: A Sense-Level Benchmark for Denotational and Connotational Meaning Relations'
 
 authors:
   - Pierluigi Cassotti
@@ -62,4 +62,11 @@ image:
 
 projects: []
 slides: ""
+coauthor_presentations:
+  - group: conference
+    month: "2026-07"
+    location: San Diego, California, United States
+    presenters: [Pierluigi Cassotti]
+    source: https://aclanthology.org/2026.acl-long.20/
 ---
+Pierluigi Cassotti presented our paper at ACL 2026.

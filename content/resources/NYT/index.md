@@ -2,7 +2,7 @@
 title: Scripts to scrape New York Times Corpus
 date: 2025-04-05
 #type: resource
-external_link: https://github.com/naomibaes/Synthetic-LSC_pipeline
+external_link: https://github.com/naomibaes/NYT
 tags:
   - script
 ---

@@ -1,0 +1,5 @@
+{{ $image := (site.GetPage .page).Resources.GetMatch "featured.*" }}
+{{ $thumb := $image.Fit "400x220 webp" }}
+<figure>
+  <a href="{{ $image.RelPermalink }}" target="_blank" rel="noopener" aria-label="Enlarge figure: {{ .alt }}"><img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" alt="{{ .alt }}" loading="lazy"></a>
+</figure>

@@ -59,6 +59,18 @@ image:
 
 projects: []
 slides: ""
+coauthor_presentations:
+  - group: conference
+    thumbnail: stigma-benchmark-talk.png
+    date: "2026-11-06"
+    location: Zhuhai, China
+    presenters: [Jemima Kang]
+    source: https://2026.aaclnet.org/program/oral_program/
+  - group: posters
+    date: "2026-11-07"
+    location: Zhuhai, China
+    presenters: [Jemima Kang, Alsa Wu]
+    source: https://2026.aaclnet.org/downloads/AACL_2026_Conference_Handbook.pdf
 presentation_materials:
   presenters:
   - Jemima Kang
@@ -83,7 +95,7 @@ publication_source: https://aclanthology.org/2026.aacl-long.120/
 publication_notes: Published proceedings metadata verified from ACL Anthology. The date and publishDate fields preserve the original website record timestamp. publication_date supplies the verified publication month for display; no publication day is inferred.
 links: []
 ---
-Presentation materials prepared and presented by Jemima Kang and Alsa Wu.
+Jemima Kang gave the conference talk on 6 November 2026. Jemima Kang and Alsa Wu presented the poster on 7 November 2026. Both prepared the presentation materials.
 
 ## Funding
 

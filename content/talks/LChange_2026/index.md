@@ -52,6 +52,7 @@ projects:
 presentation_type: Workshop presentation
 presenters:
 - Naomi Baes
+show_paper_link: true
 related_publications:
 - publication/workshop-paper-2026_sense-prevalence
 related_resources:

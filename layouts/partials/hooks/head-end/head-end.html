@@ -49,9 +49,6 @@
 </style>
 
 <style>
-.talk-group-nav { display: flex; flex-wrap: wrap; gap: .6rem; margin-block: 1.5rem 2rem; }
-.talk-group-nav a { padding: .5rem .75rem; border: 1px solid currentColor; border-radius: .4rem; font-size: .9rem; text-decoration: none; }
-.talk-group h2 { scroll-margin-top: 6rem; margin-top: 2.5rem; }
 .talk-entry { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; padding-block: 1.5rem; border-top: 1px solid currentColor; }
 .talk-entry-image { display: block; max-width: 240px; align-self: start; }
 .talk-entry-image img { width: 100%; height: auto; margin: 0; border-radius: .3rem; }
@@ -167,3 +164,18 @@
 .profile-education-description .profile-research-focus { font-size: .9rem; margin-block: .3rem; }
 .profile-institution { font-size: .9rem; }
 </style>
+{{ if and .IsSection (eq .Section "publication") }}
+{{ $style := resources.Get "coauthors.css" | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ end }}
+{{ if and .IsSection (eq .Section "resources") }}
+{{ $style := resources.Get "resource-index.css" | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ end }}
+
+{{ if and .IsSection (in (slice "research" "talks") .Section) }}
+{{ $style := resources.Get "category-panels.css" | fingerprint }}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+{{ $script := resources.Get "category-panels.js" | fingerprint }}
+<script defer src="{{ $script.RelPermalink }}"></script>
+{{ end }}

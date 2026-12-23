@@ -44,13 +44,13 @@ This matters when computational results are used to test theories or draw real-w
 
 <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
 <h3 style="margin-top: 0;">SenseRel</h3>
-<p>I co-developed a benchmark for evaluating denotational and connotational relations between word senses.</p>
+<p>I co-led the development of SenseRel to test whether models recognise how word meanings are related and how their emotional associations differ.</p>
 <p><a href="/publication/journal-article_2026_acl-main/">Paper and research-visit context</a></p>
 </div>
 
 <div style="border: 1px solid #e5e7eb; border-radius: 0.8rem; padding: 1rem; background: transparent;">
 <h3 style="margin-top: 0;">Benchmarks for model evaluation</h3>
-<p>I co-developed a theory-grounded benchmark for evaluating mental health stigma in online communication. My contributions to multilingual evaluation also include Romanian-language annotation for BRIGHTER and Australian English co-leadership for SemEval 2026 Task 7.</p>
+<p>I co-led the development of the Mental Health Stigma Types Benchmark for evaluating how well models recognise stigma in online communication. I also annotated Romanian examples for BRIGHTER and co-led the Australian English component of SemEval 2026 Task 7.</p>
 <p><a href="/publication/journal-article_2026_aacl-main/">Stigma benchmark</a> &middot; <a href="/publication/brighter-2025/">BRIGHTER</a> &middot; <a href="/publication/semeval-2026-task-7/">SemEval Task 7</a></p>
 </div>
 

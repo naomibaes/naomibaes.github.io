@@ -1,24 +1,54 @@
 {{ $talks := (site.GetPage "talks").RegularPages }}
 {{ $groups := slice (dict "id" "invited" "label" "Invited talks & seminars") (dict "id" "conference" "label" "Conference presentations") (dict "id" "posters" "label" "Posters") (dict "id" "milestones" "label" "PhD milestones") }}
-<nav class="talk-group-nav" aria-label="Presentation formats">
-{{ range $groups }}<a href="#{{ .id }}">{{ .label }}</a>{{ end }}
-</nav>
+{{ $items := slice }}
+{{ range $talks }}
+  {{ $items = $items | append (dict "page" . "group" .Params.talk_group "sort" (.Date.Format "2006-01-02") "date" (.Date.Format "2 January 2006") "event" (.Params.event_short | default .Params.event) "location" .Params.location "presenters" .Params.presenters) }}
+{{ end }}
+{{/* Co-authored work links back to the paper and its original files. */}}
+{{ range (site.GetPage "publication").RegularPages }}
+  {{ $paper := . }}
+  {{ range .Params.coauthor_presentations }}
+    {{ $date := .date | default .month }}
+    {{ $label := "" }}
+    {{ if .date }}
+      {{ $label = time.Format "2 January 2006" .date }}
+    {{ else }}
+      {{ $label = time.Format "January 2006" (printf "%s-01" .month) }}
+    {{ end }}
+    {{ $items = $items | append (dict "page" $paper "group" .group "sort" $date "date" $label "event" $paper.Params.publication_short "location" .location "presenters" .presenters "coauthored" true "thumbnail" .thumbnail) }}
+  {{ end }}
+{{ end }}
 {{ range $groups }}
-<section class="talk-group" aria-labelledby="{{ .id }}">
-<h2 id="{{ .id }}">{{ .label }}</h2>
-{{ range (where $talks "Params.talk_group" .id).ByDate.Reverse }}
+{{ $entries := sort (where $items "group" .id) "sort" "desc" }}
+<details class="talk-group category-panel" id="{{ .id }}">
+<summary><h2>{{ .label }} <span>({{ len $entries }})</span></h2></summary>
+{{ range $entries }}
 <article class="talk-entry">
-{{ $event := . }}
-{{ $image := partial "functions/get_featured_image.html" . }}
+{{ $event := .page }}
+{{ $image := partial "functions/get_featured_image.html" $event }}
+{{ if .thumbnail }}
+  {{ $image = $event.Resources.GetMatch .thumbnail }}
+{{ else if and .coauthored (eq .group "posters") }}
+  {{ with $event.Resources.GetMatch $event.Params.url_poster }}{{ $image = . }}{{ end }}
+{{ end }}
 {{ with $image }}{{ $thumb := .Resize "480x webp" }}<a class="talk-entry-image" href="{{ $event.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $thumb.RelPermalink }}" width="{{ $thumb.Width }}" height="{{ $thumb.Height }}" loading="lazy" alt=""></a>{{ end }}
 <div class="talk-entry-copy">
-<h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-<p>{{ .Params.event_short | default .Params.event }}</p>
-<p class="talk-entry-meta">{{ .Date | time.Format "2 January 2006" }}{{ with .Params.location }} &middot; {{ . }}{{ end }}</p>
-{{ if .Params.industry_relevant }}<p><span class="talk-badge">Industry-relevant</span></p>{{ end }}
-{{ if not (in .Params.presenters "Naomi Baes") }}<p class="talk-entry-presenter">Presented by {{ delimit .Params.presenters ", " }}</p>{{ end }}
+<h3><a href="{{ $event.RelPermalink }}">{{ $event.Title }}</a></h3>
+<p>{{ .event }}</p>
+<p class="talk-entry-meta">{{ .date }}{{ with .location }} &middot; {{ with $event.Params.presentation_venue }}<a href="{{ .url }}"><strong>{{ .name }}</strong></a>, {{ end }}{{ . }}{{ end }}</p>
+{{ if $event.Params.industry_relevant }}<p><span class="talk-badge">Industry-relevant</span></p>{{ end }}
+{{ if not (in .presenters "Naomi Baes") }}<p class="talk-entry-presenter">Presented by {{ delimit .presenters ", " " and " }}, on behalf of the author team</p>{{ end }}
+{{ if .coauthored }}
+  {{ $poster := eq .group "posters" }}
+  {{ $file := cond $poster $event.Params.url_poster $event.Params.url_slides }}
+  <p class="talk-entry-meta">Co-authored work · <a href="{{ $event.RelPermalink }}">Paper</a>{{ with $file }} · <a href="{{ $event.RelPermalink }}{{ . }}">{{ if $poster }}Poster{{ else }}Slides{{ end }}</a>{{ end }}</p>
+{{ else if $event.Params.show_paper_link }}
+  {{ with site.GetPage (index $event.Params.related_publications 0) }}
+    <p class="talk-entry-meta"><a href="{{ .RelPermalink }}" aria-label="Paper: {{ .Title }}">Paper</a></p>
+  {{ end }}
+{{ end }}
 </div>
 </article>
 {{ end }}
-</section>
+</details>
 {{ end }}

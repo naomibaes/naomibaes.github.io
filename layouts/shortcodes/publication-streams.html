@@ -1,10 +1,11 @@
 {{ $papers := where (site.GetPage "publication").RegularPages "Params.redirect_to" "eq" nil }}
-<nav class="talk-group-nav research-stream-nav" aria-label="Publication research streams">{{ range site.Data.research_streams }}<a href="#{{ .id }}" data-research-stream="{{ .id }}">{{ .title }}</a>{{ end }}</nav>
-<p class="publication-author-note">* Shared first authorship.</p>
 {{ range site.Data.research_streams }}
-<section class="publication-stream" data-research-stream="{{ .id }}" aria-labelledby="{{ .id }}">
-<h2 id="{{ .id }}">{{ .title }}</h2><p>{{ .summary }}</p>
-<ol>{{ range (where $papers "Params.research_stream" .id).ByDate.Reverse }}
+{{ $group := where $papers "Params.research_stream" .id }}
+<details class="publication-stream" id="{{ .id }}" data-research-stream="{{ .id }}">
+<summary><h2>{{ .title }} <span>({{ len $group }})</span></h2></summary>
+<p>{{ .summary }}</p>
+{{ if where $group "Params.author_notes" "!=" nil }}<p class="publication-author-note">* Shared first authorship.</p>{{ end }}
+<ol>{{ range $group.ByDate.Reverse }}
 <li class="publication-entry">
 <p><a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong></a></p>
 {{ if .Params.collaborative }}
@@ -17,6 +18,9 @@
 </li>{{ end }}</ol>
 {{ $related := where $papers "Params.related_streams" "intersect" (slice .id) }}
 {{ with $related }}<p><strong>Related work in other streams</strong></p><ul>{{ range . }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>{{ end }}</ul>{{ end }}
-</section>{{ end }}
-<section class="publication-stream"><h2>Edited proceedings</h2><p>Editorial and research-community contributions.</p><ul>{{ range where site.RegularPages "Section" "editorial" }}<li><p><a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ .Params.contribution }}</p><p>Editors: {{ delimit .Params.editors ", " }}</p><a href="{{ .Params.publication_source }}">Proceedings</a></li>{{ end }}</ul></section>
+</details>{{ end }}
+{{ $edited := where site.RegularPages "Section" "editorial" }}
+<details class="publication-stream" id="edited-proceedings">
+<summary><h2>Edited proceedings <span>({{ len $edited }})</span></h2></summary><p>Editorial and research-community contributions.</p><ul>{{ range $edited }}<li><p><a href="{{ .RelPermalink }}">{{ .Title }}</a><br>{{ .Params.contribution }}</p><p>Editors: {{ delimit .Params.editors ", " }}</p><a href="{{ .Params.publication_source }}">Proceedings</a></li>{{ end }}</ul></details>
+{{ partial "coauthors.html" $papers }}
 <p><a href="https://scholar.google.com/citations?user=AtBlGyEAAAAJ&amp;sortby=pubdate">Full publication record on Google Scholar</a></p>

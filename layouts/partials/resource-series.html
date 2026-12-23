@@ -1,0 +1,7 @@
+{{ $alt := .alt }}
+{{ with resources.Get (printf "media/%s.png" .file) }}
+<a class="resource-series" href="{{ .RelPermalink }}" target="_blank" rel="noopener">
+  <img src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="{{ $alt }}" loading="lazy">
+  <span class="sr-only">Open full-size chart in a new tab</span>
+</a>
+{{ end }}

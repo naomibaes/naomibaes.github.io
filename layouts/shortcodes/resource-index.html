@@ -1,0 +1,231 @@
+<div class="resource-index">
+<h1>Research resources</h1>
+<nav aria-label="Resource categories"><a href="#methods">Methods</a> · <a href="#datasets">Datasets &amp; benchmarks</a> · <a href="#tools">Data collection</a> · <a href="#collaborations">Collaborative initiatives</a></nav>
+<section id="methods">
+<h2>Methods and research software</h2>
+<ul>
+<li class="illustrated">
+{{ partial "resource-thumbnail.html" (dict "page" "/resources/sibling" "alt" "SIBling dimensions of sentiment, intensity and breadth") }}
+<div id="sibling-method"><strong>SIBling</strong>
+<p>A word can take on a wider range of meanings without becoming more negative. <strong>I led the development</strong> of SIBling, a computational framework that tracks three kinds of change separately. It measures how positive or negative a word sounds, how much emotion it carries and how widely it is used across different contexts.</p>
+<p class="resource-links">In our <a href="{{ (site.GetPage "/publication/journal-article_2026_ADHD_SIBling").RelPermalink }}">study of ADHD in US news</a>, we applied SIBling to 63,963 articles published between 1990 and 2025.</p>
+<details class="sib-examples"><summary>View rising and falling examples for all three dimensions</summary>
+<dl>
+<dt class="sib-sentiment">Sentiment</dt>
+<dd><b>Rising.</b> <em>Craftsman</em> came to suggest artistry and skill. <em>Geek</em> shifted from an insult to a label for a passionate enthusiast.</dd>
+<dd><b>Falling.</b> <em>Retarded</em>, once a clinical term for intellectual disability, became a slur. <em>Awful</em> shifted from inspiring awe to describing something very bad.</dd>
+<dt class="sib-intensity">Intensity</dt>
+<dd><b>Rising.</b> <em>Cool</em> gained a sense of strong approval alongside its temperature sense. <em>Hilarious</em> went from cheerful or amusing to extremely funny.</dd>
+<dd><b>Falling.</b> <em>Love</em> can express a casual preference, as in “I love coffee.” <em>Trauma</em> can describe a business setback as well as a serious injury.</dd>
+<dt class="sib-breadth">Breadth</dt>
+<dd><b>Rising.</b> <em>Cloud</em> expanded from weather to online storage. <em>Partner</em> can refer to a romantic companion as well as a business associate.</dd>
+<dd><b>Falling.</b> <em>Doctor</em> narrowed from scholar or teacher to primarily a medical professional. <em>Meat</em> narrowed from food in general to animal flesh.</dd>
+</dl>
+<a href="{{ (resources.Get "media/sibling-examples.png").RelPermalink }}" target="_blank" rel="noopener">View original Table 1</a>
+</details>
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/sibling").Params.external_link }}">Code</a> · <a href="{{ (site.GetPage "/publication/journal-article_2024_ACL_SIBling").RelPermalink }}">Paper</a></div>
+</div>
+</li>
+<li class="illustrated">
+{{ partial "resource-thumbnail.html" (dict "page" "/resources/LSC-Eval" "alt" "LSC-Eval framework for testing semantic change methods") }}
+<div><strong>LSC-Eval</strong>
+<p>Historical texts rarely tell us exactly when or how a word’s meaning changed. <strong>I led the development</strong> of LSC-Eval, a domain-general evaluation framework that lets us introduce a known change into historical sentences and test whether a method detects it.</p>
+<p class="resource-links">In our <a href="#synthetic-sib">psychology benchmark</a>, one leading model struggled to detect changes in emotional tone.</p>
+<details><summary>How do we generate the synthetic datasets?</summary>
+<p>For sentiment and intensity, we use scholar-in-the-loop in-context learning (ICL). A domain expert writes examples for each target term and dimension to guide a large language model as it rewrites historical sentences.</p>
+<p>For breadth, we use WordNet to identify the contexts of co-hyponyms before using a replacement strategy. Co-hyponyms are words that share a broader category, like <em>oak</em> and <em>pine</em>. Replacing one with the other lets us test what happens when a word appears in new contexts.</p>
+<a href="#synthetic-sib">Explore the psychology datasets</a>
+</details>
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/LSC-Eval").Params.external_link }}">Code</a> · <a href="{{ (site.GetPage "/publication/journal-article_2025_ACL-Findings").RelPermalink }}">Paper</a></div>
+</div>
+</li>
+<li class="illustrated">
+{{ partial "resource-thumbnail.html" (dict "page" "/resources/sense_prevalence" "alt" "Threshold-calibrated word sense tracking") }}
+<div><strong>Sense tracking pipeline</strong>
+<p>A word may appear in new contexts even when its usual meaning stays the same. This pipeline tracks how often people use each meaning over time. In four decades of US news, <em>schizophrenia</em> appeared in increasingly varied contexts, yet the psychiatric meaning remained dominant.</p>
+<details><summary>How does the pipeline distinguish meanings?</summary>
+<p>The pipeline uses information retrieval (IR). It represents each example usage as a numerical vector and averages the vectors for each meaning to form a prototype centroid. It ranks other usages by cosine similarity to that centroid. Expert judgements help set the threshold for assigning each meaning.</p>
+</details>
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/sense_prevalence").Params.external_link }}">Code</a> · <a href="{{ (site.GetPage "/publication/workshop-paper-2026_sense-prevalence").RelPermalink }}">Paper</a></div>
+</div>
+</li>
+<li>
+<div><strong>Semantic Severity Index</strong>
+<p>Estimates how severe a concept sounds by looking at the emotional tone of nearby words and how often they occur with the term.</p>
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/semantic_severity").Params.external_link }}">Code</a></div>
+</div>
+</li>
+</ul>
+</section>
+<section id="datasets">
+<h2>Datasets and benchmarks</h2>
+<ul>
+<li>
+<div><strong>SenseRel</strong>
+<p>What connects a physical injury and an emotional wound, both called <em>trauma</em>? <strong>I co-led the development</strong> of SenseRel to test whether models recognise how word meanings are related and how their emotional associations differ.</p>
+<details><summary>What does SenseRel measure?</summary>
+<p>Linguists classified 300 English noun sense pairs, 60 for each of five relations. Human ratings of 662 senses support 952 comparisons of how positive or negative a meaning feels (valence) and how strongly it stirs emotion (arousal).</p>
+</details>
+<div class="resource-links"><a href="https://zenodo.org/records/19653106">View full benchmark</a> · <a href="{{ (site.GetPage "/publication/journal-article_2026_ACL-Main").Params.url_project }}">Project</a> · <a href="https://aclanthology.org/2026.acl-long.20/">Paper (Cassotti, Baes, De Pascale et al., 2026)</a></div>
+<details><summary>View examples from the paper</summary>
+<div class="wide-stats" tabindex="0" role="region" aria-label="SenseRel examples">
+<table>
+<caption>Sense changes adapted from Table 1 of the SenseRel paper</caption>
+<thead><tr><th>Word</th><th>Earlier sense</th><th>Later sense</th><th>Relation</th><th>Dimension</th></tr></thead>
+<tbody>
+<tr><th scope="row">Trauma</th><td>Physical injury</td><td>Emotional injury</td><td>Metaphor</td><td>Arousal</td></tr>
+<tr><th scope="row">Plane</th><td>Flat surface</td><td>Level of existence</td><td>Metaphor</td><td>–</td></tr>
+<tr><th scope="row">Geek</th><td>Socially awkward person</td><td>Specialist or enthusiast</td><td>Generalization</td><td>Valence</td></tr>
+</tbody></table>
+</div>
+</details></div>
+</li>
+{{ with site.GetPage "/publication/journal-article_2026_AACL-Main" }}
+<li>
+<div><strong>Mental Health Stigma Types Benchmark</strong>
+<p><strong>I co-led the development</strong> of this benchmark to test whether models can distinguish between describing an experience of stigma and expressing a stigmatising view.</p>
+<p>Human reviewers identified stigma in 87 of 470 excerpts from Reddit and online news. The benchmark covers 28 categories across six mental health conditions. The public release includes labels for both sources and the news excerpts, but excludes Reddit text.</p>
+<div class="resource-links"><a href="{{ .Params.url_dataset }}">View full benchmark</a> · <a href="{{ .Params.url_code }}">Code and guidelines</a> · <a href="https://aclanthology.org/2026.aacl-long.120/">Paper (Baes, Kang et al., 2026)</a></div>
+{{ with resources.Get "media/stigma-taxonomy.png" }}
+<details><summary>View stigma taxonomy and counts</summary>
+<a href="{{ .RelPermalink }}" target="_blank" rel="noopener">
+<img class="stigma-taxonomy" src="{{ .RelPermalink }}" width="{{ .Width }}" height="{{ .Height }}" alt="Table 1. Of 87 excerpts with stigma, 62 show public stigma, 24 self-stigma, 6 structural stigma and 1 associative stigma. The table breaks these down by mode and component.">
+</a></details>
+{{ end }}
+</div></li>
+{{ end }}
+<li>
+<div id="synthetic-sib"><strong>Synthetic SIB datasets</strong>
+<p><strong>I led the design</strong> of these datasets and co-developed the generation pipeline with Raphael Merx. The datasets simulate how the meanings of six mental health terms could change over time in psychology journal abstracts (1970–2019).</p>
+<details><summary>How did we use historical sentences?</summary>
+<p>For sentiment and intensity, we used in-context learning to prompt GPT-4o with historical sentences and expert examples for each term and dimension. For breadth, we used WordNet to find new contexts for each term.</p>
+</details>
+<p>We sampled up to 1,500 sentences per term in each of ten five-year periods. The final benchmark contains <strong>229,310 synthetic sentences</strong>. Counts exclude the original historical sentences that were used as seeds.</p>
+
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/synthetic_SIB").Params.external_link }}">View full benchmark</a> · <a href="https://aclanthology.org/2025.findings-acl.570/">Paper (Baes et al., 2025)</a> · <a href="{{ (resources.Get "media/sib-descriptives.png").RelPermalink }}" target="_blank" rel="noopener">Original Table 2</a></div>
+<details><summary>View totals and Table 2 · Sentence counts, mean lengths and costs</summary>
+<table class="counts sib-totals">
+<caption>LSC-Eval · Synthetic sentences and generation costs</caption>
+<thead><tr><th>Dimension</th><th>Increase</th><th>Decrease</th><th>Total</th><th>US$</th></tr></thead>
+<tbody>
+<tr><th scope="row">Sentiment</th><td>36,147</td><td>36,147</td><td>72,294</td><td>115</td></tr>
+<tr><th scope="row">Intensity</th><td>39,885</td><td>39,885</td><td>79,770</td><td>136</td></tr>
+<tr><th scope="row">Breadth</th><td>77,246</td><td>–</td><td>77,246</td><td>0</td></tr>
+</tbody>
+<tfoot><tr><th scope="row">Total</th><td>153,278</td><td>76,032</td><td>229,310</td><td>251</td></tr></tfoot>
+</table>
+<p>Each sentence count is followed by the mean length in words (M). Neutral sentences are the historical seeds. A dash means the condition does not apply.</p>
+<div class="wide-stats" tabindex="0" role="region" aria-label="Synthetic SIB sentence counts, lengths and generation costs">
+<table class="counts">
+<thead><tr><th>Target</th><th>Neutral (M)</th><th>Increase (M)</th><th>Decrease (M)</th><th>Cost (US$)</th></tr></thead>
+<tbody>
+<tr><th scope="rowgroup" colspan="5">Sentiment</th></tr>
+<tr><th scope="row">Abuse</th><td>5,645 (28)</td><td>5,645 (30)</td><td>5,645 (29)</td><td>17</td></tr>
+<tr><th scope="row">Anxiety</th><td>9,215 (27)</td><td>9,213 (28)</td><td>9,213 (28)</td><td>28</td></tr>
+<tr><th scope="row">Depression</th><td>8,828 (28)</td><td>8,826 (28)</td><td>8,826 (28)</td><td>29</td></tr>
+<tr><th scope="row">Mental health</th><td>6,348 (28)</td><td>6,348 (29)</td><td>6,348 (29)</td><td>21</td></tr>
+<tr><th scope="row">Mental illness</th><td>2,552 (28)</td><td>2,552 (28)</td><td>2,552 (29)</td><td>9</td></tr>
+<tr><th scope="row">Trauma</th><td>3,563 (28)</td><td>3,563 (30)</td><td>3,563 (30)</td><td>11</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="5">Intensity</th></tr>
+<tr><th scope="row">Abuse</th><td>6,802 (28)</td><td>6,801 (30)</td><td>6,801 (29)</td><td>21</td></tr>
+<tr><th scope="row">Anxiety</th><td>9,659 (26)</td><td>9,657 (29)</td><td>9,657 (28)</td><td>32</td></tr>
+<tr><th scope="row">Depression</th><td>10,022 (27)</td><td>10,020 (30)</td><td>10,020 (29)</td><td>35</td></tr>
+<tr><th scope="row">Mental health</th><td>6,904 (28)</td><td>6,899 (32)</td><td>6,899 (29)</td><td>24</td></tr>
+<tr><th scope="row">Mental illness</th><td>2,497 (28)</td><td>2,496 (32)</td><td>2,496 (29)</td><td>10</td></tr>
+<tr><th scope="row">Trauma</th><td>4,012 (28)</td><td>4,012 (30)</td><td>4,012 (30)</td><td>14</td></tr>
+</tbody>
+<tbody>
+<tr><th scope="rowgroup" colspan="5">Breadth</th></tr>
+<tr><th scope="row">Abuse</th><td>–</td><td>5,221 (27)</td><td>–</td><td>0</td></tr>
+<tr><th scope="row">Anxiety</th><td>–</td><td>13,635 (26)</td><td>–</td><td>0</td></tr>
+<tr><th scope="row">Depression</th><td>–</td><td>14,463 (27)</td><td>–</td><td>0</td></tr>
+<tr><th scope="row">Mental health</th><td>–</td><td>14,638 (26)</td><td>–</td><td>0</td></tr>
+<tr><th scope="row">Mental illness</th><td>–</td><td>14,639 (26)</td><td>–</td><td>0</td></tr>
+<tr><th scope="row">Trauma</th><td>–</td><td>14,650 (26)</td><td>–</td><td>0</td></tr>
+</tbody>
+</table></div>
+</details>
+<details><summary>View sentence counts over time (1970–2019)</summary>
+<p>Each bar represents a five-year period. The first two charts show the historical sentences used as seeds. The third shows synthetic sentences. The bars measure sample size, so a taller bar alone tells us nothing about how a term’s meaning changed.</p>
+{{ range slice
+  (dict "file" "sentiment" "label" "Sentiment · Historical seeds" "alt" "Neutral sentences selected by valence. Anxiety and depression reach the sampling cap in the final three periods, while mental illness remains less frequent.")
+  (dict "file" "intensity" "label" "Intensity · Historical seeds" "alt" "Neutral sentences selected by arousal. More sentences are available for each term in the last five years than in the first five.")
+  (dict "file" "breadth" "label" "Breadth · Synthetic sentences" "alt" "Synthetic sentences using contexts from related words. Most terms reach the sampling cap early, while abuse rises more gradually.")
+}}
+<details class="series-panel" name="sib-series"{{ if eq .file "sentiment" }} open{{ end }}>
+<summary>{{ .label }}</summary>
+{{ partial "resource-series.html" (dict "file" (printf "sib-%s" .file) "alt" .alt) }}
+</details>
+{{ end }}
+</details>
+</div>
+</li>
+<li>
+<div><strong>Academic Psychology Corpus</strong>
+<p>I share this collection for researchers interested in how psychologists have written about a topic over time. It contains about 870,000 abstracts from 875 psychology journals published between 1930 and 2019, totalling over 144 million words. The abstracts come from PubMed and E-Research.</p>
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/psychology_corpus").Params.external_link }}">View full corpus</a></div>
+<details><summary>View journals by subfield</summary>
+<table class="counts">
+<caption>Journal shares by subfield, as reported in the corpus presentation.</caption>
+<thead><tr><th>Subfield</th><th>Share</th></tr></thead>
+<tbody>
+<tr><th scope="row">Developmental and educational psychology</th><td>24.7%</td></tr>
+<tr><th scope="row">Clinical psychology</th><td>19.5%</td></tr>
+<tr><th scope="row">Social psychology</th><td>17.8%</td></tr>
+<tr><th scope="row">Psychology (miscellaneous)</th><td>16.5%</td></tr>
+<tr><th scope="row">Applied psychology</th><td>11.3%</td></tr>
+<tr><th scope="row">Experimental and cognitive psychology</th><td>5.1%</td></tr>
+<tr><th scope="row">Neuropsychology and physiological psychology</th><td>5.1%</td></tr>
+</tbody></table>
+</details></div>
+</li>
+</ul>
+</section>
+<section id="tools">
+<h2>Data collection tools</h2>
+<ul>
+<li>
+<div><strong>PubMedParse</strong>
+<p><strong>I guided the development</strong> of this parser, which turns PubMed records into a table of abstracts. The psychology journal list below lets researchers narrow the collection to their field.</p>
+<div class="resource-links"><a href="https://github.com/Zendelo/PubMedParse">Code</a> · <a href="https://huggingface.co/datasets/ncbi/pubmed">PubMed dataset card</a></div>
+<details><summary>View English-language article counts over time</summary>
+<p>The 2024 extraction on Spartan returned <strong>484,209 English-language articles</strong> from <strong>806 journals</strong> after filtering for valid publication dates. Annual counts rose most rapidly after 2000. The final bar covers only part of the year.</p>
+{{ partial "resource-series.html" (dict "file" "pubmed-english" "alt" "English-language articles by publication year in the PubMed extract. Annual counts rise from below 5,000 in the 1980s to over 30,000 in the early 2020s. The final year is incomplete.") }}
+<p>Each record includes a PubMed ID, title, language, abstract, journal name, ISSN, journal abbreviations and publication date fields.</p>
+</details>
+</div>
+</li>
+<li>
+<div><strong>Psychology journal list</strong>
+<p>I built this workflow to match psychology journals listed by SCImago to PubMed records. Use my notebook to refresh the list or the existing CSV in PubMedParse to select abstracts by psychology subfield.</p>
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/PSYCH_scimago").Params.external_link }}">Notebook</a> · <a href="https://github.com/Zendelo/PubMedParse/blob/main/psy_journals_list.csv">Ready-made CSV</a></div>
+</div>
+</li>
+<li>
+<div><strong>New York Times corpus scripts</strong>
+<p>Collect headlines, snippets and lead paragraphs by month and year through the New York Times Archive API. The scripts do not retrieve full articles.</p>
+<div class="resource-links"><a href="{{ (site.GetPage "/resources/NYT").Params.external_link }}">Code</a> · <a href="{{ (site.GetPage "/resources/NYT_corpus").RelPermalink }}">Corpus details (1930–2023)</a></div>
+</div>
+</li>
+</ul>
+</section>
+<section id="collaborations">
+<h2>Collaborative initiatives</h2>
+<ul>
+<li>
+<div><strong>BRIGHTER</strong>
+<p>Provides human annotations for evaluating how well models recognise emotions in text across 28 languages. I contributed annotations for the Romanian part of the dataset.</p>
+<div class="resource-links"><a href="https://brighter-dataset.github.io/">Project</a> · <a href="{{ (site.GetPage "/publication/brighter-2025").RelPermalink }}">Paper</a></div>
+</div>
+</li>
+<li>
+<div><strong>SemEval-2026 Task 7</strong>
+<p>Evaluates how well language models answer questions about everyday knowledge across languages and cultures. <strong>I co-led the Australian English component</strong> with Christine de Kock.</p>
+<div class="resource-links"><a href="https://github.com/BLEnD-SemEval2026/SemEval-2026-Task-7">Task repository</a> · <a href="{{ (site.GetPage "/publication/semeval-2026-task-7").RelPermalink }}">Paper</a></div>
+</div>
+</li>
+</ul>
+</section>
+</div>

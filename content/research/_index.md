@@ -10,57 +10,46 @@ sections:
       text: |
         <h1>Research</h1>
 
-        My research asks **how socially important concepts are expressed and change in language, and how we can study these patterns reliably**.
+        **How does language change over time, and what can these changes tell us about society and culture?**
 
-        I bring together **psychology, linguistics and natural language processing** around three connected questions. Mental health language is a central empirical focus, alongside collaborative studies of stigma, dehumanization and shared social concepts.
-    design:
-      columns: 1
-      css_class: research-overview-wide
-  - block: markdown
-    content:
-      title: ""
-      text: |
-        <h2 class="research-stream-heading" data-research-stream="methods">Computational Methods &amp; Evaluation</h2>
+        I develop and evaluate computational approaches to study changes in word meaning and language use, with a particular focus on mental health. For example, I have investigated whether *trauma* has come to describe less severe experiences and how representations of *ADHD* have changed in US news coverage.
+
+        <details class="category-panel" id="methods" data-research-stream="methods">
+        <summary><h2>Computational Methods &amp; Evaluation</h2></summary>
 
         **Do our computational methods measure what we intend them to measure?**
 
         {{< research-figure id="methods" >}}
 
-        **Method development and construct validation should occur in tandem.** Computational results are often used to test theories or draw inferences about the world, so we need evidence that the measures capture as much of the intended constructs as possible.
+        A word can appear in new settings while keeping its familiar meaning. To tell these possibilities apart, I develop ways to measure change and test what each measure captures.
 
-        I led the development of **SIBling**, which distinguishes three major dimensions of lexical semantic change (Sentiment, Intensity and Breadth), and **LSC-Eval**, which offers a framework to evaluate methods using controlled synthetic changes. I also co-developed **SenseRel** (Types and Dimensions of Word Sense Relations) and the **Mental Health Stigma Types Benchmark**, which support model evaluation against human judgments and annotations.
+        I led the development of **[SIBling](/resources/#sibling-method)** to track changes in emotional tone, intensity and breadth of meaning. I then led the development of **[LSC-Eval](/resources/#methods)** to test whether methods can detect changes we deliberately introduce into historical texts.
 
-        TL;DR: Constructs (especially linguistic and social science ones) are often fuzzy, and our measures are imperfect estimates. I use theory, human judgments and controlled comparisons to attempt to minimize measurement error. **Interpretability matters:** the goal is to clarify what a result captures and which inferences it can support while improving measurement and model development.
+        I co-led **[SenseRel](/publication/journal-article_2026_acl-main/)** to test whether models recognise relationships between word meanings. Comparing model predictions with human judgements helps us identify where a measure can mislead us.
 
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
-    design:
-      columns: 1
-      css_class: research-overview-wide research-stream-illustrated
-  - block: markdown
-    content:
-      title: ""
-      text: |
-        <h2 class="research-stream-heading" data-research-stream="language-culture">Language Change &amp; Cultural Change</h2>
+
+        </details>
+
+        <details class="category-panel" id="language-culture" data-research-stream="language-culture">
+        <summary><h2>Language Change &amp; Cultural Change</h2></summary>
 
         **How do mental health concepts change in meaning, and what can we infer about cultural change?**
 
         {{< research-figure id="language" >}}
 
-        I study how the meanings (connotations and uses) of mental health-related terms change across contexts and over time, including *trauma*, *mental illness*, *ADHD* and *schizophrenia*. Theories from historical semantics and psychology's 'concept creep' inform which forms of change I examine and how I interpret them.
+        I study how people use terms such as *trauma*, *mental illness*, *ADHD* and *schizophrenia* across settings and over time. One question is whether these terms have come to cover a wider range of experiences, a process psychologists call *concept creep*.
 
-        **Theory guides both measurement and interpretation.** For example, horizontal concept creep involves sense extension to new kinds of phenomena or contexts. I examine whether the lexeme is used in a wider range of linguistic contexts while the dominant sense remains stable.
+        For instance, I study whether *trauma* has come to describe new kinds of experiences, less severe experiences, or both. These possibilities call for different ways of measuring change.
 
-        I then use these trends to draw theory-guided inferences about cultural change, examining the evidence for claims about normalization, pathologization and concept creep.
+        I use these distinctions to investigate when a change in language supports claims about cultural change, such as a growing tendency to describe everyday experiences in medical terms.
 
         [Language and cultural change in detail](/research/mental-health-language/) · [Papers in this stream](/publication/#language-culture)
-    design:
-      columns: 1
-      css_class: research-overview-wide research-stream-illustrated
-  - block: markdown
-    content:
-      title: ""
-      text: |
-        <h2 class="research-stream-heading" data-research-stream="cognition-communication">Cognition &amp; Communication</h2>
+
+        </details>
+
+        <details class="category-panel" id="cognition-communication" data-research-stream="cognition-communication">
+        <summary><h2>Cognition &amp; Communication</h2></summary>
 
         **How are social judgments, stereotypes and shared understandings expressed in language?**
 
@@ -68,12 +57,16 @@ sections:
 
         My collaborative work examines **mental health stigma**, **gendered dehumanization in online communities**, and **lay definitions of the common good**. These studies connect substantive psychological questions with natural language processing.
 
-        The [stigma benchmark](/publication/journal-article_2026_aacl-main/) provides a theory-grounded, human-annotated resource for evaluating stigma detection and classification in online communication. Our findings support treating stigma as a distinct construct from negative sentiment and toxicity. The [dehumanization study](/publication/journal-article_2026_icwsm/) examines multiple dimensions of dehumanizing language associated with women and men in incel forums.
+        I co-led the development of the [Mental Health Stigma Types Benchmark](/publication/journal-article_2026_aacl-main/) to test how well models recognise different forms of stigma in online conversations and news. Our findings show why negative language alone is an unreliable guide to stigma. Someone describing discrimination can express distress without endorsing a stereotype. Our [dehumanization study](/publication/journal-article_2026_icwsm/) examines how people in incel forums describe women and men in dehumanising terms.
 
         [Cognition and communication in detail](/research/social-meaning/) · [Papers in this stream](/publication/#cognition-communication)
+
+        </details>
     design:
       columns: 1
-      css_class: research-overview-wide research-stream-illustrated
+      css_class: research-overview-wide research-stream-illustrated stream-overview
+      spacing:
+        padding: ["1.5rem", "0", "0"]
   - block: markdown
     id: data-approach
     content:
@@ -81,12 +74,16 @@ sections:
       text: |
         <h2>Studying society and culture through language</h2>
 
-        I use naturally occurring human language as a window into cultural and societal change. I focus primarily on written text (e.g., scientific abstracts, historical books, news media, online discussions and survey responses). I (attempt to) build reproducible workflows that combine statistical analysis with natural language processing, including language models, to study text collections containing hundreds of millions of words and millions of posts.
+        I study scientific abstracts, historical books, news, online discussions and survey responses. I combine statistical analysis with natural language processing and share [code and datasets](/resources/) so others can examine and reuse the methods.
 
-        Examples of scale in these studies: [~501 million words in the general-English SIBling analysis](https://aclanthology.org/2024.acl-long.76/); [10.3 million forum posts](https://ojs.aaai.org/index.php/ICWSM/article/download/42632/50192).
+        Our [SIBling study](https://aclanthology.org/2024.acl-long.76/) analysed about 501 million words of general English. Our [study of dehumanisation](https://ojs.aaai.org/index.php/ICWSM/article/download/42632/50192) examined 10.3 million forum posts.
+
+        {{< sib-demo >}}
     design:
       columns: 1
       css_class: research-overview-wide research-data-callout
+      spacing:
+        padding: ["1.5rem", "0", "1.5rem"]
   - block: markdown
     content:
       title: ""
@@ -95,11 +92,11 @@ sections:
 
         <h3>Diachronic framing</h3>
 
-        **How do ways of framing public issues and social groups change over time?**
+        **How does news coverage frame societal issues differently over time?**
 
         {{< research-figure id="framing" >}}
 
-        My developing focus is **diachronic framing**: how ways of representing public issues and social groups change over time, and how those changes relate to cultural and psychological processes. This extends my work on word meanings towards changing frames and social representations.
+        Building on my [work on word meanings](/publication/workshop-paper-2026_sense-prevalence/), I am exploring how the media portray public issues and social groups over time. I am interested in how shifts in these portrayals relate to cultural change and the way people think.
 
     design:
       columns: 1
@@ -116,7 +113,7 @@ sections:
 
         {{< research-figure id="mindshift" >}}
 
-        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I will contribute to research on how psychiatric terms are used and interpreted across clinical and everyday contexts, including whether language models can recover their intended meanings and emotional significance, and the implications for human-AI interaction.
+        As a co-investigator on **[MindShift](https://mindshiftresearch.github.io/)** (2027–2029), I will study how psychiatric terms are used and interpreted across clinical and everyday contexts, including whether language models can recover their intended meanings and emotional significance, and the implications for human-AI interaction.
     design:
       columns: 1
       css_class: research-overview-wide research-stream-illustrated
@@ -132,7 +129,8 @@ sections:
 
         I also contribute to **[science-of-science research](/publication/#science-of-science)** on scientific recognition, disciplinary organisation within institutions and the structure of psychology. With Nick Haslam, I examined [bibliometric predictors and disciplinary differences in election to the Australian Academy of Science](/publication/scientific-eminence-2023/).
 
-        My community roles include Program Chair of LChange’26 and Australian English co-lead for SemEval 2026 Task 7; see [academic service and funding](/awards/) for details.
+        I served as a Program Chair for LChange’26 and co-led the Australian English component of SemEval 2026 Task 7. [Leadership, funding and service](/awards/)
+
 
     design:
       columns: 1

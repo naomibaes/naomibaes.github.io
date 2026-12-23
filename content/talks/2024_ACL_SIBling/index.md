@@ -59,6 +59,7 @@ projects:
 presentation_type: Conference poster
 presenters:
 - Naomi Baes
+show_paper_link: true
 related_publications:
 - publication/journal-article_2024_ACL_SIBling
 related_resources:

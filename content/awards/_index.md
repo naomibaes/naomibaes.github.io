@@ -1,9 +1,26 @@
 ---
-title: "Awards, Grants, Research Support & Service"
-summary: "Selected individual awards, competitive funding, research support, leadership, and academic service."
+title: "Leadership, Funding & Service"
+summary: "Research leadership, teaching and supervision, competitive funding, awards and academic service."
 ---
 
+## Selected Leadership & Service
+
+- **Research leadership.** I co-led the development of the [Mental Health Stigma Types Benchmark](/publication/journal-article_2026_aacl-main/). I recruited a research assistant and coordinated the team’s work to identify and label different forms of stigma in news articles and Reddit posts.
+
+- **Program Chair and Program Committee member**, [LChange'26 Workshop](https://www.changeiskey.org/event/2026-eacl-lchange/), co-located with EACL 2026.
+- **Australian English co-lead**, [BLEnD SemEval-2026 Shared Task](https://arxiv.org/abs/2605.02601), with Christine de Kock. We worked on evaluating how well language models answer questions about everyday knowledge across cultures.
+
+## Teaching & Supervision
+
+I help students choose a research question, decide what data they need and learn how to analyse it. We discuss what their results tell them and what they cannot conclude from the evidence. My aim is for students to make their own research decisions and explain why they made them.
+
+- **Honours supervision.** I co-supervised three year-long Psychology Honours projects at the University of Melbourne, advising on research design, language analysis and statistical modelling. Two students published their findings as first authors in peer-reviewed journals.
+- **Research mentoring.** I co-supervised and trained four research assistants from psychology and computer science. I directed their day-to-day work, including building and testing tools for collecting texts and analysing language. For students new to programming with language models, I wrote reusable Python scripts and annotated notebooks they could adapt to their own questions.
+- **Postgraduate teaching.** As a teaching assistant in the Master of Business Analytics at Melbourne Business School, I taught in all seven natural language processing workshops and led three. Most of the roughly 80 students came from outside computer science. In one workshop, students tested how changing the examples in a prompt affected a language model’s answers.
+
 ## Competitive Grants & Team Funding
+
+I co-authored two successful funding proposals with collaborators in psychology and natural language processing.
 
 - **Riksbankens Jubileumsfond (RJ) Project Grant** — [*MindShift: Meaning Change in Mental Health Terminology and Its Impact on Human–AI Interaction*](https://mindshiftresearch.github.io/) — **SEK 5,726,371**, awarded in 2026 (2027–2029). **Co-investigator**; contributed to the conceptual development and preparation of the successful grant proposal. Principal investigator: Dr Pierluigi Cassotti (University of Gothenburg).
 
@@ -22,10 +39,8 @@ summary: "Selected individual awards, competitive funding, research support, lea
 - **Change is Key! research support**, University of Gothenburg — **AUD ~$6,500** in-kind support for an international research visit, consortium participation, conference travel, and collaboration, 2025. Change is Key! is supported by Riksbankens Jubileumsfond (reference number M21-0021).
 - **University of Melbourne, School of Computing and Information Systems** support through Dr Ekaterina Vylomova to support research training (including workshops, conferences) and research dissemination, 2023–2025.
 
-## Selected Leadership & Service
+## Peer Review
 
-- **Program Chair / Program Committee**: [LChange'26 Workshop](https://www.changeiskey.org/event/2026-eacl-lchange/), co-located with EACL 2026.
-- **Australian English Language Co-Lead**: [BLEnD SemEval-2026 Shared Task](https://arxiv.org/abs/2605.02601), with Christine de Kock.
 - **Program Committee / Conference Reviewer**: IC2S2, \*SEM, NLP4Democracy, ALTA, and ACL Rolling Review.
-- **Journal Reviewer**, *PLOS Mental Health*: *Psychological Trauma: Theory, Research, Practice, and Policy*, *Advances in Methods and Practices in Psychological Science*, *Journal of Biosocial Science*, and *Journal of Medical Internet Research*.
+- **Journal Reviewer**, *PLOS Mental Health*, *Psychological Trauma: Theory, Research, Practice, and Policy*, *Advances in Methods and Practices in Psychological Science*, *Journal of Biosocial Science*, and *Journal of Medical Internet Research*.
 

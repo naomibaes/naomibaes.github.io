@@ -1,0 +1,28 @@
+{{- $records := slice -}}
+{{- range .ByDate.Reverse -}}
+  {{- $authors := slice -}}
+  {{- range .Params.authors -}}
+    {{- if not (in (slice "admin" "Naomi Baes") .) -}}
+      {{- $authors = $authors | append . -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if and $authors (or (in .Params.authors "admin") (in .Params.authors "Naomi Baes")) -}}
+    {{- $records = $records | append (dict "title" .Title "url" .RelPermalink "authors" (uniq $authors)) -}}
+  {{- end -}}
+{{- end -}}
+<section id="coauthors" hidden data-papers="{{ $records | jsonify }}" data-pagefind-ignore>
+  <h2>Co-author network</h2>
+  <p class="network-count"></p>
+  <label><input id="repeat-authors" type="checkbox" checked> Only show co-authors with 2 or more shared publications</label>
+  <div class="network-view" tabindex="0" role="region" aria-label="Co-author network, scroll horizontally for more names">
+    <svg role="group" aria-label="Select a co-author to see shared publications"></svg>
+  </div>
+  <p class="network-key">Larger dots show more publications with me. Lines connect people who appear on the same publication. Select a name to see our work together.</p>
+  <p class="network-limit"></p>
+  <p><small>The idea for this graph came from the co-author network on <a href="https://christinedekock.com/">Christine de Kock&rsquo;s website</a>.</small></p>
+  <label for="author-choice">All co-authors</label>
+  <select id="author-choice"><option value="">Choose a name</option></select>
+  <div aria-live="polite" class="network-results"></div>
+</section>
+{{ $script := resources.Get "coauthors.js" | fingerprint }}
+<script defer src="{{ $script.RelPermalink }}"></script>

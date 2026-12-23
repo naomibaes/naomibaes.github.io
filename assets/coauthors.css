@@ -1,0 +1,34 @@
+.prose:has(#coauthors) { width: 100%; min-width: 0; }
+#coauthors { scroll-margin-top: 6rem; font-size: 1rem; line-height: 1.55; }
+#coauthors h2 { margin-bottom: .35rem; }
+#coauthors p { margin: .5rem 0; }
+#coauthors .network-count { font-weight: 600; }
+.network-view { overflow-x: auto; margin: 1rem 0; }
+.network-view svg { width: 100%; min-width: 620px; display: block; }
+.network-view line { stroke: currentColor; opacity: .16; }
+.network-view text { fill: currentColor; font: 17px system-ui, sans-serif; }
+.network-view circle { fill: #087c61; }
+.dark .network-view circle { fill: #5ee2bb; }
+.network-view [role=button] { cursor: pointer; }
+.network-view [role=button]:is(:focus, :hover, [aria-pressed=true]) text { text-decoration: underline; font-weight: 600; }
+.network-view .connected { stroke: #059669; opacity: .9; }
+.network-view .network-center text { font-weight: 700; paint-order: stroke; stroke: white; stroke-width: 4px; }
+.dark .network-view .network-center text { stroke: #111827; }
+#coauthors label { display: block; font-weight: 600; margin-top: 1rem; }
+#author-choice { max-width: 100%; margin-top: .35rem; padding: .5rem; border: 1px solid currentColor; border-radius: .4rem; background: transparent; color: inherit; }
+#author-choice option { background: Canvas; color: CanvasText; }
+.publication-stream { scroll-margin-top: 6rem; border-bottom: 1px solid #80808045; }
+.publication-stream > summary { cursor: pointer; display: flex; align-items: center; gap: .8rem; padding: .72rem .25rem; color: var(--stream-accent, inherit); }
+.publication-stream > summary::-webkit-details-marker { display: none; }
+.publication-stream > summary::before { content: ""; width: .5rem; height: .5rem; flex: none; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(-45deg); }
+.publication-stream[open] > summary::before { transform: rotate(45deg); }
+.publication-stream > summary h2 { margin: 0; font-size: 1.08rem; line-height: 1.4; color: inherit; }
+.publication-stream > summary span { font-weight: 400; }
+.publication-stream > summary:hover h2 { text-decoration: underline; }
+.publication-stream[data-research-stream="health-psychology"] { --stream-accent: #087c61; }
+.dark .publication-stream[data-research-stream="health-psychology"] { --stream-accent: #5ee2bb; }
+
+.hbb-section:has(#coauthors) { padding-top: 1.5rem; }
+.prose:has(#coauthors) > h1 { font-size: clamp(1.65rem, 5vw, 2.5rem); margin: 0 0 .75rem; }
+.prose:has(#coauthors) > h1 + p { font-size: 1rem; line-height: 1.5; margin: 0 0 .75rem; }
+#coauthors h2 { margin-top: 1.5rem; }

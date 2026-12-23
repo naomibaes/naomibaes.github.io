@@ -79,6 +79,22 @@ def inventory(root):
         d = read_record(path)
         materials = d.get('presentation_materials') or {}
         pdf = path.parent / 'slides.pdf'
+        presentations = d.get('coauthor_presentations') or []
+        for item in presentations:
+            poster = item['group'] == 'posters'
+            rows.append(dict(
+                id=path.parent.name + '_' + item['group'], title=d['title'],
+                event=d.get('publication_short', ''), date=item.get('date') or item['month'],
+                type='Coauthored poster' if poster else 'Coauthored conference presentation',
+                presenters='; '.join(item['presenters']),
+                website_page='/publication/' + path.parent.name.lower() + '/',
+                metadata_status=('Date confirmed by Naomi. ' if item.get('date') else 'Month only. ') + item['source'],
+                pdf_availability='Hosted on paper page' if not poster and pdf.exists() else '',
+                local_pdf=pdf.relative_to(root).as_posix() if not poster and pdf.exists() else '',
+                size_mib=round(pdf.stat().st_size/1048576, 2) if not poster and pdf.exists() else '',
+                poster_availability='Hosted (PNG)' if poster and (path.parent / 'poster.png').exists() else '',
+                migration_status='Coauthored work presented by colleagues',
+                missing_information='' if item.get('date') else 'Exact date not recorded.'))
         if not materials or not pdf.exists():
             continue
         data = pdf.read_bytes()
@@ -91,6 +107,8 @@ def inventory(root):
         if digest in hashes:
             errors.append('Duplicate PDF: ' + str(pdf))
         hashes[digest] = str(pdf.relative_to(root))
+        if presentations:
+            continue
         rows.append(dict(id=path.parent.name + '_materials', title=d['title'],
                          event=d.get('publication_short', ''), date=materials.get('event_date', ''),
                          type='Coauthored conference presentation materials',

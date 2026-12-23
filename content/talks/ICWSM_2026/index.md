@@ -75,6 +75,7 @@ projects: []
 presentation_type: Conference presentation
 presenters:
 - Jemima Kang
+show_paper_link: true
 related_publications:
 - publication/journal-article_2026_ICWSM
 related_resources: []

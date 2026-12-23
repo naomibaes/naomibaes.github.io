@@ -9,7 +9,7 @@ sections:
       text: |
         <h1>Selected publications</h1>
 
-        Publications grouped by their main contribution. The streams overlap: methods developed in one project support substantive questions in others.
+        Expand a category, [explore the co-author network](#coauthors) or [browse datasets and resources](/resources/).
 
         {{< publication-streams >}}
     design:
