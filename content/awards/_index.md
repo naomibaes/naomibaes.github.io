@@ -5,8 +5,6 @@ summary: "Research leadership, teaching and supervision, competitive funding, aw
 
 ## Selected Leadership & Service
 
-- **Research leadership.** I co-led the development of the [Mental Health Stigma Types Benchmark](/publication/journal-article_2026_aacl-main/). I recruited a research assistant and coordinated the team’s work to identify and label different forms of stigma in news articles and Reddit posts.
-
 - **Program Chair and Program Committee member**, [LChange'26 Workshop](https://www.changeiskey.org/event/2026-eacl-lchange/), co-located with EACL 2026.
 - **Australian English co-lead**, [BLEnD SemEval-2026 Shared Task](https://arxiv.org/abs/2605.02601), with Christine de Kock. We worked on evaluating how well language models answer questions about everyday knowledge across cultures.
 
