@@ -21,11 +21,11 @@ sections:
 
         {{< research-figure id="methods" >}}
 
-        A word can appear in new settings while keeping its familiar meaning. To tell these possibilities apart, I develop ways to measure change and test what each measure captures.
+        **Method development and construct validation go hand in hand.** A word can appear in new contexts without acquiring a new meaning. I use linguistic and psychological theory, human judgements and controlled comparisons to test whether a measure can tell these changes apart.
 
         I led the development of **[SIBling](/resources/#sibling-method)** to track changes in emotional tone, intensity and breadth of meaning. I then led the development of **[LSC-Eval](/resources/#methods)** to test whether methods can detect changes we deliberately introduce into historical texts.
 
-        I co-led **[SenseRel](/publication/journal-article_2026_acl-main/)** to test whether models recognise relationships between word meanings. Comparing model predictions with human judgements helps us identify where a measure can mislead us.
+        I co-led **[SenseRel](/publication/journal-article_2026_acl-main/)** to test whether models recognise relationships between word meanings. When model predictions diverge from human judgements, I ask what the model picked up and which conclusions the evidence supports.
 
         [Methods and tools in detail](/research/methods-tools/) · [Papers in this stream](/publication/#methods)
 
@@ -38,9 +38,9 @@ sections:
 
         {{< research-figure id="language" >}}
 
-        I study how people use terms such as *trauma*, *mental illness*, *ADHD* and *schizophrenia* across settings and over time. One question is whether these terms have come to cover a wider range of experiences, a process psychologists call *concept creep*.
+        **Theory guides both measurement and interpretation.** I draw on historical semantics and the psychological theory of *concept creep* to study how people use terms such as *trauma*, *mental illness*, *ADHD* and *schizophrenia* over time.
 
-        For instance, I study whether *trauma* has come to describe new kinds of experiences, less severe experiences, or both. These possibilities call for different ways of measuring change.
+        For example, *trauma* can broaden in two ways. It can describe new kinds of experiences, or it can extend to less severe experiences of a familiar kind. To distinguish these possibilities, I examine both the range of contexts in which the word appears and the severity of the language around it.
 
         I use these distinctions to investigate when a change in language supports claims about cultural change, such as a growing tendency to describe everyday experiences in medical terms.
 
@@ -55,9 +55,11 @@ sections:
 
         {{< research-figure id="cognition" >}}
 
-        My collaborative work examines **mental health stigma**, **gendered dehumanization in online communities**, and **lay definitions of the common good**. These studies connect substantive psychological questions with natural language processing.
+        **The words people use can reveal their attitudes, but context matters.** Someone describing discrimination can express distress without endorsing a stereotype. This distinction matters when we ask a model to recognise stigma.
 
-        I co-led the development of the [Mental Health Stigma Types Benchmark](/publication/journal-article_2026_aacl-main/) to test how well models recognise different forms of stigma in online conversations and news. Our findings show why negative language alone is an unreliable guide to stigma. Someone describing discrimination can express distress without endorsing a stereotype. Our [dehumanization study](/publication/journal-article_2026_icwsm/) examines how people in incel forums describe women and men in dehumanising terms.
+        I co-led the development of the [Mental Health Stigma Types Benchmark](/publication/journal-article_2026_aacl-main/) to test how well models recognise different forms of stigma in online conversations and news. We found that negative language alone is an unreliable guide to stigma.
+
+        My wider collaborations examine [how people in incel forums dehumanise women and men](/publication/journal-article_2026_icwsm/) and how people define the common good.
 
         [Cognition and communication in detail](/research/social-meaning/) · [Papers in this stream](/publication/#cognition-communication)
 
