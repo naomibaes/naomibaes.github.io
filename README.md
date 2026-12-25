@@ -1,5 +1,9 @@
 # Naomi Baes — academic website
 
+## Development
+
+I originally built this website using [Hugo Blox](https://hugoblox.com/). I later used [OpenAI Codex](https://github.com/codex) to help develop interactive visualisations and custom layouts and to maintain the site. I retain responsibility for the site's content, design and published changes.
+
 Maintenance instructions: [AGENTS.md](AGENTS.md). Local checks, content intake and review workflow: [docs/MAINTENANCE.md](docs/MAINTENANCE.md). Initial prioritized findings: [docs/AUDIT.md](docs/AUDIT.md).
 
 Changes use separate branches and draft pull requests. Never merge or deploy without Naomi's approval. The existing Hugo Blox template documentation and attribution follow.

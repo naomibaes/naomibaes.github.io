@@ -1,5 +1,15 @@
 # Persistent website maintenance instructions
 
+## Codex commit attribution
+
+When Codex contributes substantive work to a commit in this repository, keep the human author and include the following trailer once, separated from the commit message body by a blank line.
+
+```text
+Co-authored-by: Codex <267193182+codex@users.noreply.github.com>
+```
+
+Preserve other contributors' credits. Omit the Codex trailer for human-only work, trivial edits, or when Codex only stages, tests, commits, merges or pushes existing work. Apply this to new commits only. Do not rewrite published history to add attribution.
+
 ## Scope and academic integrity
 - Maintain Naomi Baes's academic website at https://naomibaes.github.io/ using the existing Hugo Blox infrastructure. Read docs/MAINTENANCE.md and docs/AUDIT.md before substantial work.
 - Present both methodological contributions to NLP and substantive contributions to computational social science and psychology. Do not inflate impact, authorship, awards, funding, acceptance status, or findings. Use supplied evidence or authoritative publisher/institutional sources; record sources in the PR.
