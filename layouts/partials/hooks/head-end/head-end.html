@@ -173,7 +173,7 @@
 <link rel="stylesheet" href="{{ $style.RelPermalink }}">
 {{ end }}
 
-{{ if and .IsSection (in (slice "research" "talks") .Section) }}
+{{ if and .IsSection (in (slice "research" "talks" "updates" "awards") .Section) }}
 {{ $style := resources.Get "category-panels.css" | fingerprint }}
 <link rel="stylesheet" href="{{ $style.RelPermalink }}">
 {{ $script := resources.Get "category-panels.js" | fingerprint }}

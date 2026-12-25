@@ -1,0 +1,8 @@
+{{- $count := len (findRE "(?m)^- " .Inner) -}}
+<details class="category-panel update-year" id="{{ .Get "year" }}">
+  <summary>
+    <h2>{{ .Get "year" }} <span>{{ $count }} {{ if eq $count 1 }}update{{ else }}updates{{ end }}</span></h2>
+    <span class="milestone">{{ .Get "highlight" }}</span>
+  </summary>
+  {{ .Page.RenderString (dict "display" "block") .Inner }}
+</details>
